@@ -80,7 +80,7 @@
     <button_show>0</button_show>
     <button_show>0</button_show>
   </ArriveSetting>
-  <ArriveSetting id="2009" sort="8" name="競擊戰模式" icon="arrive-limit/2" type="競擊戰模式" activity_mode_id="0" hero_group_id="0" hero_face="未指定" stage_hero_group_id="0" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="0" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="0" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" end_time="2026/11/26 11:00:00" close_time="2026/11/26 11:00:00" show="true">
+  <ArriveSetting id="2009" sort="7" name="競擊戰模式" icon="arrive-treasure/2" type="競擊戰模式" activity_mode_id="0" hero_group_id="0" hero_face="未指定" stage_hero_group_id="0" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="0" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="0" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" end_time="2026/12/10 11:00:00" close_time="2026/12/10 11:00:00" show="true">
     <button_show>0</button_show>
     <button_show>0</button_show>
     <button_show>0</button_show>
@@ -150,7 +150,7 @@
     <button_show>0</button_show>
     <button_show>0</button_show>
   </ArriveSetting>
-  <ArriveSetting id="8001" sort="5" name="同盟戰" icon="arrive-guild/1" type="公會戰" activity_mode_id="0" hero_group_id="0" hero_face="未指定" stage_hero_group_id="0" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="0" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="0" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" start_time="2026/11/02 03:00:00" end_time="2026/11/09 03:00:00" close_time="2026/11/09 03:00:00" show="true">
+  <ArriveSetting id="8001" sort="5" name="同盟戰" icon="arrive-guild/1" type="公會戰" activity_mode_id="0" hero_group_id="0" hero_face="未指定" stage_hero_group_id="0" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="0" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="0" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" start_time="2026/12/07 03:00:00" end_time="2026/12/14 03:00:00" close_time="2026/12/14 03:00:00" show="true">
     <button_show>0</button_show>
     <button_show>0</button_show>
     <button_show>0</button_show>
@@ -1160,7 +1160,7 @@
     <button_show>0</button_show>
     <button_show>0</button_show>
   </ArriveSetting>
-  <ArriveSetting id="2259" sort="13" name="ハロウィンの夜、忍び寄る三狐" icon="arrive-2159/event_192" type="活動RAID" activity_mode_id="900196" hero_group_id="2337" hero_face="未指定" stage_hero_group_id="2338" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5259" stage_world_id_b="0" activity_lottery_id="0" shop_id="5259" activity_draw_id="385" contribution_reward="225901" ranking_reward="225901" activity_treasure_id="0" contribution_buff_special_id="225901" ap_bonus_hero_special_id="0" normal_boss_id="52591" hard_boss_id="52592" very_hard_boss_id="52593" boss_cost_item_id="1986" mini_game_id="0" end_time="2026/11/05 11:00:00" close_time="2026/11/12 11:00:00" show="true">
+  <ArriveSetting id="2259" sort="0" name="ハロウィンの夜、忍び寄る三狐" icon="arrive-2159/event_192" type="活動RAID" activity_mode_id="900196" hero_group_id="2337" hero_face="未指定" stage_hero_group_id="2338" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5259" stage_world_id_b="0" activity_lottery_id="0" shop_id="5259" activity_draw_id="385" contribution_reward="225901" ranking_reward="225901" activity_treasure_id="0" contribution_buff_special_id="225901" ap_bonus_hero_special_id="0" normal_boss_id="52591" hard_boss_id="52592" very_hard_boss_id="52593" boss_cost_item_id="1986" mini_game_id="0" end_time="2026/11/05 11:00:00" close_time="2026/11/12 11:00:00" show="true">
     <button_show>1</button_show>
     <button_show>3</button_show>
     <button_show>2</button_show>
@@ -1175,37 +1175,62 @@
     <button_show>0</button_show>
     <button_show>0</button_show>
   </ArriveSetting>
-  <ArriveSetting id="2360" sort="11" name="コスチューム追加投票" icon="arrive-2000/vote1" type="投票" activity_mode_id="210" hero_group_id="0" hero_face="未指定" stage_hero_group_id="0" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="0" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="0" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" end_time="2026/11/05 11:00:00" close_time="2026/11/12 11:00:00" show="true">
+  <ArriveSetting id="2360" sort="0" name="コスチューム追加投票" icon="arrive-2000/vote1" type="投票" activity_mode_id="210" hero_group_id="0" hero_face="未指定" stage_hero_group_id="0" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="0" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="0" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" end_time="2026/11/05 11:00:00" close_time="2026/11/12 11:00:00" show="true">
     <button_show>0</button_show>
     <button_show>0</button_show>
     <button_show>0</button_show>
   </ArriveSetting>
-  <ArriveSetting id="2261" sort="12" name="物資調達" icon="arrive-2161/event_195" type="活動" activity_mode_id="900199" hero_group_id="2341" hero_face="未指定" stage_hero_group_id="2341" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5261" stage_world_id_b="0" activity_lottery_id="0" shop_id="2051" activity_draw_id="389" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" end_time="2026/11/05 11:00:00" close_time="2026/11/12 11:00:00" show="true">
+  <ArriveSetting id="2261" sort="0" name="物資調達" icon="arrive-2161/event_195" type="活動" activity_mode_id="900199" hero_group_id="2341" hero_face="未指定" stage_hero_group_id="2341" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5261" stage_world_id_b="0" activity_lottery_id="0" shop_id="2051" activity_draw_id="389" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" end_time="2026/11/05 11:00:00" close_time="2026/11/12 11:00:00" show="true">
     <button_show>1</button_show>
     <button_show>0</button_show>
     <button_show>0</button_show>
   </ArriveSetting>
-  <ArriveSetting id="2262" sort="9" name="魔討隊の盾となりて" icon="arrive-2162/event_196" rank_icon="rank001/event_196" type="頭目連戰模式" activity_mode_id="900200" hero_group_id="2342" hero_face="未指定" stage_hero_group_id="2342" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5262" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="390" contribution_reward="226201" ranking_reward="226201" activity_treasure_id="0" contribution_buff_special_id="226201" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" end_time="2026/11/12 11:00:00" close_time="2026/11/19 11:00:00" show="true">
+  <ArriveSetting id="2262" sort="0" name="魔討隊の盾となりて" icon="arrive-2162/event_196" rank_icon="rank001/event_196" type="頭目連戰模式" activity_mode_id="900200" hero_group_id="2342" hero_face="未指定" stage_hero_group_id="2342" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5262" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="390" contribution_reward="226201" ranking_reward="226201" activity_treasure_id="0" contribution_buff_special_id="226201" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" end_time="2026/11/12 11:00:00" close_time="2026/11/19 11:00:00" show="true">
     <button_show>3</button_show>
     <button_show>2</button_show>
     <button_show>0</button_show>
   </ArriveSetting>
-  <ArriveSetting id="2362" sort="10" name="《復刻》踊りの女神に微笑みを" icon="arrive-2162/event_197" type="活動" activity_mode_id="900201" hero_group_id="2089" hero_face="未指定" stage_hero_group_id="2090" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5362" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="391" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" end_time="2026/11/12 11:00:00" close_time="2026/11/19 11:00:00" show="true">
+  <ArriveSetting id="2362" sort="0" name="《復刻》踊りの女神に微笑みを" icon="arrive-2162/event_197" type="活動" activity_mode_id="900201" hero_group_id="2089" hero_face="未指定" stage_hero_group_id="2090" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5362" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="391" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" end_time="2026/11/12 11:00:00" close_time="2026/11/19 11:00:00" show="true">
     <button_show>0</button_show>
     <button_show>0</button_show>
     <button_show>0</button_show>
   </ArriveSetting>
-  <ArriveSetting id="2263" sort="5" name="【いいおπの日】特別クエスト" icon="arrive-2162/event_198" type="活動" activity_mode_id="900202" hero_group_id="2343" hero_face="未指定" stage_hero_group_id="2343" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5263" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="392" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" start_time="2026/11/08 00:00:00" end_time="2026/11/15 00:00:00" close_time="2026/11/15 00:00:00" show="true">
+  <ArriveSetting id="2263" sort="0" name="【いいおπの日】特別クエスト" icon="arrive-2162/event_198" type="活動" activity_mode_id="900202" hero_group_id="2343" hero_face="未指定" stage_hero_group_id="2343" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5263" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="392" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" start_time="2026/11/08 00:00:00" end_time="2026/11/15 00:00:00" close_time="2026/11/15 00:00:00" show="true">
     <button_show>0</button_show>
     <button_show>0</button_show>
     <button_show>0</button_show>
   </ArriveSetting>
-  <ArriveSetting id="2264" sort="6" name="【Fanzine】クエスト" icon="arrive-2163/event_199" type="活動" activity_mode_id="900203" hero_group_id="2344" hero_face="未指定" stage_hero_group_id="2344" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5264" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="393" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="226401" ap_bonus_stage_site_id="52640117" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="30" end_time="2026/11/19 11:00:00" close_time="2026/11/26 11:00:00" show="true">
+  <ArriveSetting id="2264" sort="0" name="【Fanzine】クエスト" icon="arrive-2163/event_199" type="活動" activity_mode_id="900203" hero_group_id="2344" hero_face="未指定" stage_hero_group_id="2344" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5264" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="393" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="226401" ap_bonus_stage_site_id="52640117" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="30" end_time="2026/11/19 11:00:00" close_time="2026/11/26 11:00:00" show="true">
     <button_show>0</button_show>
     <button_show>0</button_show>
     <button_show>0</button_show>
   </ArriveSetting>
-  <ArriveSetting id="2364" sort="7" name="《復刻》エルロンの収穫祭" icon="arrive-2163/event_200" type="活動" activity_mode_id="900204" hero_group_id="2177" hero_face="未指定" stage_hero_group_id="2178" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5364" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="394" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" end_time="2026/11/19 11:00:00" close_time="2026/11/26 11:00:00" show="true">
+  <ArriveSetting id="2364" sort="0" name="《復刻》エルロンの収穫祭" icon="arrive-2163/event_200" type="活動" activity_mode_id="900204" hero_group_id="2177" hero_face="未指定" stage_hero_group_id="2178" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5364" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="394" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" end_time="2026/11/19 11:00:00" close_time="2026/11/26 11:00:00" show="true">
+    <button_show>0</button_show>
+    <button_show>0</button_show>
+    <button_show>0</button_show>
+  </ArriveSetting>
+  <ArriveSetting id="2265" sort="9" name="晴れぬ未練、揺蕩う世界" icon="arrive-2164/event_201" type="活動RAID" activity_mode_id="900205" hero_group_id="2345" hero_face="未指定" stage_hero_group_id="2346" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5265" stage_world_id_b="0" activity_lottery_id="0" shop_id="5265" activity_draw_id="396" contribution_reward="226501" ranking_reward="226501" activity_treasure_id="0" contribution_buff_special_id="226501" ap_bonus_hero_special_id="0" normal_boss_id="52651" hard_boss_id="52652" very_hard_boss_id="52653" boss_cost_item_id="30024" mini_game_id="0" end_time="2026/12/10 11:00:00" close_time="2026/12/17 11:00:00" show="true">
+    <button_show>1</button_show>
+    <button_show>3</button_show>
+    <button_show>2</button_show>
+  </ArriveSetting>
+  <ArriveSetting id="2365" sort="10" name="《復刻》恵めよ、さらば与えられん" icon="arrive-2164/event_202" type="活動" activity_mode_id="900206" hero_group_id="2265" hero_face="未指定" stage_hero_group_id="2266" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5365" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="397" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" end_time="2026/11/26 11:00:00" close_time="2026/12/03 11:00:00" show="true">
+    <button_show>0</button_show>
+    <button_show>0</button_show>
+    <button_show>0</button_show>
+  </ArriveSetting>
+  <ArriveSetting id="2266" sort="8" name="《お宝探し》晴れぬ未練、揺蕩う世界" icon="arrive-2165/event_203" type="活動" activity_mode_id="900207" hero_group_id="2348" hero_face="未指定" stage_hero_group_id="2348" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5266" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="398" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="226601" ap_bonus_stage_site_id="52660113" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="31" end_time="2026/12/03 11:00:00" close_time="2026/12/10 11:00:00" show="true">
+    <button_show>0</button_show>
+    <button_show>0</button_show>
+    <button_show>0</button_show>
+  </ArriveSetting>
+  <ArriveSetting id="2267" sort="5" name="物資調達" icon="arrive-2166/event_204" type="活動" activity_mode_id="900208" hero_group_id="2350" hero_face="未指定" stage_hero_group_id="2350" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5267" stage_world_id_b="0" activity_lottery_id="0" shop_id="2056" activity_draw_id="400" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" end_time="2026/12/10 11:00:00" close_time="2026/12/17 11:00:00" show="true">
+    <button_show>1</button_show>
+    <button_show>0</button_show>
+    <button_show>0</button_show>
+  </ArriveSetting>
+  <ArriveSetting id="2367" sort="6" name="《復刻》聖夜祭にクッキーを" icon="arrive-2166/event_205" type="活動" activity_mode_id="900209" hero_group_id="2095" hero_face="未指定" stage_hero_group_id="2096" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5367" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="401" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" end_time="2026/12/10 11:00:00" close_time="2026/12/17 11:00:00" show="true">
     <button_show>0</button_show>
     <button_show>0</button_show>
     <button_show>0</button_show>

@@ -321,6 +321,37 @@
   <HelpSubTitleContentSetting id="1120408" sub_title_id="11204" content="盟主はメンバーに引き継げます。引き継ぐと、一般メンバーになります。" />
   <HelpSubTitleContentSetting id="1120409" sub_title_id="11204" content="盟主が14日以上ログインしなかった場合、メンバーの貢献度、ログイン時間などを考慮して、最適なメンバーに引き継ぎます。" />
   <HelpSubTitleContentSetting id="1120410" sub_title_id="11204" content="最適なメンバーがいなかった場合、引き続き盟主となります。" />
+  <HelpSubTitleContentSetting id="1120501" sub_title_id="11205" content="「同盟戦」は、同盟メンバーと協力して、強くなる敵を討伐するコンテンツです。" />
+  <HelpSubTitleContentSetting id="1120502" sub_title_id="11205" content="同盟戦には1日3回まで挑戦でき、挑戦回数は毎日03:00にリセットされます。" />
+  <HelpSubTitleContentSetting id="1120503" sub_title_id="11205" content="聖騎士は1日1回のみ戦闘に参加でき、当日戦闘した聖騎士は次のリセットまで再度戦闘に参加できません。" />
+  <HelpSubTitleContentSetting id="1120504" sub_title_id="11205" content="同盟戦BOSSにとどめを刺すと、「ボーナス挑戦」が1回分追加されます。" />
+  <HelpSubTitleContentSetting id="1120505" sub_title_id="11205" content="ボーナス挑戦中に同盟戦BOSSにとどめを刺しても、ボーナス挑戦は追加されません。" />
+  <HelpSubTitleContentSetting id="1120506" sub_title_id="11205" content="・挑戦時間：BOSSにとどめを刺した際の残り時間＋10秒" />
+  <HelpSubTitleContentSetting id="1120507" sub_title_id="11205" content="・チーム編成：BOSSにとどめを刺した際の編成（変更不可）" />
+  <HelpSubTitleContentSetting id="1120508" sub_title_id="11205" />
+  <HelpSubTitleContentSetting id="1120509" sub_title_id="11205" content="また、指定の聖騎士を所有していると、同盟戦BOSSに挑戦する際に有利なバフを獲得できます。" />
+  <HelpSubTitleContentSetting id="1120510" sub_title_id="11205" />
+  <HelpSubTitleContentSetting id="1120511" sub_title_id="11205" content="報酬について、「挑戦報酬」と「討伐報酬」があります。" />
+  <HelpSubTitleContentSetting id="1120512" sub_title_id="11205" content="挑戦報酬は同盟戦BOSSに挑戦したメンバーが獲得できます。" />
+  <HelpSubTitleContentSetting id="1120513" sub_title_id="11205" content="討伐報酬は同盟戦BOSSを討伐すると、同盟メンバー全員が獲得できます。" />
+  <HelpSubTitleContentSetting id="1120514" sub_title_id="11205" />
+  <HelpSubTitleContentSetting id="1120515" sub_title_id="11205" content="同盟戦で獲得した「同盟戦イベントコイン」は、イベント限定ショップでアイテムと交換できます。" />
+  <HelpSubTitleContentSetting id="1120516" sub_title_id="11205" />
+  <HelpSubTitleContentSetting id="1120517" sub_title_id="11205" content="同盟戦で獲得した累計ポイントのランキング順位に応じて、称号を獲得できます。" />
+  <HelpSubTitleContentSetting id="1120518" sub_title_id="11205" content="ランキング報酬は開催期間終了後に順次配布されます。" />
+  <HelpSubTitleContentSetting id="1120601" sub_title_id="11206" content="「スコアアタック」は、同盟メンバーと協力して、" />
+  <HelpSubTitleContentSetting id="1120602" sub_title_id="11206" content="制限時間内にHP上限のないBOSSに最大ダメージを叩き出すコンテンツです。" />
+  <HelpSubTitleContentSetting id="1120603" sub_title_id="11206" />
+  <HelpSubTitleContentSetting id="1120604" sub_title_id="11206" content="同盟戦期間中、同盟戦BOSSを40体討伐すると解放されます。" />
+  <HelpSubTitleContentSetting id="1120605" sub_title_id="11206" />
+  <HelpSubTitleContentSetting id="1120606" sub_title_id="11206" content="スコアアタックには1日3回まで挑戦でき、挑戦回数は毎日03:00にリセットされます。" />
+  <HelpSubTitleContentSetting id="1120607" sub_title_id="11206" content="聖騎士は1日1回のみ戦闘に参加でき、当日戦闘した聖騎士は次のリセットまで再度戦闘に参加できません。" />
+  <HelpSubTitleContentSetting id="1120608" sub_title_id="11206" />
+  <HelpSubTitleContentSetting id="1120609" sub_title_id="11206" content="また、同盟戦と同様、指定の聖騎士を所有していると、BOSSに挑戦する際に有利なバフを獲得できます。" />
+  <HelpSubTitleContentSetting id="1120610" sub_title_id="11206" />
+  <HelpSubTitleContentSetting id="1120611" sub_title_id="11206" content="報酬について、" />
+  <HelpSubTitleContentSetting id="1120612" sub_title_id="11206" content="同盟メンバーが与えた累計ダメージのランキング順位に応じて、称号や報酬を獲得できます。" />
+  <HelpSubTitleContentSetting id="1120613" sub_title_id="11206" content="ランキング報酬は開催期間終了後に順次配布されます。" />
   <HelpSubTitleContentSetting id="1130101" sub_title_id="11301" content="「闘技場1vs1」はプレイヤー間で競い合います。" />
   <HelpSubTitleContentSetting id="1130102" sub_title_id="11301" content="戦闘に勝利するとポイントが増え、敗北するとポイントが減ります。" />
   <HelpSubTitleContentSetting id="1130103" sub_title_id="11301" content="ポイントによって、毎月ランキングが確定して、報酬を獲得できます。" />

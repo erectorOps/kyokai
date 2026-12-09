@@ -1188,6 +1188,21 @@
   <MonsterActionSetting id="40124" info="残り90秒" type="剩餘時間低於" value="90" skill_id="4012401" />
   <MonsterActionSetting id="40124" info="残り60秒" type="剩餘時間低於" value="60" skill_id="4012402" />
   <MonsterActionSetting id="40124" info="残り30秒" type="剩餘時間低於" value="30" skill_id="4012403" />
+  <MonsterActionSetting id="81701" info="残り90秒" type="剩餘時間低於" value="90" skill_id="8170101" />
+  <MonsterActionSetting id="81701" info="残り60秒" type="剩餘時間低於" value="60" skill_id="8170102" />
+  <MonsterActionSetting id="81701" info="残り30秒" type="剩餘時間低於" value="30" skill_id="8170103" />
+  <MonsterActionSetting id="81702" info="残り90秒" type="剩餘時間低於" value="90" skill_id="8170201" />
+  <MonsterActionSetting id="81702" info="残り60秒" type="剩餘時間低於" value="60" skill_id="8170202" />
+  <MonsterActionSetting id="81702" info="残り30秒" type="剩餘時間低於" value="30" skill_id="8170203" />
+  <MonsterActionSetting id="81703" info="残り90秒" type="剩餘時間低於" value="90" skill_id="8170301" />
+  <MonsterActionSetting id="81703" info="残り60秒" type="剩餘時間低於" value="60" skill_id="8170302" />
+  <MonsterActionSetting id="81703" info="残り30秒" type="剩餘時間低於" value="30" skill_id="8170303" />
+  <MonsterActionSetting id="81704" info="残り90秒" type="剩餘時間低於" value="90" skill_id="8170401" />
+  <MonsterActionSetting id="81704" info="残り60秒" type="剩餘時間低於" value="60" skill_id="8170402" />
+  <MonsterActionSetting id="81704" info="残り30秒" type="剩餘時間低於" value="30" skill_id="8170403" />
+  <MonsterActionSetting id="81705" info="残り45秒" type="剩餘時間低於" value="45" skill_id="8170401" />
+  <MonsterActionSetting id="81705" info="残り30秒" type="剩餘時間低於" value="30" skill_id="8170402" />
+  <MonsterActionSetting id="81705" info="残り15秒" type="剩餘時間低於" value="15" skill_id="8170403" />
   <MonsterActionSetting id="41001" type="剩餘時間低於" value="90" skill_id="4100101" />
   <MonsterActionSetting id="41001" type="剩餘時間低於" value="60" skill_id="4100102" />
   <MonsterActionSetting id="41001" type="剩餘時間低於" value="30" skill_id="4100103" />

@@ -335,5 +335,12 @@
   <StageWorldSetting id="5263" opposite_stage_world_id1="0" opposite_stage_world_id2="0" arrive_id="2263" name="【いいおπの日】特別クエスト" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
   <StageWorldSetting id="5264" opposite_stage_world_id1="0" opposite_stage_world_id2="0" arrive_id="2264" name="【Fanzine】クエスト" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
   <StageWorldSetting id="5364" opposite_stage_world_id1="0" opposite_stage_world_id2="0" arrive_id="2364" name="《復刻》エルロンの収穫祭" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
+  <StageWorldSetting id="5265" opposite_stage_world_id1="5465" opposite_stage_world_id2="5565" arrive_id="2265" name="晴れぬ未練、揺蕩う世界" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
+  <StageWorldSetting id="5465" opposite_stage_world_id1="5265" opposite_stage_world_id2="5565" arrive_id="2265" name="晴れぬ未練、揺蕩う世界-後半" world_type="活動_困難" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
+  <StageWorldSetting id="5565" opposite_stage_world_id1="5265" opposite_stage_world_id2="5465" arrive_id="2265" name="晴れぬ未練、揺蕩う世界（Hard）" world_type="活動_非常困難" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
+  <StageWorldSetting id="5365" opposite_stage_world_id1="0" opposite_stage_world_id2="0" arrive_id="2365" name="《復刻》恵めよ、さらば与えられん" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
+  <StageWorldSetting id="5266" opposite_stage_world_id1="0" opposite_stage_world_id2="0" arrive_id="2266" name="《お宝探し》晴れぬ未練、揺蕩う世界" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
+  <StageWorldSetting id="5267" opposite_stage_world_id1="0" opposite_stage_world_id2="0" arrive_id="2267" name="物資調達" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
+  <StageWorldSetting id="5367" opposite_stage_world_id1="0" opposite_stage_world_id2="0" arrive_id="2367" name="《復刻》聖夜祭にクッキーを" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
   <StageWorldSetting id="99991" opposite_stage_world_id1="0" opposite_stage_world_id2="0" arrive_id="99991" name="測試木樁" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
 </root>

@@ -80,13 +80,13 @@
   <SystemSetting def="基礎角色數限制" val="150" />
   <SystemSetting def="基礎道具數限制" val="1000" />
   <SystemSetting def="AP回復商品群組" val="101" />
-  <SystemSetting def="AP回復優惠開始時間" val="2026/10/23 03:00:00" />
-  <SystemSetting def="AP回復優惠結束時間" val="2026/11/02 03:00:00" />
+  <SystemSetting def="AP回復優惠開始時間" val="2026/11/20 03:00:00" />
+  <SystemSetting def="AP回復優惠結束時間" val="2026/12/11 03:00:00" />
   <SystemSetting def="AP回復優惠商品群組" val="102" />
   <SystemSetting def="AP回復優惠額度" val="50" />
   <SystemSetting def="BP回復商品群組" val="201" />
-  <SystemSetting def="BP回復優惠開始時間" val="2026/10/23 03:00:00" />
-  <SystemSetting def="BP回復優惠結束時間" val="2026/11/02 03:00:00" />
+  <SystemSetting def="BP回復優惠開始時間" val="2026/11/20 03:00:00" />
+  <SystemSetting def="BP回復優惠結束時間" val="2026/12/11 03:00:00" />
   <SystemSetting def="BP回復優惠商品群組" val="202" />
   <SystemSetting def="BP回復優惠額度" val="50" />
   <SystemSetting def="道具欄位擴充商品群組" val="1101" />
@@ -99,8 +99,8 @@
   <SystemSetting def="投裝備套組擴充商品群組" val="1151" />
   <SystemSetting def="共通裝備套組擴充商品群組" val="1156" />
   <SystemSetting def="資源收集重置商品群組" val="501" />
-  <SystemSetting def="資源收集重置優惠開始時間" val="2026/11/08 03:00:00" />
-  <SystemSetting def="資源收集重置優惠結束時間" val="2026/11/15 03:00:00" />
+  <SystemSetting def="資源收集重置優惠開始時間" val="2026/11/27 03:00:00" />
+  <SystemSetting def="資源收集重置優惠結束時間" val="2026/12/03 03:00:00" />
   <SystemSetting def="資源收集重置優惠商品群組" val="502" />
   <SystemSetting def="資源收集重置優惠額度" val="50" />
   <SystemSetting def="遊戲幣購買商品群組" val="701" />
@@ -317,6 +317,7 @@
   <SystemSetting def="大型PVP分組數量" val="10" />
   <SystemSetting def="大型PVP排名群組" val="204" />
   <SystemSetting def="公會戰排名群組" val="110" />
+  <SystemSetting def="公會戰競擊排名群組" val="111" />
   <SystemSetting def="PVP歷史積分群組" val="202" />
   <SystemSetting def="PVP積分群組" val="203" />
   <SystemSetting def="大型PVP歷史積分群組" val="205" />
@@ -339,6 +340,7 @@
   <SystemSetting def="公會戰等待時間" val="0" />
   <SystemSetting def="公會戰補償秒數" val="10" />
   <SystemSetting def="公會戰結算秒數內計算補償" val="6" />
+  <SystemSetting def="公會戰競擊模式怪物編號" val="81705" />
   <SystemSetting def="預設前半稱號ID" val="1" />
   <SystemSetting def="預設後半稱號ID" val="2" />
   <SystemSetting def="預設單獨稱號ID" val="3" />
@@ -409,11 +411,18 @@
   <SystemSetting def="上限突破封蝋素材編號群組" val="7044/7045/7046" />
   <SystemSetting def="上限突破女神像素材編號群組" val="7047/7048/7049" />
   <SystemSetting def="上限突破秘薬素材編號群組" val="7050/7051/7052" />
+  <SystemSetting def="獲得加成道具好感度等級" val="10" />
+  <SystemSetting def="風屬性好感度加成道具ID" val="3391" />
+  <SystemSetting def="水屬性好感度加成道具ID" val="3392" />
+  <SystemSetting def="火屬性好感度加成道具ID" val="3393" />
+  <SystemSetting def="聖屬性好感度加成道具ID" val="3394" />
+  <SystemSetting def="魔屬性好感度加成道具ID" val="3395" />
+  <SystemSetting def="想屬性好感度加成道具ID" val="3396" />
   <SystemSetting def="裝備開放需求英雄等級" val="31" />
   <SystemSetting def="飾品2格開放需求英雄等級" val="41" />
   <SystemSetting def="飾品4格開放需求英雄等級" val="51" />
   <SystemSetting def="飾品5格開放需求英雄等級" val="61" />
-  <SystemSetting def="新角色影片名稱" val="PS8_hero_2344.mp4" />
+  <SystemSetting def="新角色影片名稱" val="PS8_hero_2350.mp4" />
   <SystemSetting def="新角色影片更換時間" />
   <SystemSetting def="新角色影片更換名稱" />
   <SystemSetting def="新角色影片名稱2" />
@@ -518,8 +527,8 @@
   <SystemSetting def="覺醒需求英雄等級" val="100" />
   <SystemSetting def="覺醒需求英雄Grade" val="10" />
   <SystemSetting def="覺醒需求英雄好感度" val="4" />
-  <SystemSetting def="儲值表特殊頁籤開始時間" val="2026-11-08 00:00:00" />
-  <SystemSetting def="儲值表特殊頁籤結束時間" val="2026-11-15 00:00:00" />
+  <SystemSetting def="儲值表特殊頁籤開始時間" val="2026-11-24 11:00:00" />
+  <SystemSetting def="儲值表特殊頁籤結束時間" val="2026-12-03 11:00:00" />
   <SystemSetting def="儲值表特殊頁籤2開始時間" val="2025-11-20 11:00:00" />
   <SystemSetting def="儲值表特殊頁籤2結束時間" val="2025-11-27 11:00:00" />
   <SystemSetting def="RAID救援額外增加箱數" val="1" />
@@ -543,7 +552,7 @@
   <SystemSetting def="屬性塔角色使用次數上限" val="1" />
   <SystemSetting def="屬性塔重置道具ID" val="29" />
   <SystemSetting def="公式Discord網址" val="https://discord.gg/XeFK26FtrS" />
-  <SystemSetting def="黑色星期五交換所ID" val="2025" />
+  <SystemSetting def="黑色星期五交換所ID" val="2055" />
   <SystemSetting def="限界PVP轉換AP比率" val="1" />
   <SystemSetting def="限界PVP轉換BP比率" val="20" />
   <SystemSetting def="限界PVP勝利獲得積分" val="50" />

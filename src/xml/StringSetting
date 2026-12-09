@@ -274,6 +274,12 @@
   <StringSetting id="5201" text="飾品所持枠" />
   <StringSetting id="5219" text="パッシブ" />
   <StringSetting id="5220" text="パッシブ" />
+  <StringSetting id="5221" text="自身BUFF" />
+  <StringSetting id="5222" text="自身技能BUFF" />
+  <StringSetting id="5223" text="敵方技能BUFF" />
+  <StringSetting id="5224" text="友方技能BUFF" />
+  <StringSetting id="5225" text="場地BUFF" />
+  <StringSetting id="5226" text="同盟戰BUFF" />
   <StringSetting id="5241" text="{0}  {1}" />
   <StringSetting id="5243" text="LvがMAXになりました" />
   <StringSetting id="5244" text="レゴルが不足しています" />
@@ -294,6 +300,7 @@
   <StringSetting id="5260" text="能力解放" />
   <StringSetting id="5261" text="上限に達しました" />
   <StringSetting id="5263" text="キャ&lt;size=24&gt;ラ&lt;/size&gt;" />
+  <StringSetting id="5269" text="聖騎士覚醒" />
   <StringSetting id="5270" text="ウルティマ強化" />
   <StringSetting id="5271" text="必要な素材が不足しています" />
   <StringSetting id="5272" text="素材が不足してます" />
@@ -1323,6 +1330,7 @@
   <StringSetting id="15235" text="WishList対象決定" />
   <StringSetting id="15237" text="ウィッシュリストの決定回数は毎月1日3:00リセットします" />
   <StringSetting id="15241" text="奧義強化可能" />
+  <StringSetting id="15242" text="限定値引き" />
   <StringSetting id="16001" text="編&lt;size=24&gt;成&lt;/size&gt;" />
   <StringSetting id="16003" text="Pスキル" />
   <StringSetting id="16004" text="聖騎士" />
@@ -1366,7 +1374,7 @@
   <StringSetting id="16042" text="サポート中" />
   <StringSetting id="16043" text="編成中" />
   <StringSetting id="16044" text="特性効果がありません" />
-  <StringSetting id="16045" text="召喚者2名、聖騎士1名以上を編成してください&#xA;編成データを保存しますか？" />
+  <StringSetting id="16045" text="聖騎士1名以上を編成してください&#xA;編成データを保存しますか？" />
   <StringSetting id="16046" text="冒&lt;size=24&gt;険&lt;/size&gt;" />
   <StringSetting id="16047" text="スキップ" />
   <StringSetting id="16048" text="AP×{0}、{2}×{1} を消費して、&#xA;スキップしますか？" />
@@ -1939,6 +1947,13 @@
   <StringSetting id="21275" text="同盟戦チーム2" />
   <StringSetting id="21276" text="同盟戦チーム3" />
   <StringSetting id="21277" text="協力聖騎士" />
+  <StringSetting id="21278" text="BOSS {0} 体以上討伐で解放" />
+  <StringSetting id="21279" text="同盟競擊戦チーム1" />
+  <StringSetting id="21280" text="同盟競擊戦チーム2" />
+  <StringSetting id="21281" text="同盟競擊戦チーム3" />
+  <StringSetting id="21282" text="出撃履歴は最新50件まで確認できます" />
+  <StringSetting id="21283" text="個人ダメージ" />
+  <StringSetting id="21284" text="合計ダメージ" />
   <StringSetting id="21501" text="盟主" />
   <StringSetting id="21502" text="副盟主" />
   <StringSetting id="21511" text="メンバー" />
@@ -2116,7 +2131,7 @@
   <StringSetting id="29256" text="期間限定" />
   <StringSetting id="29258" text="おπの月" />
   <StringSetting id="29259" text="一周年記念" />
-  <StringSetting id="29260" text="いいおπの日" />
+  <StringSetting id="29260" text="BF" />
   <StringSetting id="29261" text="特殊頁籤2" />
   <StringSetting id="30001" text="BOSS" />
   <StringSetting id="30002" text="出撃履歴" />
@@ -2202,6 +2217,10 @@
   <StringSetting id="30174" text="同盟戦挑戦回数已恢復" />
   <StringSetting id="30175" text="アイテムが不足しています" />
   <StringSetting id="30176" text="同盟戦挑戦回数已滿" />
+  <StringSetting id="30177" text="スコアアタック{0}ランキング報酬" />
+  <StringSetting id="30178" text="所属している同盟が同盟競擊戦{0}で&#xA;{1}位を獲得しました" />
+  <StringSetting id="30179" text="ボス討伐" />
+  <StringSetting id="30180" text="スコアアタック" />
   <StringSetting id="30501" text="{0}のお知らせ" />
   <StringSetting id="30502" text="{1}日目の報酬：{0}" />
   <StringSetting id="30503" text="{0}" />
@@ -3370,6 +3389,8 @@
   <StringSetting id="57073" text="装備の錬粉が不足しています" />
   <StringSetting id="57074" text="武器Lvが上限に達しています" />
   <StringSetting id="57075" text="選択数" />
+  <StringSetting id="57076" text="いずれか" />
+  <StringSetting id="57077" text="すべて" />
   <StringSetting id="57101" text="装備プラン" />
   <StringSetting id="57102" text="新プラン" />
   <StringSetting id="57103" text="新規作成" />
@@ -3801,7 +3822,7 @@
   <StringSetting id="66005" text="Lv購入" />
   <StringSetting id="66006" text="交換所" />
   <StringSetting id="66007" text="アップグレード" />
-  <StringSetting id="66008" text="シーズン期間：2026/12/03 11:00まで" />
+  <StringSetting id="66008" text="シーズン期間：2027/03/04 11:00まで" />
   <StringSetting id="66009" text="開催期間：{0}まで" />
   <StringSetting id="66010" text="デイリー" />
   <StringSetting id="66011" text="ウィークリー" />

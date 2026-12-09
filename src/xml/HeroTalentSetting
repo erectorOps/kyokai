@@ -26488,4 +26488,466 @@
     <talent>2344114</talent>
     <talent>2344115</talent>
   </HeroTalentSetting>
+  <HeroTalentSetting id="2345" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +27" grade="1" need_lv="0" hp="0" atk="27" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2345011</talent>
+    <talent>2345012</talent>
+    <talent>2345013</talent>
+    <talent>2345014</talent>
+    <talent>2345015</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2345" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +213" grade="2" need_lv="31" hp="213" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2345021</talent>
+    <talent>2345022</talent>
+    <talent>2345023</talent>
+    <talent>2345024</talent>
+    <talent>2345025</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2345" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +37" grade="3" need_lv="31" hp="0" atk="37" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2345031</talent>
+    <talent>2345032</talent>
+    <talent>2345033</talent>
+    <talent>2345034</talent>
+    <talent>2345035</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2345" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +284" grade="4" need_lv="41" hp="284" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2345041</talent>
+    <talent>2345042</talent>
+    <talent>2345043</talent>
+    <talent>2345044</talent>
+    <talent>2345045</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2345" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +48" grade="5" need_lv="41" hp="0" atk="48" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2345051</talent>
+    <talent>2345052</talent>
+    <talent>2345053</talent>
+    <talent>2345054</talent>
+    <talent>2345055</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2345" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +355" grade="6" need_lv="51" hp="355" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2345061</talent>
+    <talent>2345062</talent>
+    <talent>2345063</talent>
+    <talent>2345064</talent>
+    <talent>2345065</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2345" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +59" grade="7" need_lv="61" hp="0" atk="59" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2345071</talent>
+    <talent>2345072</talent>
+    <talent>2345073</talent>
+    <talent>2345074</talent>
+    <talent>2345075</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2345" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +426" grade="8" need_lv="71" hp="426" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2345081</talent>
+    <talent>2345082</talent>
+    <talent>2345083</talent>
+    <talent>2345084</talent>
+    <talent>2345085</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2345" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +70" grade="9" need_lv="81" hp="0" atk="70" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2345091</talent>
+    <talent>2345092</talent>
+    <talent>2345093</talent>
+    <talent>2345094</talent>
+    <talent>2345095</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2345" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +497" grade="10" need_lv="81" hp="497" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2345101</talent>
+    <talent>2345102</talent>
+    <talent>2345103</talent>
+    <talent>2345104</talent>
+    <talent>2345105</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2345" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +80" grade="11" need_lv="91" hp="0" atk="80" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2345111</talent>
+    <talent>2345112</talent>
+    <talent>2345113</talent>
+    <talent>2345114</talent>
+    <talent>2345115</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2346" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +199" grade="1" need_lv="0" hp="199" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2346011</talent>
+    <talent>2346012</talent>
+    <talent>2346013</talent>
+    <talent>2346014</talent>
+    <talent>2346015</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2346" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="2" need_lv="31" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2346021</talent>
+    <talent>2346022</talent>
+    <talent>2346023</talent>
+    <talent>2346024</talent>
+    <talent>2346025</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2346" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +279" grade="3" need_lv="31" hp="279" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2346031</talent>
+    <talent>2346032</talent>
+    <talent>2346033</talent>
+    <talent>2346034</talent>
+    <talent>2346035</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2346" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="4" need_lv="41" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2346041</talent>
+    <talent>2346042</talent>
+    <talent>2346043</talent>
+    <talent>2346044</talent>
+    <talent>2346045</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2346" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +358" grade="5" need_lv="41" hp="358" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2346051</talent>
+    <talent>2346052</talent>
+    <talent>2346053</talent>
+    <talent>2346054</talent>
+    <talent>2346055</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2346" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="6" need_lv="51" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2346061</talent>
+    <talent>2346062</talent>
+    <talent>2346063</talent>
+    <talent>2346064</talent>
+    <talent>2346065</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2346" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +438" grade="7" need_lv="61" hp="438" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2346071</talent>
+    <talent>2346072</talent>
+    <talent>2346073</talent>
+    <talent>2346074</talent>
+    <talent>2346075</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2346" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="8" need_lv="71" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2346081</talent>
+    <talent>2346082</talent>
+    <talent>2346083</talent>
+    <talent>2346084</talent>
+    <talent>2346085</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2346" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +517" grade="9" need_lv="81" hp="517" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2346091</talent>
+    <talent>2346092</talent>
+    <talent>2346093</talent>
+    <talent>2346094</talent>
+    <talent>2346095</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2346" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="10" need_lv="81" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2346101</talent>
+    <talent>2346102</talent>
+    <talent>2346103</talent>
+    <talent>2346104</talent>
+    <talent>2346105</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2346" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +597" grade="11" need_lv="91" hp="597" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2346111</talent>
+    <talent>2346112</talent>
+    <talent>2346113</talent>
+    <talent>2346114</talent>
+    <talent>2346115</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2347" name="ボーナス_魔法攻撃" icon="Talent001/BOUNS_Matk" describe="アビリティ5つ解放で、魔法攻撃 +23" grade="1" need_lv="0" hp="0" atk="0" matk="23" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2347011</talent>
+    <talent>2347012</talent>
+    <talent>2347013</talent>
+    <talent>2347014</talent>
+    <talent>2347015</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2347" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="2" need_lv="31" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2347021</talent>
+    <talent>2347022</talent>
+    <talent>2347023</talent>
+    <talent>2347024</talent>
+    <talent>2347025</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2347" name="ボーナス_魔法攻撃" icon="Talent001/BOUNS_Matk" describe="アビリティ5つ解放で、魔法攻撃 +32" grade="3" need_lv="31" hp="0" atk="0" matk="32" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2347031</talent>
+    <talent>2347032</talent>
+    <talent>2347033</talent>
+    <talent>2347034</talent>
+    <talent>2347035</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2347" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="4" need_lv="41" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2347041</talent>
+    <talent>2347042</talent>
+    <talent>2347043</talent>
+    <talent>2347044</talent>
+    <talent>2347045</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2347" name="ボーナス_魔法攻撃" icon="Talent001/BOUNS_Matk" describe="アビリティ5つ解放で、魔法攻撃 +41" grade="5" need_lv="41" hp="0" atk="0" matk="41" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2347051</talent>
+    <talent>2347052</talent>
+    <talent>2347053</talent>
+    <talent>2347054</talent>
+    <talent>2347055</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2347" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="6" need_lv="51" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2347061</talent>
+    <talent>2347062</talent>
+    <talent>2347063</talent>
+    <talent>2347064</talent>
+    <talent>2347065</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2347" name="ボーナス_魔法攻撃" icon="Talent001/BOUNS_Matk" describe="アビリティ5つ解放で、魔法攻撃 +50" grade="7" need_lv="61" hp="0" atk="0" matk="50" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2347071</talent>
+    <talent>2347072</talent>
+    <talent>2347073</talent>
+    <talent>2347074</talent>
+    <talent>2347075</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2347" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="8" need_lv="71" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2347081</talent>
+    <talent>2347082</talent>
+    <talent>2347083</talent>
+    <talent>2347084</talent>
+    <talent>2347085</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2347" name="ボーナス_魔法攻撃" icon="Talent001/BOUNS_Matk" describe="アビリティ5つ解放で、魔法攻撃 +59" grade="9" need_lv="81" hp="0" atk="0" matk="59" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2347091</talent>
+    <talent>2347092</talent>
+    <talent>2347093</talent>
+    <talent>2347094</talent>
+    <talent>2347095</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2347" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="10" need_lv="81" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2347101</talent>
+    <talent>2347102</talent>
+    <talent>2347103</talent>
+    <talent>2347104</talent>
+    <talent>2347105</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2347" name="ボーナス_魔法攻撃" icon="Talent001/BOUNS_Matk" describe="アビリティ5つ解放で、魔法攻撃 +68" grade="11" need_lv="91" hp="0" atk="0" matk="68" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2347111</talent>
+    <talent>2347112</talent>
+    <talent>2347113</talent>
+    <talent>2347114</talent>
+    <talent>2347115</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2348" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +25" grade="1" need_lv="0" hp="0" atk="25" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2348011</talent>
+    <talent>2348012</talent>
+    <talent>2348013</talent>
+    <talent>2348014</talent>
+    <talent>2348015</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2348" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="2" need_lv="31" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2348021</talent>
+    <talent>2348022</talent>
+    <talent>2348023</talent>
+    <talent>2348024</talent>
+    <talent>2348025</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2348" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +35" grade="3" need_lv="31" hp="0" atk="35" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2348031</talent>
+    <talent>2348032</talent>
+    <talent>2348033</talent>
+    <talent>2348034</talent>
+    <talent>2348035</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2348" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="4" need_lv="41" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2348041</talent>
+    <talent>2348042</talent>
+    <talent>2348043</talent>
+    <talent>2348044</talent>
+    <talent>2348045</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2348" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +45" grade="5" need_lv="41" hp="0" atk="45" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2348051</talent>
+    <talent>2348052</talent>
+    <talent>2348053</talent>
+    <talent>2348054</talent>
+    <talent>2348055</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2348" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="6" need_lv="51" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2348061</talent>
+    <talent>2348062</talent>
+    <talent>2348063</talent>
+    <talent>2348064</talent>
+    <talent>2348065</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2348" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +55" grade="7" need_lv="61" hp="0" atk="55" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2348071</talent>
+    <talent>2348072</talent>
+    <talent>2348073</talent>
+    <talent>2348074</talent>
+    <talent>2348075</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2348" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="8" need_lv="71" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2348081</talent>
+    <talent>2348082</talent>
+    <talent>2348083</talent>
+    <talent>2348084</talent>
+    <talent>2348085</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2348" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +65" grade="9" need_lv="81" hp="0" atk="65" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2348091</talent>
+    <talent>2348092</talent>
+    <talent>2348093</talent>
+    <talent>2348094</talent>
+    <talent>2348095</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2348" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="10" need_lv="81" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2348101</talent>
+    <talent>2348102</talent>
+    <talent>2348103</talent>
+    <talent>2348104</talent>
+    <talent>2348105</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2348" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +75" grade="11" need_lv="91" hp="0" atk="75" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2348111</talent>
+    <talent>2348112</talent>
+    <talent>2348113</talent>
+    <talent>2348114</talent>
+    <talent>2348115</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2349" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +183" grade="1" need_lv="0" hp="183" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2349011</talent>
+    <talent>2349012</talent>
+    <talent>2349013</talent>
+    <talent>2349014</talent>
+    <talent>2349015</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2349" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="2" need_lv="31" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2349021</talent>
+    <talent>2349022</talent>
+    <talent>2349023</talent>
+    <talent>2349024</talent>
+    <talent>2349025</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2349" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +256" grade="3" need_lv="31" hp="256" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2349031</talent>
+    <talent>2349032</talent>
+    <talent>2349033</talent>
+    <talent>2349034</talent>
+    <talent>2349035</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2349" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="4" need_lv="41" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2349041</talent>
+    <talent>2349042</talent>
+    <talent>2349043</talent>
+    <talent>2349044</talent>
+    <talent>2349045</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2349" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +329" grade="5" need_lv="41" hp="329" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2349051</talent>
+    <talent>2349052</talent>
+    <talent>2349053</talent>
+    <talent>2349054</talent>
+    <talent>2349055</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2349" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="6" need_lv="51" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2349061</talent>
+    <talent>2349062</talent>
+    <talent>2349063</talent>
+    <talent>2349064</talent>
+    <talent>2349065</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2349" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +402" grade="7" need_lv="61" hp="402" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2349071</talent>
+    <talent>2349072</talent>
+    <talent>2349073</talent>
+    <talent>2349074</talent>
+    <talent>2349075</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2349" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="8" need_lv="71" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2349081</talent>
+    <talent>2349082</talent>
+    <talent>2349083</talent>
+    <talent>2349084</talent>
+    <talent>2349085</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2349" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +475" grade="9" need_lv="81" hp="475" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2349091</talent>
+    <talent>2349092</talent>
+    <talent>2349093</talent>
+    <talent>2349094</talent>
+    <talent>2349095</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2349" name="ボーナス_MP消費減少" icon="Talent001/BOUNS_MpCostDown" describe="アビリティ5つ解放で、MP減少 +1" grade="10" need_lv="81" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="1">
+    <talent>2349101</talent>
+    <talent>2349102</talent>
+    <talent>2349103</talent>
+    <talent>2349104</talent>
+    <talent>2349105</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2349" name="ボーナス_HP" icon="Talent001/BOUNS_HP" describe="アビリティ5つ解放で、HP +548" grade="11" need_lv="91" hp="548" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2349111</talent>
+    <talent>2349112</talent>
+    <talent>2349113</talent>
+    <talent>2349114</talent>
+    <talent>2349115</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2350" name="ボーナス_魔法攻撃" icon="Talent001/BOUNS_Matk" describe="アビリティ5つ解放で、魔法攻撃 +27" grade="1" need_lv="0" hp="0" atk="0" matk="27" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2350011</talent>
+    <talent>2350012</talent>
+    <talent>2350013</talent>
+    <talent>2350014</talent>
+    <talent>2350015</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2350" name="ボーナス_魔法クリティカル" icon="Talent001/BOUNS_MatkCrit" describe="アビリティ5つ解放で、魔法クリティカル +5" grade="2" need_lv="31" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="5" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2350021</talent>
+    <talent>2350022</talent>
+    <talent>2350023</talent>
+    <talent>2350024</talent>
+    <talent>2350025</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2350" name="ボーナス_魔法攻撃" icon="Talent001/BOUNS_Matk" describe="アビリティ5つ解放で、魔法攻撃 +37" grade="3" need_lv="31" hp="0" atk="0" matk="37" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2350031</talent>
+    <talent>2350032</talent>
+    <talent>2350033</talent>
+    <talent>2350034</talent>
+    <talent>2350035</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2350" name="ボーナス_魔法クリティカル" icon="Talent001/BOUNS_MatkCrit" describe="アビリティ5つ解放で、魔法クリティカル +6" grade="4" need_lv="41" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="6" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2350041</talent>
+    <talent>2350042</talent>
+    <talent>2350043</talent>
+    <talent>2350044</talent>
+    <talent>2350045</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2350" name="ボーナス_魔法攻撃" icon="Talent001/BOUNS_Matk" describe="アビリティ5つ解放で、魔法攻撃 +48" grade="5" need_lv="41" hp="0" atk="0" matk="48" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2350051</talent>
+    <talent>2350052</talent>
+    <talent>2350053</talent>
+    <talent>2350054</talent>
+    <talent>2350055</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2350" name="ボーナス_魔法クリティカル" icon="Talent001/BOUNS_MatkCrit" describe="アビリティ5つ解放で、魔法クリティカル +8" grade="6" need_lv="51" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="8" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2350061</talent>
+    <talent>2350062</talent>
+    <talent>2350063</talent>
+    <talent>2350064</talent>
+    <talent>2350065</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2350" name="ボーナス_魔法攻撃" icon="Talent001/BOUNS_Matk" describe="アビリティ5つ解放で、魔法攻撃 +59" grade="7" need_lv="61" hp="0" atk="0" matk="59" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2350071</talent>
+    <talent>2350072</talent>
+    <talent>2350073</talent>
+    <talent>2350074</talent>
+    <talent>2350075</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2350" name="ボーナス_魔法クリティカル" icon="Talent001/BOUNS_MatkCrit" describe="アビリティ5つ解放で、魔法クリティカル +9" grade="8" need_lv="71" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="9" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2350081</talent>
+    <talent>2350082</talent>
+    <talent>2350083</talent>
+    <talent>2350084</talent>
+    <talent>2350085</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2350" name="ボーナス_魔法攻撃" icon="Talent001/BOUNS_Matk" describe="アビリティ5つ解放で、魔法攻撃 +70" grade="9" need_lv="81" hp="0" atk="0" matk="70" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2350091</talent>
+    <talent>2350092</talent>
+    <talent>2350093</talent>
+    <talent>2350094</talent>
+    <talent>2350095</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2350" name="ボーナス_魔法クリティカル" icon="Talent001/BOUNS_MatkCrit" describe="アビリティ5つ解放で、魔法クリティカル +11" grade="10" need_lv="81" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="11" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2350101</talent>
+    <talent>2350102</talent>
+    <talent>2350103</talent>
+    <talent>2350104</talent>
+    <talent>2350105</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2350" name="ボーナス_魔法攻撃" icon="Talent001/BOUNS_Matk" describe="アビリティ5つ解放で、魔法攻撃 +80" grade="11" need_lv="91" hp="0" atk="0" matk="80" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2350111</talent>
+    <talent>2350112</talent>
+    <talent>2350113</talent>
+    <talent>2350114</talent>
+    <talent>2350115</talent>
+  </HeroTalentSetting>
 </root>
