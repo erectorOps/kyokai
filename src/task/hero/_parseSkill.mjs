@@ -953,26 +953,29 @@ export const parseSkill = (sid, lv, kf) => {
 
   // 変化後スキル・同盟戦スキルのバフはゲーム側の説明文で{30}以降の番号で参照される
   // スキル毎に12番ずつ、バフA～Dで3番ずつ割り当てられ、先頭が効果時間、次が効果内容
-  for (const [keyname, offset] of [
+  // バフEは別枠で、同盟戦スキルは{90}から(変化後スキルのE枠は使用例がないため未対応)
+  for (const [keyname, offset, offsetE] of [
     ["@_change_skill_id_a", 30],
     ["@_change_skill_id_b", 42],
     ["@_change_skill_id_c", 54],
-    ["@_guild_war_skill_id", 66]]) {
+    ["@_guild_war_skill_id", 66, 90]]) {
     if (!s[keyname] || s[keyname] === "0") continue;
     const c = kf.SkillSetting.find(item => item['@_id'] === s[keyname]);
     if (!c) continue;
-    ['A', 'B', 'C', 'D'].forEach((slot, i) => {
+    const slots = [['A', offset], ['B', offset + 3], ['C', offset + 6], ['D', offset + 9]];
+    if (offsetE !== undefined) slots.push(['E', offsetE]);
+    for (const [slot, tokenIndex] of slots) {
       const buffId = c['@_buff_id'+slot];
-      if (!buffId || buffId === "0") return;
-      const durToken = "{"+(offset + i * 3)+"}";
-      const buffToken = "{"+(offset + i * 3 + 1)+"}";
+      if (!buffId || buffId === "0") continue;
+      const durToken = "{"+tokenIndex+"}";
+      const buffToken = "{"+(tokenIndex + 1)+"}";
       const buffDur = c['@_buff_dur'+slot];
       text = text.replaceAll(durToken, buffDur);
       const buff = kf.BuffSetting.find(item => item['@_id'] === buffId);
       if (buff !== undefined && text.includes(buffToken)) {
         text = text.replaceAll(buffToken, parseBuff(buff, lv, {id: buffId, duration: buffDur, if: c['@_buff_if'+slot], target: c['@_buff_target'+slot], skillTarget: c["@_target"], kf: kf}));
       }
-    });
+    }
   }
 
   // ◯◯か◯◯のスキル

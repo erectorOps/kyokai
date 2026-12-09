@@ -147,6 +147,9 @@ export class HeroContents {
     // 基礎パラメータの計算
 
     const awakeEntity = kf.HeroAwakeSetting.find(item => item['@_id'] === group && item['@_open'] == "true");
+    // 絆MAXボーナス装備は属性ごとの共通アイテム(SystemSettingの「{属性}屬性好感度加成道具ID」)
+    const gpTokenId = kf.SystemSetting.find(item => item['@_def'] === heroGroup['@_attr'] + '屬性好感度加成道具ID')['@_val'];
+    const gpEquip = kf.EquipSetting.find(item => item['@_id'] === gpTokenId);
 
     for (const paramName of paramNameList) {
       let v = 0;
@@ -190,8 +193,6 @@ export class HeroContents {
 
       // 絆MAXボーナス
       if (Util.statisticConvTable[paramName]) {
-        const gpTokenId = maxGp["@_gp_token_id"];
-        const gpEquip = kf.EquipSetting.find(item => item['@_id'] === gpTokenId);
         if (gpEquip['@_main_statistic'] === Util.statisticConvTable[paramName]) {
           v += parseInt(gpEquip['@_main_statistic_value']);
         }
