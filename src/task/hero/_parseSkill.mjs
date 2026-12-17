@@ -921,6 +921,9 @@ export const parseSkill = (sid, lv, kf) => {
         }
 
         checkMp(buff, lv, {id: buffId, duration: buffDur, if: buffIf, target: buffTarget, skillTarget: s["@_target"]});
+      } else {
+        // 参照先のバフデータが無い場合、ゲーム側では空文字で表示される
+        text = text.replace(postFix[1], "");
       }
     }
   }
@@ -942,9 +945,7 @@ export const parseSkill = (sid, lv, kf) => {
             if (buffId) {
               text = text.replace(postFix[2], buffDur);
               const buff = kf.BuffSetting.find(item => item['@_id'] === buffId);
-              if (buff !== undefined) {
-                text = text.replace(postFix[1], parseBuff(buff, lv, {id: buffId, duration: buffDur, if: buffIf, target: buffTarget, skillTarget: s["@_target"], kf: kf}));
-              }
+              text = text.replace(postFix[1], buff !== undefined ? parseBuff(buff, lv, {id: buffId, duration: buffDur, if: buffIf, target: buffTarget, skillTarget: s["@_target"], kf: kf}) : "");
             }
         }
       }
@@ -972,8 +973,8 @@ export const parseSkill = (sid, lv, kf) => {
       const buffDur = c['@_buff_dur'+slot];
       text = text.replaceAll(durToken, buffDur);
       const buff = kf.BuffSetting.find(item => item['@_id'] === buffId);
-      if (buff !== undefined && text.includes(buffToken)) {
-        text = text.replaceAll(buffToken, parseBuff(buff, lv, {id: buffId, duration: buffDur, if: c['@_buff_if'+slot], target: c['@_buff_target'+slot], skillTarget: c["@_target"], kf: kf}));
+      if (text.includes(buffToken)) {
+        text = text.replaceAll(buffToken, buff !== undefined ? parseBuff(buff, lv, {id: buffId, duration: buffDur, if: c['@_buff_if'+slot], target: c['@_buff_target'+slot], skillTarget: c["@_target"], kf: kf}) : "");
       }
     }
   }
