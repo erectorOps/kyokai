@@ -35,132 +35,167 @@
     <function_val>0</function_val>
     <function_val>0</function_val>
   </BannerSetting>
-  <BannerSetting id="8" page="お得" banner_type="公會戰" small_banner_img="activity-banner-2167/活動_同盟戦_320x88" big_banner_img="activity-banner-2167/活動_同盟戦_804x434">
+  <BannerSetting id="8" page="お得" banner_type="商品" small_banner_img="activity-banner-2169/活動SET_おまけ付き共通チケットセット_320x88" big_banner_img="activity-banner-2169/活動SET_おまけ付き共通チケットセット_804x434">
+    <function_val>kyoweb_event144_7</function_val>
+    <function_val>0</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="9" page="お得" banner_type="商品" small_banner_img="activity-banner-2169/活動_極みの塔解放_320x88" big_banner_img="activity-banner-2169/活動_極みの塔解放_804x434">
     <function_val>0</function_val>
     <function_val>0</function_val>
     <function_val>0</function_val>
   </BannerSetting>
-  <BannerSetting id="9" page="お得" banner_type="商品" small_banner_img="activity-banner-2167/説明_スコアアタック說明_320x88" big_banner_img="activity-banner-2167/説明_スコアアタック說明_804x434">
+  <BannerSetting id="10" page="お得" banner_type="活動" small_banner_img="activity-banner-2169/活動_創造と、破壊と(無限討伐戦)_320x88" big_banner_img="activity-banner-2169/活動_創造と、破壊と(無限討伐戦)_804x434">
+    <function_val>700014</function_val>
+    <function_val>0</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="11" page="お得" banner_type="活動" small_banner_img="activity-banner-2169/活動_誰ぞ聖夜の恵み手よ(復刻)_320x88" big_banner_img="activity-banner-2169/活動_誰ぞ聖夜の恵み手よ(復刻)_804x434">
+    <function_val>900211</function_val>
+    <function_val>0</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="12" page="お得" banner_type="活動" small_banner_img="activity-banner-2168/活動_新雪！ウルム村、雪合戦‼_320x88" big_banner_img="activity-banner-2168/活動_新雪！ウルム村、雪合戦‼_804x434">
+    <function_val>900210</function_val>
+    <function_val>0</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="13" page="お得" banner_type="限界戰" small_banner_img="activity-banner-2168/活動_競撃戦・火_320x88" big_banner_img="activity-banner-2168/活動_競撃戦・火_804x434">
     <function_val>0</function_val>
     <function_val>0</function_val>
     <function_val>0</function_val>
   </BannerSetting>
-  <BannerSetting id="10" page="お得" banner_type="活動" small_banner_img="activity-banner-2167/活動_物資調達_320x88" big_banner_img="activity-banner-2167/活動_物資調達_804x434">
-    <function_val>900208</function_val>
+  <BannerSetting id="14" page="召喚" banner_type="募集" small_banner_img="activity-banner-2169/召喚_創造と、破壊と(無限討伐戦)_320x88" big_banner_img="activity-banner-2169/召喚_創造と、破壊と(無限討伐戦)_804x434">
+    <function_val>405</function_val>
     <function_val>0</function_val>
     <function_val>0</function_val>
   </BannerSetting>
-  <BannerSetting id="11" page="お得" banner_type="活動" small_banner_img="activity-banner-2167/活動_聖夜祭にクッキーを(復刻)_320x88" big_banner_img="activity-banner-2167/活動_聖夜祭にクッキーを(復刻)_804x434">
-    <function_val>900209</function_val>
+  <BannerSetting id="15" page="召喚" banner_type="募集" small_banner_img="activity-banner-2169/召喚_誰ぞ聖夜の恵み手よ(復刻)_320x88" big_banner_img="activity-banner-2169/召喚_誰ぞ聖夜の恵み手よ(復刻)_804x434">
+    <function_val>406</function_val>
     <function_val>0</function_val>
     <function_val>0</function_val>
   </BannerSetting>
-  <BannerSetting id="12" page="お得" banner_type="活動" small_banner_img="activity-banner-2165/活動_晴れぬ未練、揺蕩う世界_320x88" big_banner_img="activity-banner-2165/活動_晴れぬ未練、揺蕩う世界_804x434">
-    <function_val>900205</function_val>
+  <BannerSetting id="16" page="召喚" banner_type="募集" small_banner_img="activity-banner-2169/召喚_極みの塔_攻略応援厳選召喚_320x88" big_banner_img="activity-banner-2169/召喚_極みの塔_攻略応援厳選召喚_804x434">
+    <function_val>407</function_val>
     <function_val>0</function_val>
     <function_val>0</function_val>
   </BannerSetting>
-  <BannerSetting id="13" page="お得" banner_type="限界戰" small_banner_img="activity-banner-2166/活動_異策戦・聖_320x88" big_banner_img="activity-banner-2166/活動_異策戦・聖_804x434">
+  <BannerSetting id="17" page="召喚" banner_type="募集" small_banner_img="activity-banner-2168/召喚_新雪！ウルム村、雪合戦‼_320x88" big_banner_img="activity-banner-2168/召喚_新雪！ウルム村、雪合戦‼_804x434">
+    <function_val>402</function_val>
+    <function_val>0</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="18" page="召喚" banner_type="募集" small_banner_img="activity-banner-2168/召喚_GAMES15周年記念_SSR10連確定召喚_320x88" big_banner_img="activity-banner-2168/召喚_GAMES15周年記念_SSR10連確定召喚_804x434">
+    <function_val>404</function_val>
+    <function_val>0</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="19" page="召喚" banner_type="募集" small_banner_img="activity-banner-2168/屬性pickup召喚_競撃戦応援_320x88" big_banner_img="activity-banner-2168/屬性pickup召喚_競撃戦応援_804x434">
+    <function_val>403</function_val>
+    <function_val>0</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="20" page="お得" banner_type="商品" small_banner_img="activity-banner-2169/活動SET_創造と、破壊と(無限討伐戦)_召喚チケットセット_320x88" big_banner_img="activity-banner-2169/活動SET_創造と、破壊と(無限討伐戦)_召喚チケットセット_804x434">
+    <function_val>kyoweb_event144_1</function_val>
+    <function_val>kyoweb_event144_2</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="21" page="お得" banner_type="商品" small_banner_img="activity-banner-2169/活動SET_創造と、破壊と(無限討伐戦)_育成応援セット_320x88" big_banner_img="activity-banner-2169/活動SET_創造と、破壊と(無限討伐戦)_育成応援セット_804x434">
+    <function_val>kyoweb_event144_3</function_val>
+    <function_val>kyoweb_event144_4</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="22" page="お得" banner_type="商品" small_banner_img="activity-banner-2169/活動SET_誰ぞ聖夜の恵み手よ(復刻)_召喚チケットセット_320x88" big_banner_img="activity-banner-2169/活動SET_誰ぞ聖夜の恵み手よ(復刻)_召喚チケットセット_804x434">
+    <function_val>kyoweb_event144_5</function_val>
+    <function_val>kyoweb_event144_6</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="23" page="お得" banner_type="商品" small_banner_img="activity-banner-2169/活動SET_極みの塔_召喚チケットセット_320x88" big_banner_img="activity-banner-2169/活動SET_極みの塔_召喚チケットセット_804x434">
+    <function_val>kyoweb_event144_8</function_val>
+    <function_val>kyoweb_event144_9</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="24" page="お得" banner_type="商品" small_banner_img="activity-banner-2169/活動SET_極みの塔_攻略応援セット_320x88" big_banner_img="activity-banner-2169/活動SET_極みの塔_攻略応援セット_804x434">
+    <function_val>kyoweb_event144_10</function_val>
+    <function_val>kyoweb_event144_11</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="25" page="お得" banner_type="商品" small_banner_img="activity-banner-2168/活動SET_新雪！ウルム村、雪合戦‼_召喚チケットセット_320x88" big_banner_img="activity-banner-2168/活動SET_新雪！ウルム村、雪合戦‼_召喚チケットセット_804x434">
+    <function_val>kyoweb_event143_1</function_val>
+    <function_val>kyoweb_event143_2</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="26" page="お得" banner_type="商品" small_banner_img="activity-banner-2168/活動SET_新雪！ウルム村、雪合戦‼_イベントセット_320x88" big_banner_img="activity-banner-2168/活動SET_新雪！ウルム村、雪合戦‼_イベントセット_804x434">
+    <function_val>kyoweb_event143_3</function_val>
+    <function_val>kyoweb_event143_4</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="27" page="お得" banner_type="商品" small_banner_img="activity-banner-2168/活動SET_新雪！ウルム村、雪合戦‼_イベントセット2_320x88" big_banner_img="activity-banner-2168/活動SET_新雪！ウルム村、雪合戦‼_イベントセット2_804x434">
+    <function_val>kyoweb_event143_5</function_val>
+    <function_val>kyoweb_event143_6</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="28" page="お得" banner_type="商品" small_banner_img="activity-banner-2168/活動SET_競撃戦・火_攻略応援セット_320x88" big_banner_img="activity-banner-2168/活動SET_競撃戦・火_攻略応援セット_804x434">
+    <function_val>kyoweb_event143_7</function_val>
+    <function_val>kyoweb_event143_8</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="29" page="お得" banner_type="商品" small_banner_img="activity-banner-2168/活動SET_GAMES15周年記念_SSR10連確定召喚セット_320x88" big_banner_img="activity-banner-2168/活動SET_GAMES15周年記念_SSR10連確定召喚セット_804x434">
+    <function_val>kyoweb_event143_9</function_val>
+    <function_val>0</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="30" page="お得" banner_type="活動" small_banner_img="activity-banner-2169/活動PASS_創造と、破壊と(無限討伐戦)_320x88" big_banner_img="activity-banner-2169/活動PASS_創造と、破壊と(無限討伐戦)_804x434">
+    <function_val>600158</function_val>
+    <function_val>0</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="31" page="お得" banner_type="活動" small_banner_img="activity-banner-2169/活動PASS_極みの塔_階層追加記念パス_320x88" big_banner_img="activity-banner-2169/活動PASS_極みの塔_階層追加記念パス_804x434">
+    <function_val>600159</function_val>
+    <function_val>0</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="32" page="お得" banner_type="活動" small_banner_img="activity-banner-2168/活動PASS_新雪！ウルム村、雪合戦‼_320x88" big_banner_img="activity-banner-2168/活動PASS_新雪！ウルム村、雪合戦‼_804x434">
+    <function_val>600157</function_val>
+    <function_val>0</function_val>
+    <function_val>0</function_val>
+  </BannerSetting>
+  <BannerSetting id="33" page="お得" banner_type="戰鬥通行證" small_banner_img="activity-banner-2167/季PASS_シーズンパス_320x88" big_banner_img="activity-banner-2167/季PASS_シーズンパス_804x434">
     <function_val>0</function_val>
     <function_val>0</function_val>
     <function_val>0</function_val>
   </BannerSetting>
-  <BannerSetting id="14" page="召喚" banner_type="募集" small_banner_img="activity-banner-2167/同盟戰應援召喚_320x88" big_banner_img="activity-banner-2167/同盟戰應援召喚_804x434">
-    <function_val>400</function_val>
-    <function_val>0</function_val>
-    <function_val>0</function_val>
-  </BannerSetting>
-  <BannerSetting id="15" page="召喚" banner_type="募集" small_banner_img="activity-banner-2167/召喚_聖夜祭にクッキーを(復刻)_320x88" big_banner_img="activity-banner-2167/召喚_聖夜祭にクッキーを(復刻)_804x434">
-    <function_val>401</function_val>
-    <function_val>0</function_val>
-    <function_val>0</function_val>
-  </BannerSetting>
-  <BannerSetting id="16" page="召喚" banner_type="募集" small_banner_img="activity-banner-2165/召喚_晴れぬ未練、揺蕩う世界_320x88" big_banner_img="activity-banner-2165/召喚_晴れぬ未練、揺蕩う世界_804x434">
-    <function_val>396</function_val>
-    <function_val>0</function_val>
-    <function_val>0</function_val>
-  </BannerSetting>
-  <BannerSetting id="17" page="お得" banner_type="商品" small_banner_img="activity-banner-2167/活動SET_同盟戦・風_召喚チケットセット_320x88" big_banner_img="activity-banner-2167/活動SET_同盟戦・風_召喚チケットセット_804x434">
-    <function_val>kyoweb_event142_1</function_val>
-    <function_val>kyoweb_event142_2</function_val>
-    <function_val>0</function_val>
-  </BannerSetting>
-  <BannerSetting id="18" page="お得" banner_type="商品" small_banner_img="activity-banner-2167/活動SET_同盟戦・風_育成応援セット_320x88" big_banner_img="activity-banner-2167/活動SET_同盟戦・風_育成応援セット_804x434">
-    <function_val>kyoweb_event142_3</function_val>
-    <function_val>kyoweb_event142_4</function_val>
-    <function_val>0</function_val>
-  </BannerSetting>
-  <BannerSetting id="19" page="お得" banner_type="商品" small_banner_img="activity-banner-2167/活動SET_物資調達_APセット_320x88" big_banner_img="activity-banner-2167/活動SET_物資調達_APセット_804x434">
-    <function_val>kyoweb_event142_5</function_val>
-    <function_val>0</function_val>
-    <function_val>0</function_val>
-  </BannerSetting>
-  <BannerSetting id="20" page="お得" banner_type="商品" small_banner_img="activity-banner-2167/活動SET_聖夜祭にクッキーを(復刻)_召喚チケットセット_320x88" big_banner_img="activity-banner-2167/活動SET_聖夜祭にクッキーを(復刻)_召喚チケットセット_804x434">
-    <function_val>kyoweb_event142_6</function_val>
-    <function_val>kyoweb_event142_7</function_val>
-    <function_val>0</function_val>
-  </BannerSetting>
-  <BannerSetting id="21" page="お得" banner_type="商品" small_banner_img="activity-banner-2165/活動SET_晴れぬ未練、揺蕩う世界_召喚チケットセット_320x88" big_banner_img="activity-banner-2165/活動SET_晴れぬ未練、揺蕩う世界_召喚チケットセット_804x434">
-    <function_val>kyoweb_event140_1</function_val>
-    <function_val>kyoweb_event140_2</function_val>
-    <function_val>0</function_val>
-  </BannerSetting>
-  <BannerSetting id="22" page="お得" banner_type="商品" small_banner_img="activity-banner-2165/活動SET_晴れぬ未練、揺蕩う世界_イベントセット_320x88" big_banner_img="activity-banner-2165/活動SET_晴れぬ未練、揺蕩う世界_イベントセット_804x434">
-    <function_val>kyoweb_event140_3</function_val>
-    <function_val>kyoweb_event140_4</function_val>
-    <function_val>0</function_val>
-  </BannerSetting>
-  <BannerSetting id="23" page="お得" banner_type="商品" small_banner_img="activity-banner-2165/活動SET_晴れぬ未練、揺蕩う世界_イベントセット2_320x88" big_banner_img="activity-banner-2165/活動SET_晴れぬ未練、揺蕩う世界_イベントセット2_804x434">
-    <function_val>kyoweb_event140_5</function_val>
-    <function_val>kyoweb_event140_6</function_val>
-    <function_val>0</function_val>
-  </BannerSetting>
-  <BannerSetting id="24" page="お得" banner_type="活動" small_banner_img="activity-banner-2167/活動PASS_同盟戦・風_320x88" big_banner_img="activity-banner-2167/活動PASS_同盟戦・風_804x434">
-    <function_val>600156</function_val>
-    <function_val>0</function_val>
-    <function_val>0</function_val>
-  </BannerSetting>
-  <BannerSetting id="25" page="お得" banner_type="活動" small_banner_img="activity-banner-2165/活動PASS_晴れぬ未練、揺蕩う世界_320x88" big_banner_img="activity-banner-2165/活動PASS_晴れぬ未練、揺蕩う世界_804x434">
-    <function_val>600154</function_val>
-    <function_val>0</function_val>
-    <function_val>0</function_val>
-  </BannerSetting>
-  <BannerSetting id="26" page="お得" banner_type="戰鬥通行證" small_banner_img="activity-banner-2167/季PASS_シーズンパス_320x88" big_banner_img="activity-banner-2167/季PASS_シーズンパス_804x434">
+  <BannerSetting id="34" page="お得" banner_type="VIP月卡" small_banner_img="activity-banner-2025/ぶるんぶるんパス_320x88" big_banner_img="activity-banner-2025/ぶるんぶるんパス_804x434">
     <function_val>0</function_val>
     <function_val>0</function_val>
     <function_val>0</function_val>
   </BannerSetting>
-  <BannerSetting id="27" page="お得" banner_type="VIP月卡" small_banner_img="activity-banner-2025/ぶるんぶるんパス_320x88" big_banner_img="activity-banner-2025/ぶるんぶるんパス_804x434">
-    <function_val>0</function_val>
-    <function_val>0</function_val>
-    <function_val>0</function_val>
-  </BannerSetting>
-  <BannerSetting id="28" page="お得" banner_type="成長基金" small_banner_img="activity-banner-2057/公告_ランクアップ応援プラン1_320x88" big_banner_img="activity-banner-2057/公告_ランクアップ応援プラン1_804x434">
+  <BannerSetting id="35" page="お得" banner_type="成長基金" small_banner_img="activity-banner-2057/公告_ランクアップ応援プラン1_320x88" big_banner_img="activity-banner-2057/公告_ランクアップ応援プラン1_804x434">
     <function_val>level_quest1</function_val>
     <function_val>0</function_val>
     <function_val>0</function_val>
   </BannerSetting>
-  <BannerSetting id="29" page="お得" banner_type="成長基金" small_banner_img="activity-banner-2057/公告_ランクアップ応援プラン2_320x88" big_banner_img="activity-banner-2057/公告_ランクアップ応援プラン2_804x434">
+  <BannerSetting id="36" page="お得" banner_type="成長基金" small_banner_img="activity-banner-2057/公告_ランクアップ応援プラン2_320x88" big_banner_img="activity-banner-2057/公告_ランクアップ応援プラン2_804x434">
     <function_val>level_quest2</function_val>
     <function_val>0</function_val>
     <function_val>0</function_val>
   </BannerSetting>
-  <BannerSetting id="30" page="お得" banner_type="商品" small_banner_img="banner001/公告_7日パス_320x88" big_banner_img="banner-pass/公告_7日パス_804x434">
+  <BannerSetting id="37" page="お得" banner_type="商品" small_banner_img="banner001/公告_7日パス_320x88" big_banner_img="banner-pass/公告_7日パス_804x434">
     <function_val>kyoWEB_week_pass</function_val>
     <function_val>0</function_val>
     <function_val>0</function_val>
   </BannerSetting>
-  <BannerSetting id="31" page="お得" banner_type="商品" small_banner_img="banner001/公告_30日パス_320x88" big_banner_img="banner-pass/公告_30日パス_804x434">
+  <BannerSetting id="38" page="お得" banner_type="商品" small_banner_img="banner001/公告_30日パス_320x88" big_banner_img="banner-pass/公告_30日パス_804x434">
     <function_val>kyoWEB_monthly_pass</function_val>
     <function_val>0</function_val>
     <function_val>0</function_val>
   </BannerSetting>
-  <BannerSetting id="32" page="お得" banner_type="商品" small_banner_img="banner001/公告_30日ゴールドパス_320x88" big_banner_img="banner-pass/公告_30日ゴールドパス_804x434">
+  <BannerSetting id="39" page="お得" banner_type="商品" small_banner_img="banner001/公告_30日ゴールドパス_320x88" big_banner_img="banner-pass/公告_30日ゴールドパス_804x434">
     <function_val>kyoWEB_gold_monthly_pass</function_val>
     <function_val>0</function_val>
     <function_val>0</function_val>
   </BannerSetting>
-  <BannerSetting id="33" page="召喚" banner_type="募集" small_banner_img="banner001/初心者応援召喚_320x88" big_banner_img="activity-banner/初心者半額ガチャ_804x434">
+  <BannerSetting id="40" page="召喚" banner_type="募集" small_banner_img="banner001/初心者応援召喚_320x88" big_banner_img="activity-banner/初心者半額ガチャ_804x434">
     <function_val>5</function_val>
     <function_val>0</function_val>
     <function_val>0</function_val>

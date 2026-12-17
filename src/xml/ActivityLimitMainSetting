@@ -310,4 +310,9 @@
     <limit_boss>400123</limit_boss>
     <limit_boss>0</limit_boss>
   </ActivityLimitMainSetting>
+  <ActivityLimitMainSetting id="40061" name="第61回競撃戦" hero_group_id="2351">
+    <limit_boss>400124</limit_boss>
+    <limit_boss>400125</limit_boss>
+    <limit_boss>0</limit_boss>
+  </ActivityLimitMainSetting>
 </root>

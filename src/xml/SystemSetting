@@ -99,8 +99,8 @@
   <SystemSetting def="投裝備套組擴充商品群組" val="1151" />
   <SystemSetting def="共通裝備套組擴充商品群組" val="1156" />
   <SystemSetting def="資源收集重置商品群組" val="501" />
-  <SystemSetting def="資源收集重置優惠開始時間" val="2026/11/27 03:00:00" />
-  <SystemSetting def="資源收集重置優惠結束時間" val="2026/12/03 03:00:00" />
+  <SystemSetting def="資源收集重置優惠開始時間" val="2026/12/18 03:00:00" />
+  <SystemSetting def="資源收集重置優惠結束時間" val="2026/12/25 03:00:00" />
   <SystemSetting def="資源收集重置優惠商品群組" val="502" />
   <SystemSetting def="資源收集重置優惠額度" val="50" />
   <SystemSetting def="遊戲幣購買商品群組" val="701" />
@@ -205,7 +205,7 @@
   <SystemSetting def="公會戰加成傷害狀態ID" val="5" />
   <SystemSetting def="公會戰減傷傷害狀態ID" val="4" />
   <SystemSetting def="公會戰硬幣加成倍率" val="0.1" />
-  <SystemSetting def="公會戰排行最大頁數" val="20" />
+  <SystemSetting def="公會戰排行最大頁數" val="10" />
   <SystemSetting def="公會訊息捐贈每人數量上限" val="2" />
   <SystemSetting def="公會訊息捐贈總數量上限" val="10" />
   <SystemSetting def="公會訊息捐贈獎勵道具ID" val="0" />
@@ -422,7 +422,7 @@
   <SystemSetting def="飾品2格開放需求英雄等級" val="41" />
   <SystemSetting def="飾品4格開放需求英雄等級" val="51" />
   <SystemSetting def="飾品5格開放需求英雄等級" val="61" />
-  <SystemSetting def="新角色影片名稱" val="PS8_hero_2350.mp4" />
+  <SystemSetting def="新角色影片名稱" val="PS8_hero_2354.mp4" />
   <SystemSetting def="新角色影片更換時間" />
   <SystemSetting def="新角色影片更換名稱" />
   <SystemSetting def="新角色影片名稱2" />

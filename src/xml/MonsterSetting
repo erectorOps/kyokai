@@ -2030,6 +2030,34 @@
     <hero_lv>0</hero_lv>
     <hero_lv>0</hero_lv>
   </MonsterSetting>
+  <MonsterSetting id="40125" name="聖騎士" limit_sec="120" boss_id="40125" boss_lv="70" boss_ani_scale="0.2" boss_buff_group_id="40125">
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="40126" name="聖騎士" limit_sec="120" boss_id="40126" boss_lv="70" boss_ani_scale="0.2" boss_buff_group_id="40126">
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
   <MonsterSetting id="50011" name="活動1前半N" limit_sec="90" boss_id="50011" boss_lv="5" boss_ani_scale="0" boss_buff_group_id="11">
     <hero_id>1035030</hero_id>
     <hero_id>1035030</hero_id>
@@ -4004,6 +4032,48 @@
     <hero_lv>0</hero_lv>
     <hero_lv>0</hero_lv>
   </MonsterSetting>
+  <MonsterSetting id="52681" name="【新雪！　ウルム村、雪合戦‼】BOSS・EASY" limit_sec="90" boss_id="52681" boss_lv="15" boss_ani_scale="1" boss_buff_group_id="31">
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="52682" name="【新雪！　ウルム村、雪合戦‼】BOSS・NORMAL" limit_sec="90" boss_id="52682" boss_lv="40" boss_ani_scale="1" boss_buff_group_id="31">
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="52683" name="【新雪！　ウルム村、雪合戦‼】BOSS・HARD" limit_sec="90" boss_id="52683" boss_lv="70" boss_ani_scale="1" boss_buff_group_id="31">
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
   <MonsterSetting id="80101" name="同盟戰" limit_sec="120" boss_id="80101" boss_lv="1" boss_ani_scale="0" boss_buff_group_id="80101">
     <hero_id>0</hero_id>
     <hero_id>0</hero_id>
@@ -5208,6 +5278,146 @@
     <hero_lv>0</hero_lv>
     <hero_lv>0</hero_lv>
   </MonsterSetting>
+  <MonsterSetting id="91110116" name="火屬性16層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2545023</hero_id>
+    <hero_id>2545025</hero_id>
+    <hero_id>2545026</hero_id>
+    <hero_id>2545027</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>91</hero_lv>
+    <hero_lv>91</hero_lv>
+    <hero_lv>91</hero_lv>
+    <hero_lv>91</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="91110117" name="火屬性17層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2545002</hero_id>
+    <hero_id>2545003</hero_id>
+    <hero_id>2545004</hero_id>
+    <hero_id>2545004</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>92</hero_lv>
+    <hero_lv>92</hero_lv>
+    <hero_lv>92</hero_lv>
+    <hero_lv>92</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="91110118" name="火屬性18層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2545007</hero_id>
+    <hero_id>2545007</hero_id>
+    <hero_id>2545008</hero_id>
+    <hero_id>2545008</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>93</hero_lv>
+    <hero_lv>93</hero_lv>
+    <hero_lv>93</hero_lv>
+    <hero_lv>93</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="91110119" name="火屬性19層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2545036</hero_id>
+    <hero_id>2545036</hero_id>
+    <hero_id>2545036</hero_id>
+    <hero_id>2545035</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>94</hero_lv>
+    <hero_lv>94</hero_lv>
+    <hero_lv>94</hero_lv>
+    <hero_lv>94</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="91110120" name="火屬性20層" limit_sec="120" boss_id="9110104" boss_lv="99" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2645018</hero_id>
+    <hero_id>2645018</hero_id>
+    <hero_id>2645019</hero_id>
+    <hero_id>2645020</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>99</hero_lv>
+    <hero_lv>99</hero_lv>
+    <hero_lv>99</hero_lv>
+    <hero_lv>99</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="91110121" name="火屬性21層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2545030</hero_id>
+    <hero_id>2545031</hero_id>
+    <hero_id>2545032</hero_id>
+    <hero_id>2545033</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>100</hero_lv>
+    <hero_lv>100</hero_lv>
+    <hero_lv>100</hero_lv>
+    <hero_lv>100</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="91110122" name="火屬性22層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2545023</hero_id>
+    <hero_id>2545023</hero_id>
+    <hero_id>2545034</hero_id>
+    <hero_id>2545034</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>101</hero_lv>
+    <hero_lv>101</hero_lv>
+    <hero_lv>101</hero_lv>
+    <hero_lv>101</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="91110123" name="火屬性23層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2545009</hero_id>
+    <hero_id>2545012</hero_id>
+    <hero_id>2545015</hero_id>
+    <hero_id>2545015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>102</hero_lv>
+    <hero_lv>102</hero_lv>
+    <hero_lv>102</hero_lv>
+    <hero_lv>102</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="91110124" name="火屬性24層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2545023</hero_id>
+    <hero_id>2545024</hero_id>
+    <hero_id>2545028</hero_id>
+    <hero_id>2545029</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>103</hero_lv>
+    <hero_lv>103</hero_lv>
+    <hero_lv>103</hero_lv>
+    <hero_lv>103</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="91110125" name="火屬性25層" limit_sec="120" boss_id="9110105" boss_lv="104" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2645030</hero_id>
+    <hero_id>2645030</hero_id>
+    <hero_id>2645030</hero_id>
+    <hero_id>2645030</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>104</hero_lv>
+    <hero_lv>104</hero_lv>
+    <hero_lv>104</hero_lv>
+    <hero_lv>104</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
   <MonsterSetting id="93110101" name="風屬性1層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
     <hero_id>2235015</hero_id>
     <hero_id>2235009</hero_id>
@@ -5418,6 +5628,146 @@
     <hero_lv>0</hero_lv>
     <hero_lv>0</hero_lv>
   </MonsterSetting>
+  <MonsterSetting id="93110116" name="風屬性16層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2535036</hero_id>
+    <hero_id>2535036</hero_id>
+    <hero_id>2535036</hero_id>
+    <hero_id>2535036</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>91</hero_lv>
+    <hero_lv>91</hero_lv>
+    <hero_lv>91</hero_lv>
+    <hero_lv>91</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="93110117" name="風屬性17層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2535002</hero_id>
+    <hero_id>2535037</hero_id>
+    <hero_id>2535037</hero_id>
+    <hero_id>2535037</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>92</hero_lv>
+    <hero_lv>92</hero_lv>
+    <hero_lv>92</hero_lv>
+    <hero_lv>92</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="93110118" name="風屬性18層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2535023</hero_id>
+    <hero_id>2535034</hero_id>
+    <hero_id>2535034</hero_id>
+    <hero_id>2535034</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>93</hero_lv>
+    <hero_lv>93</hero_lv>
+    <hero_lv>93</hero_lv>
+    <hero_lv>93</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="93110119" name="風屬性19層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2535007</hero_id>
+    <hero_id>2535007</hero_id>
+    <hero_id>2535009</hero_id>
+    <hero_id>2535009</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>94</hero_lv>
+    <hero_lv>94</hero_lv>
+    <hero_lv>94</hero_lv>
+    <hero_lv>94</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="93110120" name="風屬性20層" limit_sec="120" boss_id="9310104" boss_lv="99" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2635018</hero_id>
+    <hero_id>2635019</hero_id>
+    <hero_id>2635019</hero_id>
+    <hero_id>2635020</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>99</hero_lv>
+    <hero_lv>99</hero_lv>
+    <hero_lv>99</hero_lv>
+    <hero_lv>99</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="93110121" name="風屬性21層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2535030</hero_id>
+    <hero_id>2535031</hero_id>
+    <hero_id>2535032</hero_id>
+    <hero_id>2535033</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>100</hero_lv>
+    <hero_lv>100</hero_lv>
+    <hero_lv>100</hero_lv>
+    <hero_lv>100</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="93110122" name="風屬性22層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2535001</hero_id>
+    <hero_id>2535001</hero_id>
+    <hero_id>2535021</hero_id>
+    <hero_id>2535022</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>101</hero_lv>
+    <hero_lv>101</hero_lv>
+    <hero_lv>101</hero_lv>
+    <hero_lv>101</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="93110123" name="風屬性23層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2535008</hero_id>
+    <hero_id>2535008</hero_id>
+    <hero_id>2535015</hero_id>
+    <hero_id>2535015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>102</hero_lv>
+    <hero_lv>102</hero_lv>
+    <hero_lv>102</hero_lv>
+    <hero_lv>102</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="93110124" name="風屬性24層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2535025</hero_id>
+    <hero_id>2535025</hero_id>
+    <hero_id>2535026</hero_id>
+    <hero_id>2535027</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>103</hero_lv>
+    <hero_lv>103</hero_lv>
+    <hero_lv>103</hero_lv>
+    <hero_lv>103</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="93110125" name="風屬性25層" limit_sec="120" boss_id="9310105" boss_lv="104" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2635030</hero_id>
+    <hero_id>2635030</hero_id>
+    <hero_id>2635030</hero_id>
+    <hero_id>2635030</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>104</hero_lv>
+    <hero_lv>104</hero_lv>
+    <hero_lv>104</hero_lv>
+    <hero_lv>104</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
   <MonsterSetting id="92110101" name="水屬性1層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
     <hero_id>2225001</hero_id>
     <hero_id>2225001</hero_id>
@@ -5625,6 +5975,146 @@
     <hero_lv>90</hero_lv>
     <hero_lv>90</hero_lv>
     <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="92110116" name="水屬性16層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2525006</hero_id>
+    <hero_id>2525006</hero_id>
+    <hero_id>2525005</hero_id>
+    <hero_id>2525005</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>91</hero_lv>
+    <hero_lv>91</hero_lv>
+    <hero_lv>91</hero_lv>
+    <hero_lv>91</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="92110117" name="水屬性17層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2525023</hero_id>
+    <hero_id>2525024</hero_id>
+    <hero_id>2525024</hero_id>
+    <hero_id>2525028</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>92</hero_lv>
+    <hero_lv>92</hero_lv>
+    <hero_lv>92</hero_lv>
+    <hero_lv>92</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="92110118" name="水屬性18層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2525002</hero_id>
+    <hero_id>2525004</hero_id>
+    <hero_id>2525037</hero_id>
+    <hero_id>2525037</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>93</hero_lv>
+    <hero_lv>93</hero_lv>
+    <hero_lv>93</hero_lv>
+    <hero_lv>93</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="92110119" name="水屬性19層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2525015</hero_id>
+    <hero_id>2525012</hero_id>
+    <hero_id>2525009</hero_id>
+    <hero_id>2525035</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>94</hero_lv>
+    <hero_lv>94</hero_lv>
+    <hero_lv>94</hero_lv>
+    <hero_lv>94</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="92110120" name="水屬性20層" limit_sec="120" boss_id="9210104" boss_lv="99" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2625018</hero_id>
+    <hero_id>2625019</hero_id>
+    <hero_id>2625020</hero_id>
+    <hero_id>2625020</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>99</hero_lv>
+    <hero_lv>99</hero_lv>
+    <hero_lv>99</hero_lv>
+    <hero_lv>99</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="92110121" name="水屬性21層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2525030</hero_id>
+    <hero_id>2525031</hero_id>
+    <hero_id>2525032</hero_id>
+    <hero_id>2525033</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>100</hero_lv>
+    <hero_lv>100</hero_lv>
+    <hero_lv>100</hero_lv>
+    <hero_lv>100</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="92110122" name="水屬性22層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2525023</hero_id>
+    <hero_id>2525023</hero_id>
+    <hero_id>2525023</hero_id>
+    <hero_id>2525001</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>101</hero_lv>
+    <hero_lv>101</hero_lv>
+    <hero_lv>101</hero_lv>
+    <hero_lv>101</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="92110123" name="水屬性23層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2525007</hero_id>
+    <hero_id>2525007</hero_id>
+    <hero_id>2525020</hero_id>
+    <hero_id>2525020</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>102</hero_lv>
+    <hero_lv>102</hero_lv>
+    <hero_lv>102</hero_lv>
+    <hero_lv>102</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="92110124" name="水屬性24層" limit_sec="120" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2525008</hero_id>
+    <hero_id>2525008</hero_id>
+    <hero_id>2525018</hero_id>
+    <hero_id>2525018</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>103</hero_lv>
+    <hero_lv>103</hero_lv>
+    <hero_lv>103</hero_lv>
+    <hero_lv>103</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="92110125" name="水屬性25層" limit_sec="120" boss_id="9210105" boss_lv="104" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>2625030</hero_id>
+    <hero_id>2625030</hero_id>
+    <hero_id>2625030</hero_id>
+    <hero_id>2625030</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>104</hero_lv>
+    <hero_lv>104</hero_lv>
+    <hero_lv>104</hero_lv>
+    <hero_lv>104</hero_lv>
     <hero_lv>0</hero_lv>
     <hero_lv>0</hero_lv>
   </MonsterSetting>
@@ -162789,6 +163279,678 @@
     <hero_lv>20</hero_lv>
     <hero_lv>20</hero_lv>
     <hero_lv>20</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526801011" name="【新雪！　ウルム村、雪合戦‼】1Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526801012" name="【新雪！　ウルム村、雪合戦‼】1Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526801013" name="【新雪！　ウルム村、雪合戦‼】1Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526802011" name="【新雪！　ウルム村、雪合戦‼】2Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526802012" name="【新雪！　ウルム村、雪合戦‼】2Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526802013" name="【新雪！　ウルム村、雪合戦‼】2Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526803011" name="【新雪！　ウルム村、雪合戦‼】4-1Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015015</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526803012" name="【新雪！　ウルム村、雪合戦‼】4-1Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015015</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526803013" name="【新雪！　ウルム村、雪合戦‼】4-1Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015015</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526803021" name="【新雪！　ウルム村、雪合戦‼】4-2Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526803022" name="【新雪！　ウルム村、雪合戦‼】4-2Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526803023" name="【新雪！　ウルム村、雪合戦‼】4-2Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526804011" name="【新雪！　ウルム村、雪合戦‼】5Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526804012" name="【新雪！　ウルム村、雪合戦‼】5Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526804013" name="【新雪！　ウルム村、雪合戦‼】5Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526805011" name="【新雪！　ウルム村、雪合戦‼】7-1Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526805012" name="【新雪！　ウルム村、雪合戦‼】7-1Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526805013" name="【新雪！　ウルム村、雪合戦‼】7-1Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526805021" name="【新雪！　ウルム村、雪合戦‼】7-2Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526805022" name="【新雪！　ウルム村、雪合戦‼】7-2Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526805023" name="【新雪！　ウルム村、雪合戦‼】7-2Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526806011" name="【新雪！　ウルム村、雪合戦‼】8-1Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015015</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526806012" name="【新雪！　ウルム村、雪合戦‼】8-1Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015015</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526806013" name="【新雪！　ウルム村、雪合戦‼】8-1Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015015</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526806021" name="【新雪！　ウルム村、雪合戦‼】8-2Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>526801</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526806022" name="【新雪！　ウルム村、雪合戦‼】8-2Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>526801</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526806023" name="【新雪！　ウルム村、雪合戦‼】8-2Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>526801</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526807011" name="【新雪！　ウルム村、雪合戦‼】周回Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>526801</hero_id>
+    <hero_id>526801</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526807012" name="【新雪！　ウルム村、雪合戦‼】周回Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>526801</hero_id>
+    <hero_id>526801</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526807013" name="【新雪！　ウルム村、雪合戦‼】周回Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>526801</hero_id>
+    <hero_id>526801</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="536801011" name="【新雪！　ウルム村、雪合戦‼】H-1Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>25</hero_lv>
+    <hero_lv>25</hero_lv>
+    <hero_lv>25</hero_lv>
+    <hero_lv>25</hero_lv>
+    <hero_lv>25</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="536801012" name="【新雪！　ウルム村、雪合戦‼】H-1Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>25</hero_lv>
+    <hero_lv>25</hero_lv>
+    <hero_lv>25</hero_lv>
+    <hero_lv>25</hero_lv>
+    <hero_lv>25</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="536801013" name="【新雪！　ウルム村、雪合戦‼】H-1Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>25</hero_lv>
+    <hero_lv>25</hero_lv>
+    <hero_lv>25</hero_lv>
+    <hero_lv>25</hero_lv>
+    <hero_lv>25</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="536802011" name="【新雪！　ウルム村、雪合戦‼】H-2Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>30</hero_lv>
+    <hero_lv>30</hero_lv>
+    <hero_lv>30</hero_lv>
+    <hero_lv>30</hero_lv>
+    <hero_lv>30</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="536802012" name="【新雪！　ウルム村、雪合戦‼】H-2Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>30</hero_lv>
+    <hero_lv>30</hero_lv>
+    <hero_lv>30</hero_lv>
+    <hero_lv>30</hero_lv>
+    <hero_lv>30</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="536802013" name="【新雪！　ウルム村、雪合戦‼】H-2Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>1015036</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>30</hero_lv>
+    <hero_lv>30</hero_lv>
+    <hero_lv>30</hero_lv>
+    <hero_lv>30</hero_lv>
+    <hero_lv>30</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="536803011" name="【新雪！　ウルム村、雪合戦‼】H-3Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>526801</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>35</hero_lv>
+    <hero_lv>35</hero_lv>
+    <hero_lv>35</hero_lv>
+    <hero_lv>35</hero_lv>
+    <hero_lv>35</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="536803012" name="【新雪！　ウルム村、雪合戦‼】H-3Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>526801</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>35</hero_lv>
+    <hero_lv>35</hero_lv>
+    <hero_lv>35</hero_lv>
+    <hero_lv>35</hero_lv>
+    <hero_lv>35</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="536803013" name="【新雪！　ウルム村、雪合戦‼】H-3Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>526801</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>35</hero_lv>
+    <hero_lv>35</hero_lv>
+    <hero_lv>35</hero_lv>
+    <hero_lv>35</hero_lv>
+    <hero_lv>35</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526901011" name="【創造と、破壊と】1Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1055023</hero_id>
+    <hero_id>1055024</hero_id>
+    <hero_id>1055028</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526901012" name="【創造と、破壊と】1Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1055023</hero_id>
+    <hero_id>1055025</hero_id>
+    <hero_id>1055026</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526901013" name="【創造と、破壊と】1Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1055023</hero_id>
+    <hero_id>1055027</hero_id>
+    <hero_id>1055029</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526902011" name="【創造と、破壊と】2Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1055009</hero_id>
+    <hero_id>1055012</hero_id>
+    <hero_id>1055015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526902012" name="【創造と、破壊と】2Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1055009</hero_id>
+    <hero_id>1055012</hero_id>
+    <hero_id>1055015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526902013" name="【創造と、破壊と】2Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1055009</hero_id>
+    <hero_id>1055012</hero_id>
+    <hero_id>1055015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526903011" name="【創造と、破壊と】3Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1055004</hero_id>
+    <hero_id>1055004</hero_id>
+    <hero_id>1055004</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526903012" name="【創造と、破壊と】3Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1055004</hero_id>
+    <hero_id>1055004</hero_id>
+    <hero_id>1055004</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="526903013" name="【創造と、破壊と】3Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1055004</hero_id>
+    <hero_id>1055004</hero_id>
+    <hero_id>1055004</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
     <hero_lv>0</hero_lv>
     <hero_lv>0</hero_lv>
   </MonsterSetting>

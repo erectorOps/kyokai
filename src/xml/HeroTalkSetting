@@ -17560,56 +17560,56 @@
   <HeroTalkSetting id="2348" talk_type="角色背景2" pre_gp_lv="2" pre_item_id="0" talk_text="アドリエンヌの姉は、バロス島随一の歌姫ベルナデット。&#xA;彼女自身は、姉の伴奏を受け持っている。&#xA;&#xA;姉は太陽。&#xA;自分は月。&#xA;&#xA;常に自分は姉の陰に隠れて目立たない存在。&#xA;姉という太陽によって、地味に、見えなくなってしまう存在。&#xA;&#xA;そのことでずいぶん悩んできたが、エルロンの領主と知り合って悩みから解放された。&#xA;今は恋する奏者である。&#xA;&#xA;姉だけに仕事が来て、奏者はいらない、こっちで用意するからとクライアントから言われようとも、もう落ち込まない。&#xA;&#xA;日程フリー？&#xA;それなら、エルロンの領主様に会いに行ける！&#xA;収穫祭にも行ける！&#xA;&#xA;今年の収穫祭は、ベルル家が治めるヴィアンが舞台。&#xA;聖騎士を擁する領主は収穫祭を休まない。&#xA;&#xA;アドリエンヌは護衛の累を連れて、早速ヴィアンへ旅立つのだが――。" />
   <HeroTalkSetting id="2348" talk_type="角色背景3" pre_gp_lv="3" pre_item_id="0" talk_text="１度恵み女を経験したアドリエンヌは、籠の中の鳥ではなくなった。&#xA;１度目よりも籠で人を殴ることへの抵抗はなくなった。&#xA;勢い良く人をぶん殴り、勢い良く花を飛び散らせる。&#xA;飛び散る人と花で、祭を彩る。" />
   <HeroTalkSetting id="2348" talk_type="角色背景4" pre_gp_lv="4" pre_item_id="0" talk_text="アドリエンヌの衣装は、かつて着た懐かしのディアンドルである。&#xA;２年ぶりだったので、実はドキドキした。&#xA;着るかな、サイズが合わなくて入れないとかないかな……。&#xA;アドリエンヌ危機一髪の瞬間であった。&#xA;幸い、サイズオーバーにはなっていなかった。&#xA;ただ、副作用の母乳が……。" />
-  <HeroTalkSetting id="2349" talk_type="召喚自我介紹" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2349/K2349_0001" />
-  <HeroTalkSetting id="2349" talk_type="登入_副官" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2349/K2349_0002" />
-  <HeroTalkSetting id="2349" talk_type="觸摸1_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2349/K2349_0003" />
-  <HeroTalkSetting id="2349" talk_type="觸摸2_副官" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2349/K2349_0004" />
-  <HeroTalkSetting id="2349" talk_type="觸摸3_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2349/K2349_0005" />
-  <HeroTalkSetting id="2349" talk_type="放置_副官" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2349/K2349_0006" />
-  <HeroTalkSetting id="2349" talk_type="出戰" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2349/K2349_0007" />
-  <HeroTalkSetting id="2349" talk_type="開場" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2349/K2349_0008" />
-  <HeroTalkSetting id="2349" talk_type="技能1" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2349/K2349_0009" />
-  <HeroTalkSetting id="2349" talk_type="技能2" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2349/K2349_0010" />
-  <HeroTalkSetting id="2349" talk_type="奧義1" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_voice="2349/K2349_0011" />
-  <HeroTalkSetting id="2349" talk_type="奧義2" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_voice="2349/K2349_0012" />
-  <HeroTalkSetting id="2349" talk_type="勝利" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2349/K2349_0013" />
-  <HeroTalkSetting id="2349" talk_type="戰敗" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2349/K2349_0014" />
-  <HeroTalkSetting id="2349" talk_type="一般強化1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2349/K2349_0015" />
-  <HeroTalkSetting id="2349" talk_type="一般強化2" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2349/K2349_0016" />
-  <HeroTalkSetting id="2349" talk_type="一般強化3" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2349/K2349_0017" />
-  <HeroTalkSetting id="2349" talk_type="最高階強化" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2349/K2349_0018" />
-  <HeroTalkSetting id="2349" talk_type="好感1" pre_gp_lv="1" pre_item_id="0" talk_face="01" talk_voice="2349/K2349_0019" />
-  <HeroTalkSetting id="2349" talk_type="好感2" pre_gp_lv="2" pre_item_id="0" talk_face="01" talk_voice="2349/K2349_0020" />
-  <HeroTalkSetting id="2349" talk_type="好感3" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_voice="2349/K2349_0021" />
-  <HeroTalkSetting id="2349" talk_type="好感4" pre_gp_lv="4" pre_item_id="0" talk_face="02" talk_voice="2349/K2349_0022" />
-  <HeroTalkSetting id="2349" talk_type="好感5" pre_gp_lv="4" pre_item_id="0" talk_face="03" talk_voice="2349/K2349_0023" />
-  <HeroTalkSetting id="2349" talk_type="胸部低好感" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2349/K2349_0024" />
-  <HeroTalkSetting id="2349" talk_type="胸部中好感" pre_gp_lv="1" pre_item_id="0" talk_face="03" talk_voice="2349/K2349_0025" />
-  <HeroTalkSetting id="2349" talk_type="胸部高好感" pre_gp_lv="2" pre_item_id="0" talk_face="09" talk_voice="2349/K2349_0026" />
-  <HeroTalkSetting id="2349" talk_type="贈禮1" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2349/K2349_0027" />
-  <HeroTalkSetting id="2349" talk_type="贈禮2" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_voice="2349/K2349_0028" />
-  <HeroTalkSetting id="2349" talk_type="派駐對話1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2349/K2349_0029" />
-  <HeroTalkSetting id="2349" talk_type="派駐對話2" pre_gp_lv="3" pre_item_id="0" talk_face="01" talk_voice="2349/K2349_0030" />
-  <HeroTalkSetting id="2349" talk_type="遊戲標題" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2349/K2349_0031" />
-  <HeroTalkSetting id="2349" talk_type="肯定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2349/K2349_0032" />
-  <HeroTalkSetting id="2349" talk_type="否定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2349/K2349_0033" />
-  <HeroTalkSetting id="2349" talk_type="思考" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2349/K2349_0034" />
-  <HeroTalkSetting id="2349" talk_type="疑念" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2349/K2349_0035" />
-  <HeroTalkSetting id="2349" talk_type="唸る" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2349/K2349_0036" />
-  <HeroTalkSetting id="2349" talk_type="驚愕" pre_gp_lv="0" pre_item_id="0" talk_face="08" talk_voice="2349/K2349_0037" />
-  <HeroTalkSetting id="2349" talk_type="ムカッ" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2349/K2349_0038" />
-  <HeroTalkSetting id="2349" talk_type="怒る" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_voice="2349/K2349_0039" />
-  <HeroTalkSetting id="2349" talk_type="焦り" pre_gp_lv="0" pre_item_id="0" talk_face="07" talk_voice="2349/K2349_0040" />
-  <HeroTalkSetting id="2349" talk_type="ダメージ時" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2349/K2349_0041" />
-  <HeroTalkSetting id="2349" talk_type="ため息" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2349/K2349_0042" />
-  <HeroTalkSetting id="2349" talk_type="自責" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2349/K2349_0043" />
-  <HeroTalkSetting id="2349" talk_type="喜び" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2349/K2349_0044" />
-  <HeroTalkSetting id="2349" talk_type="笑い" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2349/K2349_0045" />
-  <HeroTalkSetting id="2349" talk_type="照れ" pre_gp_lv="0" pre_item_id="0" talk_face="09" talk_voice="2349/K2349_0046" />
-  <HeroTalkSetting id="2349" talk_type="角色背景1" pre_gp_lv="1" pre_item_id="0" />
-  <HeroTalkSetting id="2349" talk_type="角色背景2" pre_gp_lv="2" pre_item_id="0" />
-  <HeroTalkSetting id="2349" talk_type="角色背景3" pre_gp_lv="3" pre_item_id="0" />
-  <HeroTalkSetting id="2349" talk_type="角色背景4" pre_gp_lv="4" pre_item_id="0" />
+  <HeroTalkSetting id="2349" talk_type="召喚自我介紹" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="レースクイーンのジゼルです！　領主様、どうか最後までご覧になっていってください！" talk_voice="2349/K2349_0001" />
+  <HeroTalkSetting id="2349" talk_type="登入_副官" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="次のレースです" talk_voice="2349/K2349_0002" />
+  <HeroTalkSetting id="2349" talk_type="觸摸1_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="自分でもびっくりなのです……花嫁に選ばれた時もそうでしたけど、まさか、わたしがレースクイーンに選ばれるなんて……" talk_voice="2349/K2349_0003" />
+  <HeroTalkSetting id="2349" talk_type="觸摸2_副官" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="この間、ユリギア様と話したところだったのです。去年のレースクイーンはゾアキスの方が選ばれて、次は誰になるんだろうねって" talk_voice="2349/K2349_0004" />
+  <HeroTalkSetting id="2349" talk_type="觸摸3_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="ユリギア様が選ばれるのでは？　ってお話をしたら、わたしじゃテロにしかならないからやめてって笑ってらしたんですけど……" talk_voice="2349/K2349_0005" />
+  <HeroTalkSetting id="2349" talk_type="放置_副官" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="放置はテロです" talk_voice="2349/K2349_0006" />
+  <HeroTalkSetting id="2349" talk_type="出戰" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="馬券を買ってきます" talk_voice="2349/K2349_0007" />
+  <HeroTalkSetting id="2349" talk_type="開場" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="ここで当てる……！" talk_voice="2349/K2349_0008" />
+  <HeroTalkSetting id="2349" talk_type="技能1" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="エアリー、並んだ" talk_voice="2349/K2349_0009" />
+  <HeroTalkSetting id="2349" talk_type="技能2" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="今スタートしました" talk_voice="2349/K2349_0010" />
+  <HeroTalkSetting id="2349" talk_type="奧義1" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_text="大接戦でゴールイン！――ダス・イスト・デア・ズィーク！" talk_voice="2349/K2349_0011" />
+  <HeroTalkSetting id="2349" talk_type="奧義2" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_text="――ダス・イスト・デア・ズィーク！" talk_voice="2349/K2349_0012" />
+  <HeroTalkSetting id="2349" talk_type="勝利" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="エアリー、先頭でゴールイン！" talk_voice="2349/K2349_0013" />
+  <HeroTalkSetting id="2349" talk_type="戰敗" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="終わっ、た……" talk_voice="2349/K2349_0014" />
+  <HeroTalkSetting id="2349" talk_type="一般強化1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="いい位置につけた" talk_voice="2349/K2349_0015" />
+  <HeroTalkSetting id="2349" talk_type="一般強化2" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="巻くぞ" talk_voice="2349/K2349_0016" />
+  <HeroTalkSetting id="2349" talk_type="一般強化3" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="差せ！" talk_voice="2349/K2349_0017" />
+  <HeroTalkSetting id="2349" talk_type="最高階強化" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="おおし！　取った！" talk_voice="2349/K2349_0018" />
+  <HeroTalkSetting id="2349" talk_type="好感1" pre_gp_lv="1" pre_item_id="0" talk_face="01" talk_text="馬券売り場は……" talk_voice="2349/K2349_0019" />
+  <HeroTalkSetting id="2349" talk_type="好感2" pre_gp_lv="2" pre_item_id="0" talk_face="01" talk_text="馬券売り場、あった！" talk_voice="2349/K2349_0020" />
+  <HeroTalkSetting id="2349" talk_type="好感3" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_text="すみません、気づかなくて……。馬券を買うのに夢中で……。領主様はどれを買われたんですか？" talk_voice="2349/K2349_0021" />
+  <HeroTalkSetting id="2349" talk_type="好感4" pre_gp_lv="4" pre_item_id="0" talk_face="09" talk_text="当たったら、わたしとデートしませんか……？" talk_voice="2349/K2349_0022" />
+  <HeroTalkSetting id="2349" talk_type="好感5" pre_gp_lv="4" pre_item_id="0" talk_face="09" talk_text="領主様が当たっちゃったので……あの……商品としてわたしを……" talk_voice="2349/K2349_0023" />
+  <HeroTalkSetting id="2349" talk_type="胸部低好感" pre_gp_lv="0" pre_item_id="0" talk_face="07" talk_text="りょ、領主様" talk_voice="2349/K2349_0024" />
+  <HeroTalkSetting id="2349" talk_type="胸部中好感" pre_gp_lv="1" pre_item_id="0" talk_face="09" talk_text="あん、だめ……" talk_voice="2349/K2349_0025" />
+  <HeroTalkSetting id="2349" talk_type="胸部高好感" pre_gp_lv="2" pre_item_id="0" talk_face="09" talk_text="もう好きにして！　いっぱいさわって！" talk_voice="2349/K2349_0026" />
+  <HeroTalkSetting id="2349" talk_type="贈禮1" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="もしかして、馬券……！" talk_voice="2349/K2349_0027" />
+  <HeroTalkSetting id="2349" talk_type="贈禮2" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_text="馬券……ではないですよね……" talk_voice="2349/K2349_0028" />
+  <HeroTalkSetting id="2349" talk_type="派駐對話1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="馬券を買って、行ってまいります" talk_voice="2349/K2349_0029" />
+  <HeroTalkSetting id="2349" talk_type="派駐對話2" pre_gp_lv="3" pre_item_id="0" talk_face="01" talk_text="馬券を買って兜の緒を締めよ！" talk_voice="2349/K2349_0030" />
+  <HeroTalkSetting id="2349" talk_type="遊戲標題" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="巨乳ファンタジー・バースト" talk_voice="2349/K2349_0031" />
+  <HeroTalkSetting id="2349" talk_type="肯定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="ええ" talk_voice="2349/K2349_0032" />
+  <HeroTalkSetting id="2349" talk_type="否定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="いえ" talk_voice="2349/K2349_0033" />
+  <HeroTalkSetting id="2349" talk_type="思考" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="本命は……" talk_voice="2349/K2349_0034" />
+  <HeroTalkSetting id="2349" talk_type="疑念" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="ほんとにこいつか……？" talk_voice="2349/K2349_0035" />
+  <HeroTalkSetting id="2349" talk_type="唸る" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="来ないと思ったのに……" talk_voice="2349/K2349_0036" />
+  <HeroTalkSetting id="2349" talk_type="驚愕" pre_gp_lv="0" pre_item_id="0" talk_face="08" talk_text="嘘ぉ！" talk_voice="2349/K2349_0037" />
+  <HeroTalkSetting id="2349" talk_type="ムカッ" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="なんで外れるのよ" talk_voice="2349/K2349_0038" />
+  <HeroTalkSetting id="2349" talk_type="怒る" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_text="キ～～～～～～～～ッ！" talk_voice="2349/K2349_0039" />
+  <HeroTalkSetting id="2349" talk_type="焦り" pre_gp_lv="0" pre_item_id="0" talk_face="07" talk_text="つ、次で勝負……" talk_voice="2349/K2349_0040" />
+  <HeroTalkSetting id="2349" talk_type="ダメージ時" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="外れたぁ……！" talk_voice="2349/K2349_0041" />
+  <HeroTalkSetting id="2349" talk_type="ため息" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="２番手だったら当たりだった……" talk_voice="2349/K2349_0042" />
+  <HeroTalkSetting id="2349" talk_type="自責" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="オケラになった……" talk_voice="2349/K2349_0043" />
+  <HeroTalkSetting id="2349" talk_type="喜び" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="よっしゃあ～～っ!!" talk_voice="2349/K2349_0044" />
+  <HeroTalkSetting id="2349" talk_type="笑い" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="くすくすくす" talk_voice="2349/K2349_0045" />
+  <HeroTalkSetting id="2349" talk_type="照れ" pre_gp_lv="0" pre_item_id="0" talk_face="09" talk_text="は、恥ずかしい……" talk_voice="2349/K2349_0046" />
+  <HeroTalkSetting id="2349" talk_type="角色背景1" pre_gp_lv="1" pre_item_id="0" talk_text="聖騎士のレースクイーン。&#xA;&#xA;国内外から馬商人が馬を連れて集まり、売買をする馬市――&#xA;商売の繁盛を願って、市を彩る女性が立てられる。&#xA;馬市女王――。&#xA;かつての主、ユリギア卿と話をしていた時、エルロンの聖騎士ジゼルはまさか自分が選ばれようとは思ってもいなかった……。" />
+  <HeroTalkSetting id="2349" talk_type="角色背景2" pre_gp_lv="2" pre_item_id="0" talk_text="ジゼルは、かつてゾアキスの聖騎士だった。&#xA;ユリギアの父に仕えていたが、ユリギアの父が逝去。&#xA;領主がユリギアに代わった。&#xA;ユリギアはジゼルの愛すべきオーラ馬を冷遇。&#xA;さらに自分に対してなつかないオーラ馬に怒り、オーラ馬をつくりなおせと命じる。&#xA;&#xA;ジゼルはゾアキスを離れ、流浪の末にエルロンの聖騎士になった。&#xA;&#xA;ユリギア卿との間には複雑な気持ちがあった。&#xA;許せない気持ちもあった。&#xA;&#xA;だが、ユリギア卿は改心。&#xA;ジゼルに対してしてはいけないことをしたと明言。&#xA;ジゼルにも詫びた。&#xA;&#xA;雪解けが訪れた。&#xA;ジゼルはユリギア卿への気持ちを改め、ゾアキスにも訪れるようになった。&#xA;&#xA;そんな日のことだった。&#xA;ゾアキスでユリギア卿と話をしていると、馬市女王の話になった。&#xA;&#xA;馬市は、馬を扱う定期的な市（いち）である。&#xA;大きなものもあれば小さなものもあるが、大きなものでは、馬市を引き立てる役として馬市女王が立てられる。&#xA;&#xA;馬市女王、通称、レースクイーン――。&#xA;&#xA;去年のレースクイーンは、何とゾアキスの女性だったという。&#xA;今年は誰が選ばれるのか。&#xA;ユリギア様ではないですか？　と冗談を言うと、テロになるからやめてと苦笑するユリギア卿。&#xA;その時のジゼルは、まさか自分が選ばれることになるとは思ってもみなかったのだ。" />
+  <HeroTalkSetting id="2349" talk_type="角色背景3" pre_gp_lv="3" pre_item_id="0" talk_text="馬は群れる生き物である。&#xA;蒸れる生き物ではない。&#xA;群れる生き物である。&#xA;集団行動が好きで、いっしょに動く。&#xA;暴走しても、隣に並走する馬が現れると自然にスピードを落として合わせる。&#xA;協調性のないどこかの人間とは違うのだ。" />
+  <HeroTalkSetting id="2349" talk_type="角色背景4" pre_gp_lv="4" pre_item_id="0" talk_text="多くの人が勘違いしていることがある。&#xA;ジゼルがつくったオーラ馬、エアリーの性別である。&#xA;雄ではない。&#xA;牝ではない。&#xA;エアリーは、馬で言うなら牝馬（ひんば）なのだ。" />
   <HeroTalkSetting id="2350" talk_type="召喚自我介紹" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="魔獣対策部・武装開発局より参りました、アーティアです。先輩……お久しぶりですね" talk_voice="2350/K2350_0001" />
   <HeroTalkSetting id="2350" talk_type="登入_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="先輩とこうして毎日一緒にいられることが、わたし、嬉しいんです。でもこんな日々も、あと少しで終わっちゃう……寂しいですね" talk_voice="2350/K2350_0002" />
   <HeroTalkSetting id="2350" talk_type="觸摸1_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="先輩って、昔っから変わってないですよね……いえ、いい意味で、です！　女の子に優しいところとか……オッパイ好きなところ、とか？" talk_voice="2350/K2350_0003" />
@@ -17665,206 +17665,211 @@
   <HeroTalkSetting id="2350" talk_type="追加語音3" pre_gp_lv="0" pre_item_id="324" talk_face="09" talk_text="ん、んちゅ……ちゅる……もっと、キスしてください、先輩……ちゅ、ちゅる、んちゅ……いっぱいキスした後は、先輩のオチンチン、パイズリしてあげたい……んちゅ……" talk_voice="2350/K2350_0049" />
   <HeroTalkSetting id="2350" talk_type="追加語音4" pre_gp_lv="0" pre_item_id="325" talk_face="09" talk_text="ンッ……ンンッ……オチンチン、すっごい硬いです……ンッ、それにもう、エッチなお汁も、垂れてきちゃってて……ンッ、ンッ……！　わたしのオッパイ、気持ちいいですか……？　他の女の子のパイズリと比べて、どうですか……？　ンッ、ンッ……！" talk_voice="2350/K2350_0050" />
   <HeroTalkSetting id="2350" talk_type="追加語音5" pre_gp_lv="0" pre_item_id="326" talk_face="09" talk_text="ンッ、ンッ、ンッ！　先輩の一番になりたい……ンッ、ンッ！　わたしのオッパイが、一番だって……ンッ、思ってもらえるようにぃ……ンッ、ンッ！　いっぱいオチンチン、擦り上げちゃいます♪　ズリズリ、扱いちゃうぅ♪　ンッ、ンゥッ！　だから、いっぱい射精して……先輩の精子ぃ、わたしにくださいぃ♪　んはぁっ!!" talk_voice="2350/K2350_0051" />
-  <HeroTalkSetting id="2351" talk_type="召喚自我介紹" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2351/K2351_0001" />
-  <HeroTalkSetting id="2351" talk_type="登入_副官" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2351/K2351_0002" />
-  <HeroTalkSetting id="2351" talk_type="觸摸1_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2351/K2351_0003" />
-  <HeroTalkSetting id="2351" talk_type="觸摸2_副官" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2351/K2351_0004" />
-  <HeroTalkSetting id="2351" talk_type="觸摸3_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2351/K2351_0005" />
-  <HeroTalkSetting id="2351" talk_type="放置_副官" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2351/K2351_0006" />
-  <HeroTalkSetting id="2351" talk_type="出戰" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2351/K2351_0007" />
-  <HeroTalkSetting id="2351" talk_type="開場" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2351/K2351_0008" />
-  <HeroTalkSetting id="2351" talk_type="技能1" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2351/K2351_0009" />
-  <HeroTalkSetting id="2351" talk_type="技能2" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2351/K2351_0010" />
-  <HeroTalkSetting id="2351" talk_type="奧義1" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_voice="2351/K2351_0011" />
-  <HeroTalkSetting id="2351" talk_type="奧義2" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_voice="2351/K2351_0012" />
-  <HeroTalkSetting id="2351" talk_type="勝利" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2351/K2351_0013" />
-  <HeroTalkSetting id="2351" talk_type="戰敗" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2351/K2351_0014" />
-  <HeroTalkSetting id="2351" talk_type="一般強化1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2351/K2351_0015" />
-  <HeroTalkSetting id="2351" talk_type="一般強化2" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2351/K2351_0016" />
-  <HeroTalkSetting id="2351" talk_type="一般強化3" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2351/K2351_0017" />
-  <HeroTalkSetting id="2351" talk_type="最高階強化" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2351/K2351_0018" />
-  <HeroTalkSetting id="2351" talk_type="好感1" pre_gp_lv="1" pre_item_id="0" talk_face="01" talk_voice="2351/K2351_0019" />
-  <HeroTalkSetting id="2351" talk_type="好感2" pre_gp_lv="2" pre_item_id="0" talk_face="01" talk_voice="2351/K2351_0020" />
-  <HeroTalkSetting id="2351" talk_type="好感3" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_voice="2351/K2351_0021" />
-  <HeroTalkSetting id="2351" talk_type="好感4" pre_gp_lv="4" pre_item_id="0" talk_face="02" talk_voice="2351/K2351_0022" />
-  <HeroTalkSetting id="2351" talk_type="好感5" pre_gp_lv="4" pre_item_id="0" talk_face="03" talk_voice="2351/K2351_0023" />
-  <HeroTalkSetting id="2351" talk_type="胸部低好感" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2351/K2351_0024" />
-  <HeroTalkSetting id="2351" talk_type="胸部中好感" pre_gp_lv="1" pre_item_id="0" talk_face="03" talk_voice="2351/K2351_0025" />
-  <HeroTalkSetting id="2351" talk_type="胸部高好感" pre_gp_lv="2" pre_item_id="0" talk_face="09" talk_voice="2351/K2351_0026" />
-  <HeroTalkSetting id="2351" talk_type="贈禮1" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2351/K2351_0027" />
-  <HeroTalkSetting id="2351" talk_type="贈禮2" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_voice="2351/K2351_0028" />
-  <HeroTalkSetting id="2351" talk_type="派駐對話1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2351/K2351_0029" />
-  <HeroTalkSetting id="2351" talk_type="派駐對話2" pre_gp_lv="3" pre_item_id="0" talk_face="01" talk_voice="2351/K2351_0030" />
-  <HeroTalkSetting id="2351" talk_type="遊戲標題" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2351/K2351_0031" />
-  <HeroTalkSetting id="2351" talk_type="肯定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2351/K2351_0032" />
-  <HeroTalkSetting id="2351" talk_type="否定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2351/K2351_0033" />
-  <HeroTalkSetting id="2351" talk_type="思考" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2351/K2351_0034" />
-  <HeroTalkSetting id="2351" talk_type="疑念" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2351/K2351_0035" />
-  <HeroTalkSetting id="2351" talk_type="唸る" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2351/K2351_0036" />
-  <HeroTalkSetting id="2351" talk_type="驚愕" pre_gp_lv="0" pre_item_id="0" talk_face="08" talk_voice="2351/K2351_0037" />
-  <HeroTalkSetting id="2351" talk_type="ムカッ" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2351/K2351_0038" />
-  <HeroTalkSetting id="2351" talk_type="怒る" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_voice="2351/K2351_0039" />
-  <HeroTalkSetting id="2351" talk_type="焦り" pre_gp_lv="0" pre_item_id="0" talk_face="07" talk_voice="2351/K2351_0040" />
-  <HeroTalkSetting id="2351" talk_type="ダメージ時" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2351/K2351_0041" />
-  <HeroTalkSetting id="2351" talk_type="ため息" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2351/K2351_0042" />
-  <HeroTalkSetting id="2351" talk_type="自責" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2351/K2351_0043" />
-  <HeroTalkSetting id="2351" talk_type="喜び" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2351/K2351_0044" />
-  <HeroTalkSetting id="2351" talk_type="笑い" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2351/K2351_0045" />
-  <HeroTalkSetting id="2351" talk_type="照れ" pre_gp_lv="0" pre_item_id="0" talk_face="09" talk_voice="2351/K2351_0046" />
-  <HeroTalkSetting id="2351" talk_type="角色背景1" pre_gp_lv="1" pre_item_id="0" />
-  <HeroTalkSetting id="2351" talk_type="角色背景2" pre_gp_lv="2" pre_item_id="0" />
-  <HeroTalkSetting id="2351" talk_type="角色背景3" pre_gp_lv="3" pre_item_id="0" />
-  <HeroTalkSetting id="2351" talk_type="角色背景4" pre_gp_lv="4" pre_item_id="0" />
-  <HeroTalkSetting id="2352" talk_type="召喚自我介紹" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2352/K2352_0001" />
-  <HeroTalkSetting id="2352" talk_type="登入_副官" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2352/K2352_0002" />
-  <HeroTalkSetting id="2352" talk_type="觸摸1_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2352/K2352_0003" />
-  <HeroTalkSetting id="2352" talk_type="觸摸2_副官" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2352/K2352_0004" />
-  <HeroTalkSetting id="2352" talk_type="觸摸3_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2352/K2352_0005" />
-  <HeroTalkSetting id="2352" talk_type="放置_副官" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2352/K2352_0006" />
-  <HeroTalkSetting id="2352" talk_type="出戰" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2352/K2352_0007" />
-  <HeroTalkSetting id="2352" talk_type="開場" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2352/K2352_0008" />
-  <HeroTalkSetting id="2352" talk_type="技能1" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2352/K2352_0009" />
-  <HeroTalkSetting id="2352" talk_type="技能2" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2352/K2352_0010" />
-  <HeroTalkSetting id="2352" talk_type="奧義1" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_voice="2352/K2352_0011" />
-  <HeroTalkSetting id="2352" talk_type="奧義2" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_voice="2352/K2352_0012" />
-  <HeroTalkSetting id="2352" talk_type="勝利" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2352/K2352_0013" />
-  <HeroTalkSetting id="2352" talk_type="戰敗" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2352/K2352_0014" />
-  <HeroTalkSetting id="2352" talk_type="一般強化1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2352/K2352_0015" />
-  <HeroTalkSetting id="2352" talk_type="一般強化2" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2352/K2352_0016" />
-  <HeroTalkSetting id="2352" talk_type="一般強化3" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2352/K2352_0017" />
-  <HeroTalkSetting id="2352" talk_type="最高階強化" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2352/K2352_0018" />
-  <HeroTalkSetting id="2352" talk_type="好感1" pre_gp_lv="1" pre_item_id="0" talk_face="01" talk_voice="2352/K2352_0019" />
-  <HeroTalkSetting id="2352" talk_type="好感2" pre_gp_lv="2" pre_item_id="0" talk_face="01" talk_voice="2352/K2352_0020" />
-  <HeroTalkSetting id="2352" talk_type="好感3" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_voice="2352/K2352_0021" />
-  <HeroTalkSetting id="2352" talk_type="好感4" pre_gp_lv="4" pre_item_id="0" talk_face="02" talk_voice="2352/K2352_0022" />
-  <HeroTalkSetting id="2352" talk_type="好感5" pre_gp_lv="4" pre_item_id="0" talk_face="03" talk_voice="2352/K2352_0023" />
-  <HeroTalkSetting id="2352" talk_type="胸部低好感" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2352/K2352_0024" />
-  <HeroTalkSetting id="2352" talk_type="胸部中好感" pre_gp_lv="1" pre_item_id="0" talk_face="03" talk_voice="2352/K2352_0025" />
-  <HeroTalkSetting id="2352" talk_type="胸部高好感" pre_gp_lv="2" pre_item_id="0" talk_face="09" talk_voice="2352/K2352_0026" />
-  <HeroTalkSetting id="2352" talk_type="贈禮1" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2352/K2352_0027" />
-  <HeroTalkSetting id="2352" talk_type="贈禮2" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_voice="2352/K2352_0028" />
-  <HeroTalkSetting id="2352" talk_type="派駐對話1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2352/K2352_0029" />
-  <HeroTalkSetting id="2352" talk_type="派駐對話2" pre_gp_lv="3" pre_item_id="0" talk_face="01" talk_voice="2352/K2352_0030" />
-  <HeroTalkSetting id="2352" talk_type="遊戲標題" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2352/K2352_0031" />
-  <HeroTalkSetting id="2352" talk_type="肯定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2352/K2352_0032" />
-  <HeroTalkSetting id="2352" talk_type="否定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2352/K2352_0033" />
-  <HeroTalkSetting id="2352" talk_type="思考" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2352/K2352_0034" />
-  <HeroTalkSetting id="2352" talk_type="疑念" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2352/K2352_0035" />
-  <HeroTalkSetting id="2352" talk_type="唸る" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2352/K2352_0036" />
-  <HeroTalkSetting id="2352" talk_type="驚愕" pre_gp_lv="0" pre_item_id="0" talk_face="08" talk_voice="2352/K2352_0037" />
-  <HeroTalkSetting id="2352" talk_type="ムカッ" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2352/K2352_0038" />
-  <HeroTalkSetting id="2352" talk_type="怒る" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_voice="2352/K2352_0039" />
-  <HeroTalkSetting id="2352" talk_type="焦り" pre_gp_lv="0" pre_item_id="0" talk_face="07" talk_voice="2352/K2352_0040" />
-  <HeroTalkSetting id="2352" talk_type="ダメージ時" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2352/K2352_0041" />
-  <HeroTalkSetting id="2352" talk_type="ため息" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2352/K2352_0042" />
-  <HeroTalkSetting id="2352" talk_type="自責" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2352/K2352_0043" />
-  <HeroTalkSetting id="2352" talk_type="喜び" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2352/K2352_0044" />
-  <HeroTalkSetting id="2352" talk_type="笑い" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2352/K2352_0045" />
-  <HeroTalkSetting id="2352" talk_type="照れ" pre_gp_lv="0" pre_item_id="0" talk_face="09" talk_voice="2352/K2352_0046" />
-  <HeroTalkSetting id="2352" talk_type="角色背景1" pre_gp_lv="1" pre_item_id="0" />
-  <HeroTalkSetting id="2352" talk_type="角色背景2" pre_gp_lv="2" pre_item_id="0" />
-  <HeroTalkSetting id="2352" talk_type="角色背景3" pre_gp_lv="3" pre_item_id="0" />
-  <HeroTalkSetting id="2352" talk_type="角色背景4" pre_gp_lv="4" pre_item_id="0" />
-  <HeroTalkSetting id="2353" talk_type="召喚自我介紹" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2353/K2353_0001" />
-  <HeroTalkSetting id="2353" talk_type="登入_副官" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2353/K2353_0002" />
-  <HeroTalkSetting id="2353" talk_type="觸摸1_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2353/K2353_0003" />
-  <HeroTalkSetting id="2353" talk_type="觸摸2_副官" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2353/K2353_0004" />
-  <HeroTalkSetting id="2353" talk_type="觸摸3_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2353/K2353_0005" />
-  <HeroTalkSetting id="2353" talk_type="放置_副官" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2353/K2353_0006" />
-  <HeroTalkSetting id="2353" talk_type="出戰" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2353/K2353_0007" />
-  <HeroTalkSetting id="2353" talk_type="開場" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2353/K2353_0008" />
-  <HeroTalkSetting id="2353" talk_type="技能1" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2353/K2353_0009" />
-  <HeroTalkSetting id="2353" talk_type="技能2" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2353/K2353_0010" />
-  <HeroTalkSetting id="2353" talk_type="奧義1" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_voice="2353/K2353_0011" />
-  <HeroTalkSetting id="2353" talk_type="奧義2" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_voice="2353/K2353_0012" />
-  <HeroTalkSetting id="2353" talk_type="勝利" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2353/K2353_0013" />
-  <HeroTalkSetting id="2353" talk_type="戰敗" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2353/K2353_0014" />
-  <HeroTalkSetting id="2353" talk_type="一般強化1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2353/K2353_0015" />
-  <HeroTalkSetting id="2353" talk_type="一般強化2" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2353/K2353_0016" />
-  <HeroTalkSetting id="2353" talk_type="一般強化3" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2353/K2353_0017" />
-  <HeroTalkSetting id="2353" talk_type="最高階強化" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2353/K2353_0018" />
-  <HeroTalkSetting id="2353" talk_type="好感1" pre_gp_lv="1" pre_item_id="0" talk_face="01" talk_voice="2353/K2353_0019" />
-  <HeroTalkSetting id="2353" talk_type="好感2" pre_gp_lv="2" pre_item_id="0" talk_face="01" talk_voice="2353/K2353_0020" />
-  <HeroTalkSetting id="2353" talk_type="好感3" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_voice="2353/K2353_0021" />
-  <HeroTalkSetting id="2353" talk_type="好感4" pre_gp_lv="4" pre_item_id="0" talk_face="02" talk_voice="2353/K2353_0022" />
-  <HeroTalkSetting id="2353" talk_type="好感5" pre_gp_lv="4" pre_item_id="0" talk_face="03" talk_voice="2353/K2353_0023" />
-  <HeroTalkSetting id="2353" talk_type="胸部低好感" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2353/K2353_0024" />
-  <HeroTalkSetting id="2353" talk_type="胸部中好感" pre_gp_lv="1" pre_item_id="0" talk_face="03" talk_voice="2353/K2353_0025" />
-  <HeroTalkSetting id="2353" talk_type="胸部高好感" pre_gp_lv="2" pre_item_id="0" talk_face="09" talk_voice="2353/K2353_0026" />
-  <HeroTalkSetting id="2353" talk_type="贈禮1" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2353/K2353_0027" />
-  <HeroTalkSetting id="2353" talk_type="贈禮2" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_voice="2353/K2353_0028" />
-  <HeroTalkSetting id="2353" talk_type="派駐對話1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2353/K2353_0029" />
-  <HeroTalkSetting id="2353" talk_type="派駐對話2" pre_gp_lv="3" pre_item_id="0" talk_face="01" talk_voice="2353/K2353_0030" />
-  <HeroTalkSetting id="2353" talk_type="遊戲標題" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2353/K2353_0031" />
-  <HeroTalkSetting id="2353" talk_type="肯定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2353/K2353_0032" />
-  <HeroTalkSetting id="2353" talk_type="否定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2353/K2353_0033" />
-  <HeroTalkSetting id="2353" talk_type="思考" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2353/K2353_0034" />
-  <HeroTalkSetting id="2353" talk_type="疑念" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2353/K2353_0035" />
-  <HeroTalkSetting id="2353" talk_type="唸る" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2353/K2353_0036" />
-  <HeroTalkSetting id="2353" talk_type="驚愕" pre_gp_lv="0" pre_item_id="0" talk_face="08" talk_voice="2353/K2353_0037" />
-  <HeroTalkSetting id="2353" talk_type="ムカッ" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2353/K2353_0038" />
-  <HeroTalkSetting id="2353" talk_type="怒る" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_voice="2353/K2353_0039" />
-  <HeroTalkSetting id="2353" talk_type="焦り" pre_gp_lv="0" pre_item_id="0" talk_face="07" talk_voice="2353/K2353_0040" />
-  <HeroTalkSetting id="2353" talk_type="ダメージ時" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2353/K2353_0041" />
-  <HeroTalkSetting id="2353" talk_type="ため息" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2353/K2353_0042" />
-  <HeroTalkSetting id="2353" talk_type="自責" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2353/K2353_0043" />
-  <HeroTalkSetting id="2353" talk_type="喜び" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2353/K2353_0044" />
-  <HeroTalkSetting id="2353" talk_type="笑い" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2353/K2353_0045" />
-  <HeroTalkSetting id="2353" talk_type="照れ" pre_gp_lv="0" pre_item_id="0" talk_face="09" talk_voice="2353/K2353_0046" />
-  <HeroTalkSetting id="2353" talk_type="角色背景1" pre_gp_lv="1" pre_item_id="0" />
-  <HeroTalkSetting id="2353" talk_type="角色背景2" pre_gp_lv="2" pre_item_id="0" />
-  <HeroTalkSetting id="2353" talk_type="角色背景3" pre_gp_lv="3" pre_item_id="0" />
-  <HeroTalkSetting id="2353" talk_type="角色背景4" pre_gp_lv="4" pre_item_id="0" />
-  <HeroTalkSetting id="2354" talk_type="召喚自我介紹" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2354/K2354_0001" />
-  <HeroTalkSetting id="2354" talk_type="登入_副官" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2354/K2354_0002" />
-  <HeroTalkSetting id="2354" talk_type="觸摸1_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2354/K2354_0003" />
-  <HeroTalkSetting id="2354" talk_type="觸摸2_副官" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2354/K2354_0004" />
-  <HeroTalkSetting id="2354" talk_type="觸摸3_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2354/K2354_0005" />
-  <HeroTalkSetting id="2354" talk_type="放置_副官" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2354/K2354_0006" />
-  <HeroTalkSetting id="2354" talk_type="出戰" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2354/K2354_0007" />
-  <HeroTalkSetting id="2354" talk_type="開場" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2354/K2354_0008" />
-  <HeroTalkSetting id="2354" talk_type="技能1" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2354/K2354_0009" />
-  <HeroTalkSetting id="2354" talk_type="技能2" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2354/K2354_0010" />
-  <HeroTalkSetting id="2354" talk_type="奧義1" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_voice="2354/K2354_0011" />
-  <HeroTalkSetting id="2354" talk_type="奧義2" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_voice="2354/K2354_0012" />
-  <HeroTalkSetting id="2354" talk_type="勝利" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2354/K2354_0013" />
-  <HeroTalkSetting id="2354" talk_type="戰敗" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2354/K2354_0014" />
-  <HeroTalkSetting id="2354" talk_type="一般強化1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2354/K2354_0015" />
-  <HeroTalkSetting id="2354" talk_type="一般強化2" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2354/K2354_0016" />
-  <HeroTalkSetting id="2354" talk_type="一般強化3" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2354/K2354_0017" />
-  <HeroTalkSetting id="2354" talk_type="最高階強化" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2354/K2354_0018" />
-  <HeroTalkSetting id="2354" talk_type="好感1" pre_gp_lv="1" pre_item_id="0" talk_face="01" talk_voice="2354/K2354_0019" />
-  <HeroTalkSetting id="2354" talk_type="好感2" pre_gp_lv="2" pre_item_id="0" talk_face="01" talk_voice="2354/K2354_0020" />
-  <HeroTalkSetting id="2354" talk_type="好感3" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_voice="2354/K2354_0021" />
-  <HeroTalkSetting id="2354" talk_type="好感4" pre_gp_lv="4" pre_item_id="0" talk_face="02" talk_voice="2354/K2354_0022" />
-  <HeroTalkSetting id="2354" talk_type="好感5" pre_gp_lv="4" pre_item_id="0" talk_face="03" talk_voice="2354/K2354_0023" />
-  <HeroTalkSetting id="2354" talk_type="胸部低好感" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2354/K2354_0024" />
-  <HeroTalkSetting id="2354" talk_type="胸部中好感" pre_gp_lv="1" pre_item_id="0" talk_face="03" talk_voice="2354/K2354_0025" />
-  <HeroTalkSetting id="2354" talk_type="胸部高好感" pre_gp_lv="2" pre_item_id="0" talk_face="09" talk_voice="2354/K2354_0026" />
-  <HeroTalkSetting id="2354" talk_type="贈禮1" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2354/K2354_0027" />
-  <HeroTalkSetting id="2354" talk_type="贈禮2" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_voice="2354/K2354_0028" />
-  <HeroTalkSetting id="2354" talk_type="派駐對話1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2354/K2354_0029" />
-  <HeroTalkSetting id="2354" talk_type="派駐對話2" pre_gp_lv="3" pre_item_id="0" talk_face="01" talk_voice="2354/K2354_0030" />
-  <HeroTalkSetting id="2354" talk_type="遊戲標題" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2354/K2354_0031" />
-  <HeroTalkSetting id="2354" talk_type="肯定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2354/K2354_0032" />
-  <HeroTalkSetting id="2354" talk_type="否定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2354/K2354_0033" />
-  <HeroTalkSetting id="2354" talk_type="思考" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2354/K2354_0034" />
-  <HeroTalkSetting id="2354" talk_type="疑念" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2354/K2354_0035" />
-  <HeroTalkSetting id="2354" talk_type="唸る" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2354/K2354_0036" />
-  <HeroTalkSetting id="2354" talk_type="驚愕" pre_gp_lv="0" pre_item_id="0" talk_face="08" talk_voice="2354/K2354_0037" />
-  <HeroTalkSetting id="2354" talk_type="ムカッ" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_voice="2354/K2354_0038" />
-  <HeroTalkSetting id="2354" talk_type="怒る" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_voice="2354/K2354_0039" />
-  <HeroTalkSetting id="2354" talk_type="焦り" pre_gp_lv="0" pre_item_id="0" talk_face="07" talk_voice="2354/K2354_0040" />
-  <HeroTalkSetting id="2354" talk_type="ダメージ時" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2354/K2354_0041" />
-  <HeroTalkSetting id="2354" talk_type="ため息" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2354/K2354_0042" />
-  <HeroTalkSetting id="2354" talk_type="自責" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_voice="2354/K2354_0043" />
-  <HeroTalkSetting id="2354" talk_type="喜び" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2354/K2354_0044" />
-  <HeroTalkSetting id="2354" talk_type="笑い" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_voice="2354/K2354_0045" />
-  <HeroTalkSetting id="2354" talk_type="照れ" pre_gp_lv="0" pre_item_id="0" talk_face="09" talk_voice="2354/K2354_0046" />
-  <HeroTalkSetting id="2354" talk_type="角色背景1" pre_gp_lv="1" pre_item_id="0" />
-  <HeroTalkSetting id="2354" talk_type="角色背景2" pre_gp_lv="2" pre_item_id="0" />
-  <HeroTalkSetting id="2354" talk_type="角色背景3" pre_gp_lv="3" pre_item_id="0" />
-  <HeroTalkSetting id="2354" talk_type="角色背景4" pre_gp_lv="4" pre_item_id="0" />
+  <HeroTalkSetting id="2351" talk_type="召喚自我介紹" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="リリララ、恵み手になったにゃ～っ♪　クッキー配る役になったにゃ～♪　メリー・クリスマスにゃ～♪" talk_voice="2351/K2351_0001" />
+  <HeroTalkSetting id="2351" talk_type="登入_副官" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="領主様、クッキーにゃ" talk_voice="2351/K2351_0002" />
+  <HeroTalkSetting id="2351" talk_type="觸摸1_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="リリララ、びっくりにゃ～♪　いつもクッキーもらう方だったにゃ。今年もそう思ってたにゃ。配るほうになったにゃ。リリララ、きっと我慢できないにゃ" talk_voice="2351/K2351_0003" />
+  <HeroTalkSetting id="2351" talk_type="觸摸2_副官" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="リリララ、齧ったら誰がつくったかわかるにゃ。こっちはマーガレットにゃ。こっちはソルティナにゃ" talk_voice="2351/K2351_0004" />
+  <HeroTalkSetting id="2351" talk_type="觸摸3_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="今日のリリララは真っ白にゃ♪　真っ白の服にゃ♪　リリララ、白も好きにゃ♪　雪みたいにゃ♪　雪だるまつくりたいにゃ♪" talk_voice="2351/K2351_0005" />
+  <HeroTalkSetting id="2351" talk_type="放置_副官" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="クッキー、全部食べたにゃ" talk_voice="2351/K2351_0006" />
+  <HeroTalkSetting id="2351" talk_type="出戰" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="雪だるまつくってくるにゃ～♪" talk_voice="2351/K2351_0007" />
+  <HeroTalkSetting id="2351" talk_type="開場" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="いっしょにつくるにゃ？" talk_voice="2351/K2351_0008" />
+  <HeroTalkSetting id="2351" talk_type="技能1" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="雪だるまにゃ！" talk_voice="2351/K2351_0009" />
+  <HeroTalkSetting id="2351" talk_type="技能2" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="お菓子欲しいにゃ♪" talk_voice="2351/K2351_0010" />
+  <HeroTalkSetting id="2351" talk_type="奧義1" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_text="プレゼントにゃ！　――りりらら雪だるまっくす" talk_voice="2351/K2351_0011" />
+  <HeroTalkSetting id="2351" talk_type="奧義2" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_text="――りりらら雪だるまっくす" talk_voice="2351/K2351_0012" />
+  <HeroTalkSetting id="2351" talk_type="勝利" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="雪だるま勝ったにゃ～♪" talk_voice="2351/K2351_0013" />
+  <HeroTalkSetting id="2351" talk_type="戰敗" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="雪だるま溶けたにゃ……" talk_voice="2351/K2351_0014" />
+  <HeroTalkSetting id="2351" talk_type="一般強化1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="雪だるまの猫にゃ" talk_voice="2351/K2351_0015" />
+  <HeroTalkSetting id="2351" talk_type="一般強化2" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="仲間、増えたにゃ？" talk_voice="2351/K2351_0016" />
+  <HeroTalkSetting id="2351" talk_type="一般強化3" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="また増えたにゃ♪" talk_voice="2351/K2351_0017" />
+  <HeroTalkSetting id="2351" talk_type="最高階強化" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="いっぱいにゃ～～♪" talk_voice="2351/K2351_0018" />
+  <HeroTalkSetting id="2351" talk_type="好感1" pre_gp_lv="1" pre_item_id="0" talk_face="01" talk_text="クッキーなくなったにゃ～♪" talk_voice="2351/K2351_0019" />
+  <HeroTalkSetting id="2351" talk_type="好感2" pre_gp_lv="2" pre_item_id="0" talk_face="01" talk_text="クッキーいらないにゃ？　うにゃ、間違えたにゃ" talk_voice="2351/K2351_0020" />
+  <HeroTalkSetting id="2351" talk_type="好感3" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_text="お腹空いたにゃ～♪　ご飯食べるにゃ～っ♪　すりすり♪" talk_voice="2351/K2351_0021" />
+  <HeroTalkSetting id="2351" talk_type="好感4" pre_gp_lv="4" pre_item_id="0" talk_face="02" talk_text="すりすり♪　すりすり♪　懐いたにゃ♪" talk_voice="2351/K2351_0022" />
+  <HeroTalkSetting id="2351" talk_type="好感5" pre_gp_lv="4" pre_item_id="0" talk_face="03" talk_text="うにゃ～っ♪　エッチしたいにゃ～っ♪　襲うにゃ～～っ♪" talk_voice="2351/K2351_0023" />
+  <HeroTalkSetting id="2351" talk_type="胸部低好感" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="うにゃ？" talk_voice="2351/K2351_0024" />
+  <HeroTalkSetting id="2351" talk_type="胸部中好感" pre_gp_lv="1" pre_item_id="0" talk_face="03" talk_text="さわったにゃ～♪" talk_voice="2351/K2351_0025" />
+  <HeroTalkSetting id="2351" talk_type="胸部高好感" pre_gp_lv="2" pre_item_id="0" talk_face="09" talk_text="気持ちいいにゃ～♪　もっとさわるにゃ～♪" talk_voice="2351/K2351_0026" />
+  <HeroTalkSetting id="2351" talk_type="贈禮1" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="雪だるまにゃ？" talk_voice="2351/K2351_0027" />
+  <HeroTalkSetting id="2351" talk_type="贈禮2" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_text="クッキーにゃ？" talk_voice="2351/K2351_0028" />
+  <HeroTalkSetting id="2351" talk_type="派駐對話1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="パイを持ってくにゃ～♪" talk_voice="2351/K2351_0029" />
+  <HeroTalkSetting id="2351" talk_type="派駐對話2" pre_gp_lv="3" pre_item_id="0" talk_face="01" talk_text="クッキー持ってくにゃ～♪" talk_voice="2351/K2351_0030" />
+  <HeroTalkSetting id="2351" talk_type="遊戲標題" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="巨乳ファンタジー・バースト" talk_voice="2351/K2351_0031" />
+  <HeroTalkSetting id="2351" talk_type="肯定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="うにゃ♪" talk_voice="2351/K2351_0032" />
+  <HeroTalkSetting id="2351" talk_type="否定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="うにゃ？" talk_voice="2351/K2351_0033" />
+  <HeroTalkSetting id="2351" talk_type="思考" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="うにゃあ……" talk_voice="2351/K2351_0034" />
+  <HeroTalkSetting id="2351" talk_type="疑念" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="怪しいにゃ" talk_voice="2351/K2351_0035" />
+  <HeroTalkSetting id="2351" talk_type="唸る" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="外れたにゃぁ……" talk_voice="2351/K2351_0036" />
+  <HeroTalkSetting id="2351" talk_type="驚愕" pre_gp_lv="0" pre_item_id="0" talk_face="08" talk_text="クッキーがないにゃ……！" talk_voice="2351/K2351_0037" />
+  <HeroTalkSetting id="2351" talk_type="ムカッ" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="からかってるにゃ？" talk_voice="2351/K2351_0038" />
+  <HeroTalkSetting id="2351" talk_type="怒る" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_text="怒ったにゃ～っ！" talk_voice="2351/K2351_0039" />
+  <HeroTalkSetting id="2351" talk_type="焦り" pre_gp_lv="0" pre_item_id="0" talk_face="07" talk_text="雪だるまが溶けるにゃ～！" talk_voice="2351/K2351_0040" />
+  <HeroTalkSetting id="2351" talk_type="ダメージ時" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="やられたにゃ……" talk_voice="2351/K2351_0041" />
+  <HeroTalkSetting id="2351" talk_type="ため息" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="落ち込んだにゃ……" talk_voice="2351/K2351_0042" />
+  <HeroTalkSetting id="2351" talk_type="自責" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="お腹空いたにゃ……" talk_voice="2351/K2351_0043" />
+  <HeroTalkSetting id="2351" talk_type="喜び" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="クッキーにゃ～っ♪" talk_voice="2351/K2351_0044" />
+  <HeroTalkSetting id="2351" talk_type="笑い" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="うにゅにゅにゅ♪" talk_voice="2351/K2351_0045" />
+  <HeroTalkSetting id="2351" talk_type="照れ" pre_gp_lv="0" pre_item_id="0" talk_face="09" talk_text="赤くなったにゃ" talk_voice="2351/K2351_0046" />
+  <HeroTalkSetting id="2351" talk_type="角色背景1" pre_gp_lv="1" pre_item_id="0" talk_text="恵みの豹。&#xA;&#xA;豊穣の女神ファエリア様のお恵みをいただく聖夜祭――。&#xA;リリララにとっては、自分がクッキーもらえる楽しいお祭りだった。&#xA;だが、今年は違う運命が待っていた。&#xA;もらう方ではなく、配る方になったのだ。&#xA;しかも、場所は新しくできたウルム村――。&#xA;その村には、怪しい坊主が近づいていた……。&#xA;" />
+  <HeroTalkSetting id="2351" talk_type="角色背景2" pre_gp_lv="2" pre_item_id="0" talk_text="族のリリララは、普段はエルロンの森に住んでいる。&#xA;領主の屋敷に泊まったり、エルロンの森に戻ったり。&#xA;&#xA;リリララにとって、エルロンは自分の縄張りである。&#xA;気ままに暮らしながら、森を通りがかる人にお菓子をおねだりしている。&#xA;&#xA;密かに恐れられている？&#xA;そんなことはない。&#xA;&#xA;リリララは、ある意味安全マークなのだ。&#xA;リリララは獣人である。&#xA;大地と平和の女神ゾミア様が魔獣と獣を足して割ってつくったのが、獣人である。&#xA;運動能力では獣系の頂点に位置するのだ。&#xA;体長３メートルの熊だって一撃。&#xA;狼も軽く一撃。&#xA;魔獣だって、中型魔獣でも１人でやっつけてしまう。&#xA;&#xA;リリララに会うということ。&#xA;それは付近に危険な獣や魔獣がいない、もし現れても撃退してくれるということなのだ。&#xA;&#xA;だから、こんなふうに噂されている。&#xA;エルロンの森には、怪しい獣がいるらしい。&#xA;でも、怖がる必要はない。&#xA;いれば、熊や魔獣はいないって証拠だ。&#xA;それに、クッキーを与えておけば、機嫌よくなついてくれる――。&#xA;&#xA;もちろん、そんなふうに言われていることをリリララは知らない。&#xA;その日もリリララは、おねだりをしようと待ち構えていた。&#xA;&#xA;「クッキー、ないにゃ？」&#xA;&#xA;声を掛けた相手は、暗殺者集団シュラの新人、單璃だった……。" />
+  <HeroTalkSetting id="2351" talk_type="角色背景3" pre_gp_lv="3" pre_item_id="0" talk_text="リリララは雪が大好き。&#xA;はしゃいで、雪玉を投げたり、雪だるまを作ったり。&#xA;はしゃぎすぎて、周囲を雪だらけにしてしまう。&#xA;炬燵で丸くなる軟弱な猫とは違うのだ。" />
+  <HeroTalkSetting id="2351" talk_type="角色背景4" pre_gp_lv="4" pre_item_id="0" talk_text="リリララは自身を真似て雪だるまを作った。&#xA;でも、できあがったのは豹の雪だるまではなく、猫の雪だるまだった。&#xA;「かわいい♪　猫の雪だるま♪」&#xA;リリララは叫ぶ。&#xA;違うにゃ！　豹の雪だるまにゃ～っ！" />
+  <HeroTalkSetting id="2352" talk_type="召喚自我介紹" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="ご無沙汰してま～す♪　暗殺者、じゃなかった恵み手の單璃で～す♪　領主様、メリークリスマス♪" talk_voice="2352/K2352_0001" />
+  <HeroTalkSetting id="2352" talk_type="登入_副官" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="メリー・クリスマ～ス♪" talk_voice="2352/K2352_0002" />
+  <HeroTalkSetting id="2352" talk_type="觸摸1_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="和胡に聖夜祭はないんですよ～。な～～んにもしないんです。お正月になったらお餅食べるんですけどね。あと、豆をいっぱい" talk_voice="2352/K2352_0003" />
+  <HeroTalkSetting id="2352" talk_type="觸摸2_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="去年は厄叉様にケーキをつくってもらったんです！　黄泉先生と厄叉様がお二人でつくってくださって、もう大感激で！　でも、なぜか累先輩と鵺先輩も、涎を垂らしてそばにいたんですよね……" talk_voice="2352/K2352_0004" />
+  <HeroTalkSetting id="2352" talk_type="觸摸3_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="クッキーとパイは、累先輩と鵺先輩が焼いてましたね。でも、累先輩、盛大に失敗してました。向いてねえんだよって愚痴ってて……。鵺先輩はうまくパイを焼き上げてましたね。あの人、いいお嫁さんになれますよ" talk_voice="2352/K2352_0005" />
+  <HeroTalkSetting id="2352" talk_type="放置_副官" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="花火が爆発する……" talk_voice="2352/K2352_0006" />
+  <HeroTalkSetting id="2352" talk_type="出戰" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="パイとクッキーを配ってこねば……！" talk_voice="2352/K2352_0007" />
+  <HeroTalkSetting id="2352" talk_type="開場" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="これ、爆弾です！" talk_voice="2352/K2352_0008" />
+  <HeroTalkSetting id="2352" talk_type="技能1" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="てい、てい！" talk_voice="2352/K2352_0009" />
+  <HeroTalkSetting id="2352" talk_type="技能2" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="あったまってくださ～い♪" talk_voice="2352/K2352_0010" />
+  <HeroTalkSetting id="2352" talk_type="奧義1" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_text="爆弾のお届け物で～す♪　――梵天招煙火" talk_voice="2352/K2352_0011" />
+  <HeroTalkSetting id="2352" talk_type="奧義2" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_text="――梵天招煙火" talk_voice="2352/K2352_0012" />
+  <HeroTalkSetting id="2352" talk_type="勝利" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="あったまった♪" talk_voice="2352/K2352_0013" />
+  <HeroTalkSetting id="2352" talk_type="戰敗" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="冷えた……" talk_voice="2352/K2352_0014" />
+  <HeroTalkSetting id="2352" talk_type="一般強化1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="花火、花火" talk_voice="2352/K2352_0015" />
+  <HeroTalkSetting id="2352" talk_type="一般強化2" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="あれ？　１個増えてる" talk_voice="2352/K2352_0016" />
+  <HeroTalkSetting id="2352" talk_type="一般強化3" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="２個も増えてる！" talk_voice="2352/K2352_0017" />
+  <HeroTalkSetting id="2352" talk_type="最高階強化" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="うわぁっ、めっちゃ爆弾増えたぁぁっ！" talk_voice="2352/K2352_0018" />
+  <HeroTalkSetting id="2352" talk_type="好感1" pre_gp_lv="1" pre_item_id="0" talk_face="07" talk_text="おわぁっ、花火に火が点いたぁ！" talk_voice="2352/K2352_0019" />
+  <HeroTalkSetting id="2352" talk_type="好感2" pre_gp_lv="2" pre_item_id="0" talk_face="07" talk_text="花火落としたぁ！　待て、転がるなあ！" talk_voice="2352/K2352_0020" />
+  <HeroTalkSetting id="2352" talk_type="好感3" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_text="お騒がせしました～♪　花火がおにぎりみたいに転がっちゃって、暴発するかってひやひやしました。ご飯食べましょう♪" talk_voice="2352/K2352_0021" />
+  <HeroTalkSetting id="2352" talk_type="好感4" pre_gp_lv="4" pre_item_id="0" talk_face="02" talk_text="聖夜祭なので、デートしましょう♪　ちなみに胸に爆弾あります♪　気持ちいい爆弾♪" talk_voice="2352/K2352_0022" />
+  <HeroTalkSetting id="2352" talk_type="好感5" pre_gp_lv="4" pre_item_id="0" talk_face="03" talk_text="領主様♪　わたしの胸の爆弾に点火しませんか？　気持ちよく爆発しますよ♪" talk_voice="2352/K2352_0023" />
+  <HeroTalkSetting id="2352" talk_type="胸部低好感" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="うわっ、胸の爆弾が！" talk_voice="2352/K2352_0024" />
+  <HeroTalkSetting id="2352" talk_type="胸部中好感" pre_gp_lv="1" pre_item_id="0" talk_face="03" talk_text="身体の花火が点火するぅ！" talk_voice="2352/K2352_0025" />
+  <HeroTalkSetting id="2352" talk_type="胸部高好感" pre_gp_lv="2" pre_item_id="0" talk_face="09" talk_text="あん、花火が点火しちゃいました……♪　もっとさわってください♪" talk_voice="2352/K2352_0026" />
+  <HeroTalkSetting id="2352" talk_type="贈禮1" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="厄叉様に持って帰ろう～っと♪" talk_voice="2352/K2352_0027" />
+  <HeroTalkSetting id="2352" talk_type="贈禮2" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_text="黄泉先生にもあげなきゃ♪" talk_voice="2352/K2352_0028" />
+  <HeroTalkSetting id="2352" talk_type="派駐對話1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="ソリに乗って行ってきま～す♪" talk_voice="2352/K2352_0029" />
+  <HeroTalkSetting id="2352" talk_type="派駐對話2" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_text="板を履いてゴー！" talk_voice="2352/K2352_0030" />
+  <HeroTalkSetting id="2352" talk_type="遊戲標題" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="巨乳ファンタジー・バースト" talk_voice="2352/K2352_0031" />
+  <HeroTalkSetting id="2352" talk_type="肯定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="はい♪" talk_voice="2352/K2352_0032" />
+  <HeroTalkSetting id="2352" talk_type="否定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="残念♪" talk_voice="2352/K2352_0033" />
+  <HeroTalkSetting id="2352" talk_type="思考" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="うおお、考える……" talk_voice="2352/K2352_0034" />
+  <HeroTalkSetting id="2352" talk_type="疑念" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="あの花火か……？" talk_voice="2352/K2352_0035" />
+  <HeroTalkSetting id="2352" talk_type="唸る" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="あの花火だった……" talk_voice="2352/K2352_0036" />
+  <HeroTalkSetting id="2352" talk_type="驚愕" pre_gp_lv="0" pre_item_id="0" talk_face="08" talk_text="爆発するぅ！" talk_voice="2352/K2352_0037" />
+  <HeroTalkSetting id="2352" talk_type="ムカッ" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="わたし、花火持ってるんです" talk_voice="2352/K2352_0038" />
+  <HeroTalkSetting id="2352" talk_type="怒る" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_text="花火ぶつけてやる！" talk_voice="2352/K2352_0039" />
+  <HeroTalkSetting id="2352" talk_type="焦り" pre_gp_lv="0" pre_item_id="0" talk_face="07" talk_text="花火が落ちた！" talk_voice="2352/K2352_0040" />
+  <HeroTalkSetting id="2352" talk_type="ダメージ時" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="花火……爆発しちゃいました……" talk_voice="2352/K2352_0041" />
+  <HeroTalkSetting id="2352" talk_type="ため息" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="どうして爆発するかな……" talk_voice="2352/K2352_0042" />
+  <HeroTalkSetting id="2352" talk_type="自責" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="町中で花火暴発させちゃった……" talk_voice="2352/K2352_0043" />
+  <HeroTalkSetting id="2352" talk_type="喜び" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="クッキー配り終えた！" talk_voice="2352/K2352_0044" />
+  <HeroTalkSetting id="2352" talk_type="笑い" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="えへへへへ" talk_voice="2352/K2352_0045" />
+  <HeroTalkSetting id="2352" talk_type="照れ" pre_gp_lv="0" pre_item_id="0" talk_face="09" talk_text="爆発しちゃいますよ……" talk_voice="2352/K2352_0046" />
+  <HeroTalkSetting id="2352" talk_type="角色背景1" pre_gp_lv="1" pre_item_id="0" talk_text="シュラの女サンタ。&#xA;&#xA;厄叉様も経験していない恵み手に、このわたしが……！&#xA;暗殺者組織シュラに所属する新人の殺し屋單璃（ぜんり）は興奮していた。&#xA;やってきたのは、去年新しくエルロン領に加わったウルム村。&#xA;一面真っ白の雪である。&#xA;ここで恵み手をやるんだ……と興奮する中、妙なでっかい目の不吉な風貌の小僧が、怪しい目を向けていた。&#xA;付近を豪雪に巻き込む妖怪、雪坊主だった……。&#xA;" />
+  <HeroTalkSetting id="2352" talk_type="角色背景2" pre_gp_lv="2" pre_item_id="0" talk_text="單璃（ぜんり）は和胡出身の女の子である。&#xA;４年間訓練を積んで、晴れて今年、新人暗殺者としてデビューした。&#xA;&#xA;最初の仕事は、ヴィアンでの護衛だった。&#xA;ベルナデット、アドリエンヌ、ペトラギルスの３人のコンサートで護衛を務めること。&#xA;&#xA;無事、やばい暗殺者集団「殺しのペンタグラム」から３人を守れた。&#xA;次の仕事が、売り込みと警備だった。&#xA;&#xA;エルロンは今年、スペリア・クラスに昇格したばかり。&#xA;とっと聖夜祭ではとんでもない人出になる。&#xA;しかも、去年加わった新しい村、ウルム村でも聖夜祭が行われる。&#xA;そしてそれにエルロンの領主は出席することになっている。&#xA;&#xA;となれば、警備の人手は欲しいはず！&#xA;そこでこのわたしの出番です！&#xA;今やら宿代と飯代だけで追加料金はいりません！&#xA;&#xA;と單璃は売り込む。&#xA;エルロンの領主は、明日までには返事するよとのことだったが、恵み手のことが告げられ、單璃が３人の一人だと発覚する。&#xA;&#xA;偉大なる大先輩厄叉様も経験したことのない大役！&#xA;カップリングで、警備の任務もゲット！&#xA;單璃は領主や恵み手のメンバーたちとウルム村に向かうのだが、一面雪だった。&#xA;&#xA;しかも、雪には妙な小僧が待っていた。&#xA;目がまんまるくて蓑を着た姿。&#xA;明らかに生きている者の目ではない。&#xA;&#xA;和胡でも豪雪をもたらす妖怪として知られる、雪坊主だった……。" />
+  <HeroTalkSetting id="2352" talk_type="角色背景3" pre_gp_lv="3" pre_item_id="0" talk_text="シュラで單璃が教わったのが黄泉（よみ）先生である。&#xA;格闘術だけでなく、爆弾の使い方も教え込まれた。&#xA;そんな彼女に、女神様はステキなプレゼントをくれた。&#xA;花火である。&#xA;派手好きのファエリア様は、盛大に花火を打ち上げてほしいということだったのだろうが、思わず敵を撃退するアイテムに――。" />
+  <HeroTalkSetting id="2352" talk_type="角色背景4" pre_gp_lv="4" pre_item_id="0" talk_text="後日談である。&#xA;聖夜祭が終わると、單璃はシュラに戻って真っ先に厄叉と黄泉に見せびらかしたらしい。&#xA;厄叉も黄泉も、かわいいかわいいとよろこんでくれた。&#xA;そのすぐそばで、わたしの方が似合うとひがんでいたのは累であった。&#xA;單璃がいないうちにこっそり試着しようとしたが、サイズが合わなかったらしい。でかくなる前だったら入ったのに……と悔しがったそうだ。&#xA;黄泉も試着しようとしたが、身長は近かったものの、やはりサイズが合わなかった。&#xA;あきらめたところで、單璃にばったり出くわして、凍結したという。&#xA;&#xA;ある意味、黄泉の話ではなく、黄泉の闇の話であった……。" />
+  <HeroTalkSetting id="2353" talk_type="召喚自我介紹" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="竜族のテアラです。ウリシャス様をさしおいて聖夜祭の恵み手をやるので、緊張しています。こう見えて純情です。メリー・クリスマス" talk_voice="2353/K2353_0001" />
+  <HeroTalkSetting id="2353" talk_type="登入_副官" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="純情の恵み手、テアラです" talk_voice="2353/K2353_0002" />
+  <HeroTalkSetting id="2353" talk_type="觸摸1_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="正直、びっくりしたんですよ。わたしはウリシャス様の代わりにご挨拶に来ただけだったんですよ。それが恵み手なんて大役を任されることになろうとは……。いや、乳も役目もでかい方がいいんですが" talk_voice="2353/K2353_0003" />
+  <HeroTalkSetting id="2353" talk_type="觸摸2_副官" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="こう見えて胸はでかいです。ヒルディス様よりでかいです。大事なことなので二度言います。ヒルディス様よりでかいです。乳のでかさだけで争ったら、わたしが優勝か準優勝です" talk_voice="2353/K2353_0004" />
+  <HeroTalkSetting id="2353" talk_type="觸摸3_副官" pre_gp_lv="0" pre_item_id="0" talk_face="07" talk_text="え？　……嘘……。竜族で一番胸がでかいのは、ヴァルフリーデ？　次がウリシャス様？　最後がわたし……？　……鬱だ、家出しよう" talk_voice="2353/K2353_0005" />
+  <HeroTalkSetting id="2353" talk_type="放置_副官" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="どうすれば竜族で一番胸が……" talk_voice="2353/K2353_0006" />
+  <HeroTalkSetting id="2353" talk_type="出戰" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="ばらまいてきます" talk_voice="2353/K2353_0007" />
+  <HeroTalkSetting id="2353" talk_type="開場" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="パイか、クッキーか" talk_voice="2353/K2353_0008" />
+  <HeroTalkSetting id="2353" talk_type="技能1" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="華麗に逮捕" talk_voice="2353/K2353_0009" />
+  <HeroTalkSetting id="2353" talk_type="技能2" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="華麗に巻き巻き" talk_voice="2353/K2353_0010" />
+  <HeroTalkSetting id="2353" talk_type="奧義1" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_text="いい蹴りの標的。――牢檻玉匣" talk_voice="2353/K2353_0011" />
+  <HeroTalkSetting id="2353" talk_type="奧義2" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_text="――牢檻玉匣" talk_voice="2353/K2353_0012" />
+  <HeroTalkSetting id="2353" talk_type="勝利" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="竜族ナンバーワン！" talk_voice="2353/K2353_0013" />
+  <HeroTalkSetting id="2353" talk_type="戰敗" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="人生終わったぁぁぁっ！" talk_voice="2353/K2353_0014" />
+  <HeroTalkSetting id="2353" talk_type="一般強化1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="露出しすぎだな" talk_voice="2353/K2353_0015" />
+  <HeroTalkSetting id="2353" talk_type="一般強化2" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="紐がずれてきたぞ" talk_voice="2353/K2353_0016" />
+  <HeroTalkSetting id="2353" talk_type="一般強化3" pre_gp_lv="0" pre_item_id="0" talk_face="08" talk_text="乳首が！" talk_voice="2353/K2353_0017" />
+  <HeroTalkSetting id="2353" talk_type="最高階強化" pre_gp_lv="0" pre_item_id="0" talk_face="08" talk_text="あり？　これ、女神様？" talk_voice="2353/K2353_0018" />
+  <HeroTalkSetting id="2353" talk_type="好感1" pre_gp_lv="1" pre_item_id="0" talk_face="01" talk_text="子供、子供……" talk_voice="2353/K2353_0019" />
+  <HeroTalkSetting id="2353" talk_type="好感2" pre_gp_lv="2" pre_item_id="0" talk_face="01" talk_text="パイか、クッキーか……あ、大人だった" talk_voice="2353/K2353_0020" />
+  <HeroTalkSetting id="2353" talk_type="好感3" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_text="領主様。今、クッキーを配り終えたのです。パイが残っています。いかがですか？" talk_voice="2353/K2353_0021" />
+  <HeroTalkSetting id="2353" talk_type="好感4" pre_gp_lv="4" pre_item_id="0" talk_face="02" talk_text="ゴクリ。わ、わたしとパイを食べに行きませんか！　クッキーは却下で！" talk_voice="2353/K2353_0022" />
+  <HeroTalkSetting id="2353" talk_type="好感5" pre_gp_lv="4" pre_item_id="0" talk_face="09" talk_text="あ、あの……パイがその胸に２つ……" talk_voice="2353/K2353_0023" />
+  <HeroTalkSetting id="2353" talk_type="胸部低好感" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="うぁぁっ、パイがぁっ！" talk_voice="2353/K2353_0024" />
+  <HeroTalkSetting id="2353" talk_type="胸部中好感" pre_gp_lv="1" pre_item_id="0" talk_face="03" talk_text="パイがお好きなのですね" talk_voice="2353/K2353_0025" />
+  <HeroTalkSetting id="2353" talk_type="胸部高好感" pre_gp_lv="2" pre_item_id="0" talk_face="09" talk_text="あん……もっと両手でパイを食べてください……" talk_voice="2353/K2353_0026" />
+  <HeroTalkSetting id="2353" talk_type="贈禮1" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="今度こそ果たし状……" talk_voice="2353/K2353_0027" />
+  <HeroTalkSetting id="2353" talk_type="贈禮2" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_text="今度こそ恋文……" talk_voice="2353/K2353_0028" />
+  <HeroTalkSetting id="2353" talk_type="派駐對話1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="パイを食べて行ってきます" talk_voice="2353/K2353_0029" />
+  <HeroTalkSetting id="2353" talk_type="派駐對話2" pre_gp_lv="3" pre_item_id="0" talk_face="01" talk_text="クッキーを食べに行ってきます" talk_voice="2353/K2353_0030" />
+  <HeroTalkSetting id="2353" talk_type="遊戲標題" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="巨乳ファンタジー・バースト" talk_voice="2353/K2353_0031" />
+  <HeroTalkSetting id="2353" talk_type="肯定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="ええ" talk_voice="2353/K2353_0032" />
+  <HeroTalkSetting id="2353" talk_type="否定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="違います" talk_voice="2353/K2353_0033" />
+  <HeroTalkSetting id="2353" talk_type="思考" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="パイかクッキーか……" talk_voice="2353/K2353_0034" />
+  <HeroTalkSetting id="2353" talk_type="疑念" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="パイか……？" talk_voice="2353/K2353_0035" />
+  <HeroTalkSetting id="2353" talk_type="唸る" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="クッキーかぁ……" talk_voice="2353/K2353_0036" />
+  <HeroTalkSetting id="2353" talk_type="驚愕" pre_gp_lv="0" pre_item_id="0" talk_face="08" talk_text="どわぁっ、空からクッキーがぁ！" talk_voice="2353/K2353_0037" />
+  <HeroTalkSetting id="2353" talk_type="ムカッ" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="クッキーで殴るぞ" talk_voice="2353/K2353_0038" />
+  <HeroTalkSetting id="2353" talk_type="怒る" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_text="パイぶつけてやる！" talk_voice="2353/K2353_0039" />
+  <HeroTalkSetting id="2353" talk_type="焦り" pre_gp_lv="0" pre_item_id="0" talk_face="07" talk_text="クッキーの山に埋もれる……" talk_voice="2353/K2353_0040" />
+  <HeroTalkSetting id="2353" talk_type="ダメージ時" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="パイを落とした……！" talk_voice="2353/K2353_0041" />
+  <HeroTalkSetting id="2353" talk_type="ため息" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="全部落としてしもた……" talk_voice="2353/K2353_0042" />
+  <HeroTalkSetting id="2353" talk_type="自責" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="わたしの人生はクッキーだったのだろうか……" talk_voice="2353/K2353_0043" />
+  <HeroTalkSetting id="2353" talk_type="喜び" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="ひゃひ～～っ！" talk_voice="2353/K2353_0044" />
+  <HeroTalkSetting id="2353" talk_type="笑い" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="うひゃひゃひゃひゃ！" talk_voice="2353/K2353_0045" />
+  <HeroTalkSetting id="2353" talk_type="照れ" pre_gp_lv="0" pre_item_id="0" talk_face="09" talk_text="めあわ、おわ、うわ！" talk_voice="2353/K2353_0046" />
+  <HeroTalkSetting id="2353" talk_type="角色背景1" pre_gp_lv="1" pre_item_id="0" talk_text="紐１本の護衛。&#xA;&#xA;テアラは王の盾――竜族の族王を護衛する戦士である。&#xA;仕事はいついかなる時も、族王ウリシャスを守ること。&#xA;だが、ご神託によりウリシャスの元を離れることになる。&#xA;向かう先はエルロン――。" />
+  <HeroTalkSetting id="2353" talk_type="角色背景2" pre_gp_lv="2" pre_item_id="0" talk_text="竜族は２つの支族に分かれて住んでいる。&#xA;１つは、ディミニオン王国の北部支族。&#xA;もう１つが、ガルカ共和国山中の南部支族――。&#xA;&#xA;テアラは南部支族の護衛、王の盾である。&#xA;王の盾はいついかなる時も族王を守るもの。原則的には側を離れるなどありえない。&#xA;&#xA;１度、テアラははるばるエルロンまで来ている。&#xA;前の族王ワールウィンが死んだこと、その結果、継承権が発生したことをヒルディスに告げに来たが、あの時はまだウリシャスは族王に即位していなかった。&#xA;&#xA;ヒルディスが話を蹴ったために、ウリシャスの族王就任が正式に決定したのである。&#xA;そしてテアラは王の盾になった。&#xA;&#xA;だが、王の盾の役目、掟よりも優先されるものがある。&#xA;ご神託である。&#xA;バロス島では、ご神託は女神の御告げとして最重視される。&#xA;ご神託で嘘をつくと、即座に女神の怒りが降りかかるので、誰も嘘のご神託はしない。&#xA;&#xA;テアラに下されたご神託は、エルロンの聖夜祭に顔を出して顔つなぎをしてこいというものだった。&#xA;バロス島では、お祭りの時に世話になった領主のところに顔を出して感謝を告げ、顔つなぎをする、親睦を深めるというのがあるのだ。&#xA;&#xA;ワールウィンの息子、ガーズウィンによってウリシャスは一度族王の座を簒奪されている。&#xA;奪還に力を貸してくれたのが、ヒルディスとエルロンの領主である。&#xA;ヒルディスとも顔をつなぐためにも、エルロンの領主にも感謝を示すためにも、テアラが行くしかなかったのだ。&#xA;&#xA;道すがら、テアラは不安であった。&#xA;自分はきっとヒルディスに嫌われている。&#xA;自分の顔を見ても、いやな顔しかしないだろう。&#xA;もしかして、もっとひどいことをされるかも――。&#xA;&#xA;エルロンで待っていたのは、北部支族の族王ヴァルフリーデだった。&#xA;しかも、すぐ隣にはヒルディスがいて……。" />
+  <HeroTalkSetting id="2353" talk_type="角色背景3" pre_gp_lv="3" pre_item_id="0" talk_text="１本とはいえ紐。&#xA;紐とはいえ１本。&#xA;これは何の罰ゲームなのか。ただの羞恥プレイなのか。&#xA;&#xA;テアラが頼る武器は、この紐のみ。&#xA;紐で相手を殴り、縛る。&#xA;だが、そうなると矛盾が発生する。&#xA;紐を使った時、身体を覆っているものは――。" />
+  <HeroTalkSetting id="2353" talk_type="角色背景4" pre_gp_lv="4" pre_item_id="0" talk_text="後日談である。&#xA;聖夜祭の衣装は、もらうことができる。&#xA;羞恥プレイとはいえ、大事な衣装。大切な縁起物。&#xA;持ち帰るだけ持ち帰って、テアラはこっそり隠しておいたらしい。&#xA;だが、ある日、いつものようにウリシャスを起こしに行くと、なぜかその衣装をウリシャスが着ているところだったという……。&#xA;&#xA;果たして叫び声を上げたのは、どっちだったのか……。" />
+  <HeroTalkSetting id="2354" talk_type="召喚自我介紹" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="わたしは、この世界の創造神……シュシュよ。さぁ、勇者。いますぐ破壊神を倒してきなさいっ！" talk_voice="2354/K2354_0001" />
+  <HeroTalkSetting id="2354" talk_type="登入_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="またわたしの母乳が飲みたい……？　エッチな勇者♪" talk_voice="2354/K2354_0002" />
+  <HeroTalkSetting id="2354" talk_type="觸摸1_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="破壊神はこの世界を破滅させようとしてるの。だから、勇者のあなたが倒してくるの" talk_voice="2354/K2354_0003" />
+  <HeroTalkSetting id="2354" talk_type="觸摸2_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="お乳を飲んで、回復したい？　くす。いいけど、わたしのことも気持ちよくしなきゃ、許さないんだから♪" talk_voice="2354/K2354_0004" />
+  <HeroTalkSetting id="2354" talk_type="觸摸3_副官" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="破壊神はなぜ、この世界を破滅させたいのかって？　そんなことはどうでもいいの！　破壊神を倒すのが、勇者であるあなたの宿命なんだから" talk_voice="2354/K2354_0005" />
+  <HeroTalkSetting id="2354" talk_type="放置_副官" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="勇者がいないと……暇ぁ～……" talk_voice="2354/K2354_0006" />
+  <HeroTalkSetting id="2354" talk_type="出戰" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="創造神であるわたしの力を借りたい？　ま、いいけど" talk_voice="2354/K2354_0007" />
+  <HeroTalkSetting id="2354" talk_type="開場" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="わたし自ら助けてあげるんだから……ありがたく思ってよ？" talk_voice="2354/K2354_0008" />
+  <HeroTalkSetting id="2354" talk_type="技能1" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="力を貸してあげる" talk_voice="2354/K2354_0009" />
+  <HeroTalkSetting id="2354" talk_type="技能2" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="これで充分でしょ？" talk_voice="2354/K2354_0010" />
+  <HeroTalkSetting id="2354" talk_type="奧義1" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_text="創造神の力を、思い知りなさい！　――愛しき者よ、今永久なる慈悲を与えよう。" talk_voice="2354/K2354_0011" />
+  <HeroTalkSetting id="2354" talk_type="奧義2" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_text="――愛しき者よ、今永久なる慈悲を与えよう。" talk_voice="2354/K2354_0012" />
+  <HeroTalkSetting id="2354" talk_type="勝利" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="創造神であるわたしがいるんだから。ま、当然よねぇ～" talk_voice="2354/K2354_0013" />
+  <HeroTalkSetting id="2354" talk_type="戰敗" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="神様なのよっ！？　どうして……" talk_voice="2354/K2354_0014" />
+  <HeroTalkSetting id="2354" talk_type="一般強化1" pre_gp_lv="0" pre_item_id="0" talk_face="07" talk_text="あれれ？" talk_voice="2354/K2354_0015" />
+  <HeroTalkSetting id="2354" talk_type="一般強化2" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="オッパイ張ってる……" talk_voice="2354/K2354_0016" />
+  <HeroTalkSetting id="2354" talk_type="一般強化3" pre_gp_lv="0" pre_item_id="0" talk_face="09" talk_text="あんっ♪　母乳が溢れちゃう……" talk_voice="2354/K2354_0017" />
+  <HeroTalkSetting id="2354" talk_type="最高階強化" pre_gp_lv="0" pre_item_id="0" talk_face="09" talk_text="だめぇ、お乳止まらない……！　早く飲んでよ、勇者ぁ～！" talk_voice="2354/K2354_0018" />
+  <HeroTalkSetting id="2354" talk_type="好感1" pre_gp_lv="1" pre_item_id="0" talk_face="01" talk_text="また破壊神にやられてきたのね" talk_voice="2354/K2354_0019" />
+  <HeroTalkSetting id="2354" talk_type="好感2" pre_gp_lv="2" pre_item_id="0" talk_face="01" talk_text="しかたないなぁ～、また、回復しないとね♪" talk_voice="2354/K2354_0020" />
+  <HeroTalkSetting id="2354" talk_type="好感3" pre_gp_lv="3" pre_item_id="0" talk_face="03" talk_text="勇者の力、回復してあげる……♪　わたしの……オッパイで♪" talk_voice="2354/K2354_0021" />
+  <HeroTalkSetting id="2354" talk_type="好感4" pre_gp_lv="4" pre_item_id="0" talk_face="09" talk_text="んっ……どうしよ……♪　また勇者にお乳、飲んでほしくなってきちゃった♪" talk_voice="2354/K2354_0022" />
+  <HeroTalkSetting id="2354" talk_type="好感5" pre_gp_lv="4" pre_item_id="0" talk_face="03" talk_text="くす♪　いっぱいお乳、飲んでほしいなぁ～♪　勇者にいっぱいお乳飲まれて、いっぱいイッちゃいたい♪　ほら、早くぅ～♪" talk_voice="2354/K2354_0023" />
+  <HeroTalkSetting id="2354" talk_type="胸部低好感" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="いきなりなにするの？" talk_voice="2354/K2354_0024" />
+  <HeroTalkSetting id="2354" talk_type="胸部中好感" pre_gp_lv="1" pre_item_id="0" talk_face="09" talk_text="ンッ……わたしのオッパイ、好き？" talk_voice="2354/K2354_0025" />
+  <HeroTalkSetting id="2354" talk_type="胸部高好感" pre_gp_lv="2" pre_item_id="0" talk_face="09" talk_text="あんっ♪　遠慮しないで、いっぱいお乳搾って？　搾って飲んで？" talk_voice="2354/K2354_0026" />
+  <HeroTalkSetting id="2354" talk_type="贈禮1" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="へぇ……もらっていいの？" talk_voice="2354/K2354_0027" />
+  <HeroTalkSetting id="2354" talk_type="贈禮2" pre_gp_lv="3" pre_item_id="0" talk_face="02" talk_text="捧げ物なんて、気が利くじゃん、勇者♪" talk_voice="2354/K2354_0028" />
+  <HeroTalkSetting id="2354" talk_type="派駐對話1" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="わたしの使いは、勇者、あなただけなんだけど？" talk_voice="2354/K2354_0029" />
+  <HeroTalkSetting id="2354" talk_type="派駐對話2" pre_gp_lv="3" pre_item_id="0" talk_face="01" talk_text="わたし創造神なんだけど……感謝、してよね" talk_voice="2354/K2354_0030" />
+  <HeroTalkSetting id="2354" talk_type="遊戲標題" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="巨乳ファンタジー・バースト" talk_voice="2354/K2354_0031" />
+  <HeroTalkSetting id="2354" talk_type="肯定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="そうね" talk_voice="2354/K2354_0032" />
+  <HeroTalkSetting id="2354" talk_type="否定" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_text="やだ" talk_voice="2354/K2354_0033" />
+  <HeroTalkSetting id="2354" talk_type="思考" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="んんーっ？" talk_voice="2354/K2354_0034" />
+  <HeroTalkSetting id="2354" talk_type="疑念" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="んなことある……？" talk_voice="2354/K2354_0035" />
+  <HeroTalkSetting id="2354" talk_type="唸る" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="むむむぅ～……" talk_voice="2354/K2354_0036" />
+  <HeroTalkSetting id="2354" talk_type="驚愕" pre_gp_lv="0" pre_item_id="0" talk_face="08" talk_text="嘘ぉっ！？" talk_voice="2354/K2354_0037" />
+  <HeroTalkSetting id="2354" talk_type="ムカッ" pre_gp_lv="0" pre_item_id="0" talk_face="04" talk_text="創造神はお怒りなんだから" talk_voice="2354/K2354_0038" />
+  <HeroTalkSetting id="2354" talk_type="怒る" pre_gp_lv="0" pre_item_id="0" talk_face="05" talk_text="ムキーーーーーーッ！　天罰～っ！！" talk_voice="2354/K2354_0039" />
+  <HeroTalkSetting id="2354" talk_type="焦り" pre_gp_lv="0" pre_item_id="0" talk_face="07" talk_text="世界が……！" talk_voice="2354/K2354_0040" />
+  <HeroTalkSetting id="2354" talk_type="ダメージ時" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="うげぇぇぇ……！" talk_voice="2354/K2354_0041" />
+  <HeroTalkSetting id="2354" talk_type="ため息" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="はぁ……暇" talk_voice="2354/K2354_0042" />
+  <HeroTalkSetting id="2354" talk_type="自責" pre_gp_lv="0" pre_item_id="0" talk_face="06" talk_text="この世界、終わってる……" talk_voice="2354/K2354_0043" />
+  <HeroTalkSetting id="2354" talk_type="喜び" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_text="勇者、最っ高！" talk_voice="2354/K2354_0044" />
+  <HeroTalkSetting id="2354" talk_type="笑い" pre_gp_lv="0" pre_item_id="0" talk_face="03" talk_text="ひーっ！　笑わせないで……！" talk_voice="2354/K2354_0045" />
+  <HeroTalkSetting id="2354" talk_type="照れ" pre_gp_lv="0" pre_item_id="0" talk_face="09" talk_text="嬉しいこと言ってくれるじゃん……♪" talk_voice="2354/K2354_0046" />
+  <HeroTalkSetting id="2354" talk_type="角色背景1" pre_gp_lv="1" pre_item_id="0" talk_text="もし、シュシュが創造神だったら――。&#xA;&#xA;強大な敵と対峙していた主人公は、敵からの攻撃を受け、致命傷を負う。&#xA;そして、意識を失った……。&#xA;だが、再び意識を取り戻す。&#xA;そこは、一面真っ白な、神殿の中。&#xA;戸惑う主人公に、声をかける者がいた。&#xA;少女は、自らを創造神シュシュと名乗り――。&#xA;" />
+  <HeroTalkSetting id="2354" talk_type="角色背景2" pre_gp_lv="2" pre_item_id="0" talk_text="主人公は巨大な戦斧を振るう女と対峙していた。&#xA;女の力は凄まじく、主人公が戦斧を防ごうと構えた剣ごと、主人公を打ち倒す。&#xA;胴体からは多量の血が流れ出し、口からも吐血する。&#xA;主人公は薄れゆく意識の中で、自身の死を覚悟した。&#xA;&#xA;しかし、主人公は再び意識を取り戻す。&#xA;意識を取り戻したのは、なにも存在しない一面真っ白な神殿の中だった。&#xA;なぜここにいるのか、ここがどこなのか、なにも分からない。&#xA;一切の記憶を失っていたのだ。&#xA;そこに、主人公を呼ぶ声が……。&#xA;現れた少女は、自らをこの世界の創造神――シュシュと名乗った。&#xA;&#xA;創造神シュシュは、主人公を勇者と呼び、破壊神を倒す者だと告げる。" />
+  <HeroTalkSetting id="2354" talk_type="角色背景3" pre_gp_lv="3" pre_item_id="0" talk_text="創造神シュシュは勇者に宣託を与え、破壊神と戦う力を与える。&#xA;勇者を神域に呼び寄せ、癒し、破壊神討伐を手助けする。&#xA;シュシュにかかれば、あらゆる傷も、あらゆる呪いも、大した話ではない。&#xA;一瞬で全てを癒し、万全の状態で送り出すことができるのだ。" />
+  <HeroTalkSetting id="2354" talk_type="角色背景4" pre_gp_lv="4" pre_item_id="0" talk_text="創造神シュシュの斧槍は創造神の力を対象に伝えやすくする媒介である。&#xA;創造神の力はとてつもないもので、直接分け与えると対象に常人では耐えられない過度な負担がかかる。&#xA;耐えることができるのは、勇者しかいない。&#xA;ゆえに、斧槍を媒介とし、間接的に力を分け与えるのである。" />
+  <HeroTalkSetting id="2354" talk_type="追加語音1" pre_gp_lv="0" pre_item_id="317" talk_face="04" talk_text="あちゃ～……また、破壊神に負けちゃった？　でも大丈夫。わたしが何度でも回復してあげるから♪　んじゃ早速、勇者の力、回復しちゃおっか？" talk_voice="2354/K2354_0047" />
+  <HeroTalkSetting id="2354" talk_type="追加語音2" pre_gp_lv="0" pre_item_id="318" talk_face="02" talk_text="どうやって、回復するのかって？　もう、また記憶飛んでる？　しかたないなぁ～……創造神であるわたしが、またじっくり教えてあげるから♪　くす" talk_voice="2354/K2354_0048" />
+  <HeroTalkSetting id="2354" talk_type="追加語音3" pre_gp_lv="0" pre_item_id="319" talk_face="09" talk_text="あっ……ンッ……そう……お乳、吸って……？　わたしのミルク、飲んで？　あっ、ンフッ……♪　わたしのミルク飲みながらぁ……おチンポのほうは、こうやってぇ……シコ、シコ……シコ、シコ……♪" talk_voice="2354/K2354_0049" />
+  <HeroTalkSetting id="2354" talk_type="追加語音4" pre_gp_lv="0" pre_item_id="320" talk_face="09" talk_text="ンフンッ……勇者にお乳飲まれるの、気持ちいい……ンッ、とっても上手ぅ♪　お礼に、いっぱいおチンポ扱いてあげるから……ンッ、ンフッ……ンフッ、アフン……♪" talk_voice="2354/K2354_0050" />
+  <HeroTalkSetting id="2354" talk_type="追加語音5" pre_gp_lv="0" pre_item_id="321" talk_face="09" talk_text="あぁんっ♪　だめぇ……お乳吸われるの気持ちよくってぇ♪　あはっ♪　わたしもイッちゃう♪　おチンポ、シコシコしながら、乳イキしちゃう……♪　母乳ピュッピュしながら、イッちゃうん♪　んっ、ンフンッ……アフン……！　ン、ンンゥゥゥゥゥゥッ♪" talk_voice="2354/K2354_0051" />
   <HeroTalkSetting id="2355" talk_type="召喚自我介紹" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2355/K2355_0001" />
   <HeroTalkSetting id="2355" talk_type="登入_副官" pre_gp_lv="0" pre_item_id="0" talk_face="01" talk_voice="2355/K2355_0002" />
   <HeroTalkSetting id="2355" talk_type="觸摸1_副官" pre_gp_lv="0" pre_item_id="0" talk_face="02" talk_voice="2355/K2355_0003" />

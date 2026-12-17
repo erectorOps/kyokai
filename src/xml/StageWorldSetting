@@ -342,5 +342,9 @@
   <StageWorldSetting id="5266" opposite_stage_world_id1="0" opposite_stage_world_id2="0" arrive_id="2266" name="《お宝探し》晴れぬ未練、揺蕩う世界" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
   <StageWorldSetting id="5267" opposite_stage_world_id1="0" opposite_stage_world_id2="0" arrive_id="2267" name="物資調達" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
   <StageWorldSetting id="5367" opposite_stage_world_id1="0" opposite_stage_world_id2="0" arrive_id="2367" name="《復刻》聖夜祭にクッキーを" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
+  <StageWorldSetting id="5268" opposite_stage_world_id1="5368" opposite_stage_world_id2="0" arrive_id="2268" name="新雪！　ウルム村、雪合戦‼" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
+  <StageWorldSetting id="5368" opposite_stage_world_id1="5268" opposite_stage_world_id2="0" arrive_id="2268" name="新雪！　ウルム村、雪合戦‼（Hard）" world_type="活動_困難" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
+  <StageWorldSetting id="5269" opposite_stage_world_id1="0" opposite_stage_world_id2="0" arrive_id="2269" name="創造と、破壊と" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
+  <StageWorldSetting id="5369" opposite_stage_world_id1="0" opposite_stage_world_id2="0" arrive_id="2369" name="《復刻》誰ぞ　聖夜の恵み手よ" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
   <StageWorldSetting id="99991" opposite_stage_world_id1="0" opposite_stage_world_id2="0" arrive_id="99991" name="測試木樁" world_type="活動_普通" pos_x="0" pos_y="0" atk_cnt_limit="0" restart_cycle="不重置" />
 </root>

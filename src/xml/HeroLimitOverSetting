@@ -8396,4 +8396,100 @@
     <support_buff_id>334</support_buff_id>
     <support_buff_id>394</support_buff_id>
   </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2351" over_times="0" money_cost="10000" hp="678" atk="0" matk="96" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="0" block="14" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="6" mp_cost_down="0">
+    <support_buff_id>331</support_buff_id>
+    <support_buff_id>0</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2351" over_times="1" money_cost="50000" hp="779" atk="0" matk="111" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="13" block="16" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>332</support_buff_id>
+    <support_buff_id>371</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2351" over_times="2" money_cost="100000" hp="915" atk="0" matk="130" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="0" block="18" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="8" mp_cost_down="0">
+    <support_buff_id>333</support_buff_id>
+    <support_buff_id>372</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2351" over_times="3" money_cost="200000" hp="1017" atk="0" matk="145" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="17" block="20" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>334</support_buff_id>
+    <support_buff_id>373</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2351" over_times="4" money_cost="500000" hp="1920" atk="0" matk="298" def="6" mdef="24" atk_crit="0" matk_crit="0" hit="0" block="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="19" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>334</support_buff_id>
+    <support_buff_id>374</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2351" over_times="5" money_cost="0" hp="0" atk="0" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="0" block="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>334</support_buff_id>
+    <support_buff_id>374</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2352" over_times="0" money_cost="10000" hp="628" atk="103" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="0" block="15" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="6" mp_cost_down="0">
+    <support_buff_id>321</support_buff_id>
+    <support_buff_id>0</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2352" over_times="1" money_cost="50000" hp="722" atk="119" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="13" block="17" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>322</support_buff_id>
+    <support_buff_id>391</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2352" over_times="2" money_cost="100000" hp="847" atk="139" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="0" block="20" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="8" mp_cost_down="0">
+    <support_buff_id>323</support_buff_id>
+    <support_buff_id>392</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2352" over_times="3" money_cost="200000" hp="941" atk="155" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="17" block="23" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>324</support_buff_id>
+    <support_buff_id>393</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2352" over_times="4" money_cost="500000" hp="1936" atk="318" matk="0" def="24" mdef="6" atk_crit="0" matk_crit="0" hit="0" block="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="19" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>324</support_buff_id>
+    <support_buff_id>394</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2352" over_times="5" money_cost="0" hp="0" atk="0" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="0" block="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>324</support_buff_id>
+    <support_buff_id>394</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2353" over_times="0" money_cost="5000" hp="498" atk="82" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="0" block="15" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="6" mp_cost_down="0">
+    <support_buff_id>221</support_buff_id>
+    <support_buff_id>0</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2353" over_times="1" money_cost="10000" hp="573" atk="94" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="13" block="17" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>222</support_buff_id>
+    <support_buff_id>281</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2353" over_times="2" money_cost="50000" hp="673" atk="111" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="0" block="20" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="8" mp_cost_down="0">
+    <support_buff_id>223</support_buff_id>
+    <support_buff_id>282</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2353" over_times="3" money_cost="100000" hp="747" atk="123" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="17" block="23" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>224</support_buff_id>
+    <support_buff_id>283</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2353" over_times="4" money_cost="250000" hp="1412" atk="252" matk="0" def="36" mdef="10" atk_crit="0" matk_crit="0" hit="0" block="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="16" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>224</support_buff_id>
+    <support_buff_id>284</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2353" over_times="5" money_cost="0" hp="0" atk="0" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="0" block="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>224</support_buff_id>
+    <support_buff_id>284</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2354" over_times="0" money_cost="10000" hp="716" atk="76" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="0" block="15" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="6" mp_cost_down="0">
+    <support_buff_id>341</support_buff_id>
+    <support_buff_id>0</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2354" over_times="1" money_cost="50000" hp="824" atk="87" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="13" block="17" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>342</support_buff_id>
+    <support_buff_id>351</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2354" over_times="2" money_cost="100000" hp="967" atk="102" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="0" block="20" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="8" mp_cost_down="0">
+    <support_buff_id>343</support_buff_id>
+    <support_buff_id>352</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2354" over_times="3" money_cost="200000" hp="1074" atk="114" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="17" block="23" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>344</support_buff_id>
+    <support_buff_id>353</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2354" over_times="4" money_cost="500000" hp="2208" atk="216" matk="0" def="10" mdef="42" atk_crit="0" matk_crit="0" hit="0" block="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="19" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>344</support_buff_id>
+    <support_buff_id>354</support_buff_id>
+  </HeroLimitOverSetting>
+  <HeroLimitOverSetting group_id="2354" over_times="5" money_cost="0" hp="0" atk="0" matk="0" def="0" mdef="0" atk_crit="0" matk_crit="0" hit="0" block="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <support_buff_id>344</support_buff_id>
+    <support_buff_id>354</support_buff_id>
+  </HeroLimitOverSetting>
 </root>

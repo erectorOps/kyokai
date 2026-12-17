@@ -8300,7 +8300,7 @@
     <param>activity-banner-records/活動_誰ぞ聖夜の恵み手よ_320x88</param>
     <param>一般活動</param>
     <param>Year2024</param>
-    <param>50630110/53170110</param>
+    <param>50630110/53170110/53690110</param>
     <param />
     <param />
     <param>14.11</param>
@@ -8309,7 +8309,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1047" group_func="章節設定" order="1">
     <param>誰ぞ　聖夜の恵み手よ 第1節</param>
-    <param>50630110/53170110</param>
+    <param>50630110/53170110/53690110</param>
     <param />
     <param />
     <param>5051010</param>
@@ -8322,7 +8322,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1047" group_func="章節設定" order="2">
     <param>誰ぞ　聖夜の恵み手よ 第2節</param>
-    <param>50630120/53170114</param>
+    <param>50630120/53170114/53690114</param>
     <param />
     <param />
     <param>5051020</param>
@@ -8335,7 +8335,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1047" group_func="章節設定" order="3">
     <param>誰ぞ　聖夜の恵み手よ 第3節</param>
-    <param>50630130/53170118</param>
+    <param>50630130/53170118/53690118</param>
     <param />
     <param />
     <param>5051030</param>
@@ -8348,7 +8348,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1047" group_func="章節設定" order="4">
     <param>誰ぞ　聖夜の恵み手よ 第4節</param>
-    <param>50630140/53170122</param>
+    <param>50630140/53170122/53690122</param>
     <param />
     <param />
     <param>5051040</param>
@@ -8361,7 +8361,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1047" group_func="章節設定" order="5">
     <param>誰ぞ　聖夜の恵み手よ 第5節</param>
-    <param>50630150/53170126</param>
+    <param>50630150/53170126/53690126</param>
     <param />
     <param />
     <param>5051050</param>
@@ -8374,7 +8374,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1047" group_func="章節設定" order="6">
     <param>誰ぞ　聖夜の恵み手よ 第6節</param>
-    <param>50630160/53170130</param>
+    <param>50630160/53170130/53690130</param>
     <param />
     <param />
     <param>5051060</param>
@@ -8387,7 +8387,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1047" group_func="章節設定" order="7">
     <param>誰ぞ　聖夜の恵み手よ 第7節</param>
-    <param>50630170/53170134</param>
+    <param>50630170/53170134/53690134</param>
     <param />
     <param />
     <param>5051070</param>
@@ -18234,6 +18234,201 @@
     <param />
     <param />
     <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1125" group_func="標題設定" order="1">
+    <param>活動</param>
+    <param>新雪！　ウルム村、雪合戦‼</param>
+    <param>activity-banner-records/活動_新雪！ウルム村、雪合戦‼_320x88</param>
+    <param>一般活動</param>
+    <param>Year2026</param>
+    <param>52680110</param>
+    <param />
+    <param />
+    <param>19.05</param>
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1125" group_func="章節設定" order="1">
+    <param>新雪！　ウルム村、雪合戦‼ 第1節</param>
+    <param>52680110</param>
+    <param />
+    <param />
+    <param>5129010</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1125" group_func="章節設定" order="2">
+    <param>新雪！　ウルム村、雪合戦‼ 第2節</param>
+    <param>52680112</param>
+    <param />
+    <param />
+    <param>5129020</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1125" group_func="章節設定" order="3">
+    <param>新雪！　ウルム村、雪合戦‼ 第3節</param>
+    <param>52680114</param>
+    <param />
+    <param />
+    <param>5129030</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1125" group_func="章節設定" order="4">
+    <param>新雪！　ウルム村、雪合戦‼ 第4節</param>
+    <param>52680115</param>
+    <param />
+    <param />
+    <param>5129040</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1125" group_func="章節設定" order="5">
+    <param>新雪！　ウルム村、雪合戦‼ 第5節</param>
+    <param>52680118</param>
+    <param />
+    <param />
+    <param>5129050</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1125" group_func="章節設定" order="6">
+    <param>新雪！　ウルム村、雪合戦‼ 第6節</param>
+    <param>52680120</param>
+    <param />
+    <param />
+    <param>5129060</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1125" group_func="章節設定" order="7">
+    <param>新雪！　ウルム村、雪合戦‼ 第7節</param>
+    <param>52680121</param>
+    <param />
+    <param />
+    <param>5129070</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1125" group_func="章節設定" order="8">
+    <param>新雪！　ウルム村、雪合戦‼ 第8節</param>
+    <param>52680124</param>
+    <param />
+    <param />
+    <param>5129080</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1125" group_func="角色解放獎勵" order="13">
+    <param>2353</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1126" group_func="標題設定" order="1">
+    <param>活動</param>
+    <param>創造と、破壊と</param>
+    <param>activity-banner-records/活動_創造と、破壊と(無限討伐戦)_320x88</param>
+    <param>FANZINE</param>
+    <param>Year2026</param>
+    <param>52690110</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1126" group_func="章節設定" order="1">
+    <param>創造と、破壊と 第1節</param>
+    <param>52690110</param>
+    <param />
+    <param />
+    <param>5130010</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1126" group_func="章節設定" order="2">
+    <param>創造と、破壊と 第2節</param>
+    <param>52690112</param>
+    <param />
+    <param />
+    <param>5130020</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1126" group_func="章節設定" order="3">
+    <param>創造と、破壊と 第3節</param>
+    <param>52690114</param>
+    <param />
+    <param />
+    <param>5130030</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="5001" group_func="特殊回想設定" order="1">
+    <param>H1</param>
+    <param>activity-banner-sp-records/test</param>
+    <param>2353010</param>
+    <param>35001;1</param>
+    <param />
+    <param />
+    <param>2027/12/01 00:00</param>
     <param />
     <param />
     <param />

@@ -62,6 +62,8 @@
   <StringSetting id="3501" text="アクティブスキル" />
   <StringSetting id="3551" text="パッシブスキル" />
   <StringSetting id="3999" text="特定状況" />
+  <StringSetting id="4000" text="EXCG" />
+  <StringSetting id="4001" text="道具未所持" />
   <StringSetting id="4401" text="アタック" />
   <StringSetting id="4402" text="タンク" />
   <StringSetting id="4403" text="サポート" />
@@ -1331,6 +1333,7 @@
   <StringSetting id="15237" text="ウィッシュリストの決定回数は毎月1日3:00リセットします" />
   <StringSetting id="15241" text="奧義強化可能" />
   <StringSetting id="15242" text="限定値引き" />
+  <StringSetting id="15243" text="抵用道具選擇" />
   <StringSetting id="16001" text="編&lt;size=24&gt;成&lt;/size&gt;" />
   <StringSetting id="16003" text="Pスキル" />
   <StringSetting id="16004" text="聖騎士" />
@@ -2218,7 +2221,7 @@
   <StringSetting id="30175" text="アイテムが不足しています" />
   <StringSetting id="30176" text="同盟戦挑戦回数已滿" />
   <StringSetting id="30177" text="スコアアタック{0}ランキング報酬" />
-  <StringSetting id="30178" text="所属している同盟が同盟競擊戦{0}で&#xA;{1}位を獲得しました" />
+  <StringSetting id="30178" text="所属している同盟がスコアアタック{0}で&#xA;{1}位を獲得しました" />
   <StringSetting id="30179" text="ボス討伐" />
   <StringSetting id="30180" text="スコアアタック" />
   <StringSetting id="30501" text="{0}のお知らせ" />
@@ -2379,6 +2382,12 @@
   <StringSetting id="34009" text="ルーファス" />
   <StringSetting id="34010" text="ランダム設定" />
   <StringSetting id="34011" text="ストーリーの主人公の名前を&#xA;「ルーファス」から「プレイヤー名」にする" />
+  <StringSetting id="34995" text="解放予定日：2027/1/1" />
+  <StringSetting id="34996" text="現在、このアイテムは入手できません。" />
+  <StringSetting id="34997" text="現在、このアイテムは入手できません。" />
+  <StringSetting id="34998" text="以下のHなストーリーが解放されました。" />
+  <StringSetting id="34999" text="以下アイテムを消費して、&#xA;Hなストーリーを解放しますか？" />
+  <StringSetting id="35000" text="解除ストーリー" />
   <StringSetting id="35001" text="No {0:D4}" />
   <StringSetting id="35002" text="記録" />
   <StringSetting id="35003" text="ストーリー" />
@@ -2532,6 +2541,7 @@
   <StringSetting id="35163" text="2024" />
   <StringSetting id="35164" text="2025" />
   <StringSetting id="35165" text="2026" />
+  <StringSetting id="35181" text="EX" />
   <StringSetting id="36101" text="資源収集" />
   <StringSetting id="36102" text="遺跡" />
   <StringSetting id="36103" text="闘技場1vs1" />
