@@ -1,3 +1,6 @@
+<%
+const hitCountText = (skill) => t("prefix-hit-count") + skill.hit_counts.join(" / ") + (skill.hit_counts.length > 1 ? t("hit-count-varies") : "");
+%>
 <div id="wrapper" class="style-wrapper">
   <h2 class="s-header--2"><%- page['name'] %><%- t("overview") %></h2>
   <table class="s-table">
@@ -151,6 +154,9 @@
       <table class="s-table">
         <tbody>
           <tr><th width="100%" colspan="2"><div class="s-name"><img class="s-icon" alt="奥義アイコン" src="../img/<%= page.awake_ubskills[page.awake_ubskills.length-1].icon %>.png"><%- page.awake_ubskills[0].name %></div></th></tr>
+          <% if (page.awake_ubskills[page.awake_ubskills.length-1].hit_counts.length) { %>
+          <tr><td class="center" colspan="2"><%- hitCountText(page.awake_ubskills[page.awake_ubskills.length-1]) %></td></tr>
+          <% } %>
           <% for (let i = page.awake_ubskills.length - 1; i >= 0; i--) { %>
           <tr><th width="20%">Lv.<%= i+1 %></th><td class="center"><%- page.awake_ubskills[i].text %></td></tr>
           <% } %>
@@ -163,6 +169,9 @@
     <table class="s-table">
       <tbody>
         <tr><th width="100%" colspan="2"><div class="s-name"><img class="s-icon" alt="覚醒前奥義アイコン" src="../img/<%= page.ubskills[page.ubskills.length-1].icon %>.png"><%- page.ubskills[0].name %></div></th></tr>
+        <% if (page.ubskills[page.ubskills.length-1].hit_counts.length) { %>
+        <tr><td class="center" colspan="2"><%- hitCountText(page.ubskills[page.ubskills.length-1]) %></td></tr>
+        <% } %>
         <% for (let i = page.ubskills.length - 1; i >= 0; i--) { %>
         <tr><th width="20%">Lv.<%= i+1 %></th><td class="center"><%- page.ubskills[i].text %></td></tr>
         <% } %>
@@ -177,11 +186,11 @@
       <table class="s-table">
         <tbody>
           <tr><th width="100%"><div class="s-name"><img class="s-icon" alt="通常攻撃アイコン" src="../img/<%= page.atkskill.icon %>.png"><%= page.atkskill.name %></div></th></tr>
-          <tr><td class="center"><%- t("prefix-freeze-time") %><%= page.atkskill.time2 %>s<br><%- t("prefix-freeze-time-critical") %><%= page.atkskill.crit_time2 %>s</td></tr>
+          <tr><td class="center"><%- t("prefix-freeze-time") %><%= page.atkskill.time2 %>s<br><%- t("prefix-freeze-time-critical") %><%= page.atkskill.crit_time2 %>s<% if (page.atkskill.no_damage) { %><div><%- t("attack-no-damage") %></div><% } %></td></tr>
           <tr><th><div class="s-name"><img class="s-icon" alt="スキル1アイコン" src="../img/<%= page.awake_skill1.icon %>.png"><%- page.awake_skill1.name %></div></th></tr>
-          <tr><td class="center"><div class="s-name"><%- t("prefix-freeze-time") %><%=page.awake_skill1.time2 %>s</div><%- page.awake_skill1.text %></td></tr>
+          <tr><td class="center"><div class="s-name"><%- t("prefix-freeze-time") %><%=page.awake_skill1.time2 %>s</div><% if (page.awake_skill1.hit_counts.length) { %><div><%- hitCountText(page.awake_skill1) %></div><% } %><%- page.awake_skill1.text %></td></tr>
           <tr><th><div class="s-name"><img class="s-icon" alt="スキル2" src="../img/<%= page.awake_skill2.icon %>.png"><%- page.skill2.name %></div></th></tr>
-          <tr><td class="center"><div><%- t("prefix-freeze-time") %><%=page.awake_skill2.time2 %>s</div><%- page.awake_skill2.text %></td></tr>
+          <tr><td class="center"><div><%- t("prefix-freeze-time") %><%=page.awake_skill2.time2 %>s</div><% if (page.awake_skill2.hit_counts.length) { %><div><%- hitCountText(page.awake_skill2) %></div><% } %><%- page.awake_skill2.text %></td></tr>
         </tbody>
       </table>
       <details>
@@ -199,19 +208,20 @@
             <% if (page.atkskill.crit_error_msg) { %>
               <span class="time_error_msg">※<%= page.atkskill.crit_error_msg %></span>
             <% } %>
+            <% if (page.atkskill.no_damage) { %><div><%- t("attack-no-damage") %></div><% } %>
           </td></tr>
           <tr><th><div class="s-name"><img class="s-icon" alt="覚醒前スキル1アイコン" src="../img/<%= page.skill1.icon %>.png"><%- page.skill1.name %></div></th></tr>
           <tr><td class="center"><div><%- t("prefix-freeze-time") %><%=page.skill1.time2 %>s
           <% if (page.skill1.time_error_msg) { %>
             <span class="time_error_msg">※<%= page.skill1.time_error_msg %></span>
           <% } %>
-          </div><%- page.skill1.text %></td></tr>
+          </div><% if (page.skill1.hit_counts.length) { %><div><%- hitCountText(page.skill1) %></div><% } %><%- page.skill1.text %></td></tr>
           <tr><th><div class="s-name"><img class="s-icon" alt="覚醒前スキル2アイコン" src="../img/<%= page.skill2.icon %>.png"><%- page.skill2.name %></div></th></tr>
           <tr><td class="center"><div><%- t("prefix-freeze-time") %><%=page.skill2.time2 %>s
           <% if (page.skill2.time_error_msg) { %>
             <span class="time_error_msg">※<%= page.skill2.time_error_msg %></span>
           <% } %>
-          </div><%- page.skill2.text %></td></tr>
+          </div><% if (page.skill2.hit_counts.length) { %><div><%- hitCountText(page.skill2) %></div><% } %><%- page.skill2.text %></td></tr>
         </tbody>
       </table>
     <% if (page.awaking) { %>

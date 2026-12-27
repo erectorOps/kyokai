@@ -146,6 +146,8 @@ export const calcWaitTime = (freeze_time, wait_show_time, atk_speed) => {
 // 行動を始めてから1ヒット目までの秒数(行動速度0%のとき)。HitTimesDelayは「1ヒット目/2ヒット目/…」の形
 export const getFirstHitDelay = (effect) => effect?.['@_HitTimesDelay']?.split('/')[0] || "0";
 
+export const getHitCount = (effect) => effect?.['@_HitTimesDelay'] ? effect['@_HitTimesDelay'].split('/').length : 0;
+
 export const calcStatisticValue = (base, growth, level) => {
   return parseFloat(base) + parseFloat(growth) * (level - 1);
 }

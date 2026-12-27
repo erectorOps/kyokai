@@ -1,6 +1,6 @@
 import Big from 'big.js';
 
-import { calcWaitTime, getFirstHitDelay, timeErrorMsg } from './_util.mjs';
+import { calcWaitTime, getFirstHitDelay, getHitCount, timeErrorMsg } from './_util.mjs';
 
 const mp_charge_array = [];
 
@@ -866,6 +866,18 @@ function parseFixed(text, s) {
   return text;
 }
 
+// ダメージ技のヒット数。条件で別のスキルに変化してヒット数も変わる技は、変化前、変化後(条件の緩い順)に並べる
+const getHitCounts = (s, kf) => {
+  const changed = ["@_change_skill_id_c", "@_change_skill_id_b", "@_change_skill_id_a", "@_guild_war_skill_id"]
+    .filter(key => s[key] && s[key] !== "0")
+    .map(key => kf.SkillSetting.find(item => item['@_id'] === s[key]));
+  const counts = [s, ...changed]
+    .filter(skill => skill?.['@_target_hp_effect']?.includes("傷害"))
+    .map(skill => getHitCount(kf.SkillEffectSetting.find(item => item['@_Id'] === skill['@_effect_id'])))
+    .filter(count => count > 0);
+  return [...new Set(counts)];
+}
+
 export const parseSkill = (sid, lv, kf) => {
   const s = kf.SkillSetting.find(item => item['@_id'] === sid);
   const is_heal = s['@_target_hp_effect'] && s['@_target_hp_effect'] === "回復";
@@ -996,6 +1008,7 @@ export const parseSkill = (sid, lv, kf) => {
 
   const result = {
     speed_buff: speed_value,
+    hit_counts: getHitCounts(s, kf),
     time: "",
     time2: "",
     icon: s['@_icon'],

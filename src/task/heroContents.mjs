@@ -242,6 +242,7 @@ export class HeroContents {
 
       json.atkskill = {
         name: "通常攻撃",
+        no_damage: !atkSkill['@_target_hp_effect'].includes("傷害"),
         hitDelay: Util.getFirstHitDelay(atkEffect),
         icon: atkSkill['@_icon'] ?? (atkSkill['@_target_hp_effect'] === "魔法傷害" ? "skill001/skill0004" : "skill001/skill0001"),
         time: "",
