@@ -510,4 +510,21 @@
     <stage_id>0</stage_id>
     <stage_id>0</stage_id>
   </DungeonSetting>
+  <DungeonSetting id="31" type="EX" start_time="2027/01/01 03:00:00" end_time="2027/02/01 02:59:59" rank_id="530" stage_buff_group="603000" star_id="1000045" award_bonus_scale="0">
+    <stage_id>301</stage_id>
+    <stage_id>302</stage_id>
+    <stage_id>303</stage_id>
+    <stage_id>304</stage_id>
+    <stage_id>305</stage_id>
+    <stage_id>0</stage_id>
+    <stage_id>0</stage_id>
+    <stage_id>0</stage_id>
+    <stage_id>0</stage_id>
+    <stage_id>0</stage_id>
+    <stage_id>0</stage_id>
+    <stage_id>0</stage_id>
+    <stage_id>0</stage_id>
+    <stage_id>0</stage_id>
+    <stage_id>0</stage_id>
+  </DungeonSetting>
 </root>

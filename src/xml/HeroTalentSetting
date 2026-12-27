@@ -27258,4 +27258,81 @@
     <talent>2354114</talent>
     <talent>2354115</talent>
   </HeroTalentSetting>
+  <HeroTalentSetting id="2355" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +29" grade="1" need_lv="0" hp="0" atk="29" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2355011</talent>
+    <talent>2355012</talent>
+    <talent>2355013</talent>
+    <talent>2355014</talent>
+    <talent>2355015</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2355" name="ボーナス_物理クリティカル" icon="Talent001/BOUNS_AtkCrit" describe="アビリティ5つ解放で、物理クリティカル +2" grade="2" need_lv="31" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="2" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2355021</talent>
+    <talent>2355022</talent>
+    <talent>2355023</talent>
+    <talent>2355024</talent>
+    <talent>2355025</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2355" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +40" grade="3" need_lv="31" hp="0" atk="40" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2355031</talent>
+    <talent>2355032</talent>
+    <talent>2355033</talent>
+    <talent>2355034</talent>
+    <talent>2355035</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2355" name="ボーナス_物理クリティカル" icon="Talent001/BOUNS_AtkCrit" describe="アビリティ5つ解放で、物理クリティカル +3" grade="4" need_lv="41" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="3" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2355041</talent>
+    <talent>2355042</talent>
+    <talent>2355043</talent>
+    <talent>2355044</talent>
+    <talent>2355045</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2355" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +52" grade="5" need_lv="41" hp="0" atk="52" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2355051</talent>
+    <talent>2355052</talent>
+    <talent>2355053</talent>
+    <talent>2355054</talent>
+    <talent>2355055</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2355" name="ボーナス_物理クリティカル" icon="Talent001/BOUNS_AtkCrit" describe="アビリティ5つ解放で、物理クリティカル +3" grade="6" need_lv="51" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="3" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2355061</talent>
+    <talent>2355062</talent>
+    <talent>2355063</talent>
+    <talent>2355064</talent>
+    <talent>2355065</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2355" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +63" grade="7" need_lv="61" hp="0" atk="63" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2355071</talent>
+    <talent>2355072</talent>
+    <talent>2355073</talent>
+    <talent>2355074</talent>
+    <talent>2355075</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2355" name="ボーナス_物理クリティカル" icon="Talent001/BOUNS_AtkCrit" describe="アビリティ5つ解放で、物理クリティカル +4" grade="8" need_lv="71" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="4" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2355081</talent>
+    <talent>2355082</talent>
+    <talent>2355083</talent>
+    <talent>2355084</talent>
+    <talent>2355085</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2355" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +74" grade="9" need_lv="81" hp="0" atk="74" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2355091</talent>
+    <talent>2355092</talent>
+    <talent>2355093</talent>
+    <talent>2355094</talent>
+    <talent>2355095</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2355" name="ボーナス_物理クリティカル" icon="Talent001/BOUNS_AtkCrit" describe="アビリティ5つ解放で、物理クリティカル +4" grade="10" need_lv="81" hp="0" atk="0" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="4" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2355101</talent>
+    <talent>2355102</talent>
+    <talent>2355103</talent>
+    <talent>2355104</talent>
+    <talent>2355105</talent>
+  </HeroTalentSetting>
+  <HeroTalentSetting id="2355" name="ボーナス_物理攻撃" icon="Talent001/BOUNS_Atk" describe="アビリティ5つ解放で、物理攻撃 +86" grade="11" need_lv="91" hp="0" atk="86" matk="0" def="0" mdef="0" hit="0" block="0" atk_crit="0" matk_crit="0" end_hp_recovery="0" end_mp_recovery="0" dmg_suck_hp="0" healing_power="0" mp_recovery="0" mp_cost_down="0">
+    <talent>2355111</talent>
+    <talent>2355112</talent>
+    <talent>2355113</talent>
+    <talent>2355114</talent>
+    <talent>2355115</talent>
+  </HeroTalentSetting>
 </root>

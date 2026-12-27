@@ -12528,7 +12528,55 @@
     <ani_name>null</ani_name>
     <ani_name>null</ani_name>
   </MainPageHcgSetting>
-  <MainPageHcgSetting id="500101" name="H1" hero_group="0" pre_gp_lv="0" pre_story_record_id="5001" icon="mainset-hcg001/2352_2" ani_path="2352_02a/2352_02a">
+  <MainPageHcgSetting id="235501" name="【壊劫の破壊神】シュシュシーン1" hero_group="2355" pre_gp_lv="2" pre_story_record_id="0" icon="mainset-hcg001/2355_1" ani_path="2355_01a/2355_01a">
+    <ani_title>モーション1</ani_title>
+    <ani_title>モーション2</ani_title>
+    <ani_title>モーション3</ani_title>
+    <ani_title>モーション4</ani_title>
+    <ani_title>モーション5</ani_title>
+    <ani_title>モーション6</ani_title>
+    <ani_title>モーション7</ani_title>
+    <ani_title>モーション8</ani_title>
+    <ani_title>null</ani_title>
+    <ani_title>null</ani_title>
+    <ani_title>null</ani_title>
+    <ani_name>act0_1</ani_name>
+    <ani_name>act0_2</ani_name>
+    <ani_name>act1</ani_name>
+    <ani_name>act2_1</ani_name>
+    <ani_name>act2_2</ani_name>
+    <ani_name>act3</ani_name>
+    <ani_name>act4_1</ani_name>
+    <ani_name>act4_2</ani_name>
+    <ani_name>null</ani_name>
+    <ani_name>null</ani_name>
+    <ani_name>null</ani_name>
+  </MainPageHcgSetting>
+  <MainPageHcgSetting id="235502" name="【壊劫の破壊神】シュシュシーン2" hero_group="2355" pre_gp_lv="4" pre_story_record_id="0" icon="mainset-hcg001/2355_2" ani_path="2355_02a/2355_02a">
+    <ani_title>モーション1</ani_title>
+    <ani_title>モーション2</ani_title>
+    <ani_title>モーション3</ani_title>
+    <ani_title>モーション4</ani_title>
+    <ani_title>モーション5</ani_title>
+    <ani_title>モーション6</ani_title>
+    <ani_title>モーション7</ani_title>
+    <ani_title>モーション8</ani_title>
+    <ani_title>null</ani_title>
+    <ani_title>null</ani_title>
+    <ani_title>null</ani_title>
+    <ani_name>act0_1</ani_name>
+    <ani_name>act0_2</ani_name>
+    <ani_name>act1</ani_name>
+    <ani_name>act2_1</ani_name>
+    <ani_name>act2_2</ani_name>
+    <ani_name>act3</ani_name>
+    <ani_name>act4_1</ani_name>
+    <ani_name>act4_2</ani_name>
+    <ani_name>null</ani_name>
+    <ani_name>null</ani_name>
+    <ani_name>null</ani_name>
+  </MainPageHcgSetting>
+  <MainPageHcgSetting id="700101" name="H1" hero_group="0" pre_gp_lv="0" pre_story_record_id="7001" icon="mainset-hcg001/7001_1" ani_path="7001_01a/7001_01a">
     <ani_title>モーション1</ani_title>
     <ani_title>モーション2</ani_title>
     <ani_title>モーション3</ani_title>

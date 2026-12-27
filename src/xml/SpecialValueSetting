@@ -2444,6 +2444,7 @@
   <SpecialValueSetting id="5" group_id="226801" tar_type="英雄" tar_id="2028" tar_prob="30042" tar_num="3" />
   <SpecialValueSetting id="6" group_id="226801" tar_type="英雄" tar_id="2032" tar_prob="30042" tar_num="3" />
   <SpecialValueSetting id="1" group_id="226901" tar_type="英雄" tar_id="2354" tar_prob="0" tar_num="30" />
+  <SpecialValueSetting id="1" group_id="227001" tar_type="英雄" tar_id="2355" tar_prob="0" tar_num="5" />
   <SpecialValueSetting id="1" group_id="60007" tar_type="商城幣" tar_id="0" tar_prob="0" tar_num="300" />
   <SpecialValueSetting id="2" group_id="60007" tar_type="道具" tar_id="3404" tar_prob="0" tar_num="10" />
   <SpecialValueSetting id="3" group_id="60007" tar_type="商城幣" tar_id="0" tar_prob="0" tar_num="200" />
@@ -9224,6 +9225,26 @@
   <SpecialValueSetting id="4" group_id="92354" tar_type="道具" tar_id="7044" tar_prob="1" tar_num="21" />
   <SpecialValueSetting id="5" group_id="92354" tar_type="道具" tar_id="7045" tar_prob="1" tar_num="21" />
   <SpecialValueSetting id="6" group_id="92354" tar_type="道具" tar_id="7014" tar_prob="1" tar_num="70" />
+  <SpecialValueSetting id="1" group_id="60248" tar_type="商城幣" tar_id="0" tar_prob="0" tar_num="400" />
+  <SpecialValueSetting id="2" group_id="60248" tar_type="道具" tar_id="3404" tar_prob="0" tar_num="10" />
+  <SpecialValueSetting id="3" group_id="60248" tar_type="商城幣" tar_id="0" tar_prob="0" tar_num="300" />
+  <SpecialValueSetting id="4" group_id="60248" tar_type="AP" tar_id="0" tar_prob="0" tar_num="200" />
+  <SpecialValueSetting id="5" group_id="60248" tar_type="商城幣" tar_id="0" tar_prob="0" tar_num="300" />
+  <SpecialValueSetting id="6" group_id="60248" tar_type="道具" tar_id="3604" tar_prob="0" tar_num="10" />
+  <SpecialValueSetting id="7" group_id="60248" tar_type="道具" tar_id="3004" tar_prob="0" tar_num="10" />
+  <SpecialValueSetting id="1" group_id="60249" tar_type="道具" tar_id="10991" tar_prob="0" tar_num="1" />
+  <SpecialValueSetting id="2" group_id="60249" tar_type="道具" tar_id="3404" tar_prob="0" tar_num="10" />
+  <SpecialValueSetting id="3" group_id="60249" tar_type="商城幣" tar_id="0" tar_prob="0" tar_num="300" />
+  <SpecialValueSetting id="4" group_id="60249" tar_type="AP" tar_id="0" tar_prob="0" tar_num="200" />
+  <SpecialValueSetting id="5" group_id="60249" tar_type="商城幣" tar_id="0" tar_prob="0" tar_num="400" />
+  <SpecialValueSetting id="6" group_id="60249" tar_type="道具" tar_id="3604" tar_prob="0" tar_num="10" />
+  <SpecialValueSetting id="7" group_id="60249" tar_type="商城幣" tar_id="0" tar_prob="0" tar_num="300" />
+  <SpecialValueSetting id="1" group_id="92355" tar_type="道具" tar_id="3404" tar_prob="1" tar_num="110" />
+  <SpecialValueSetting id="2" group_id="92355" tar_type="道具" tar_id="7011" tar_prob="1" tar_num="21" />
+  <SpecialValueSetting id="3" group_id="92355" tar_type="道具" tar_id="7012" tar_prob="1" tar_num="21" />
+  <SpecialValueSetting id="4" group_id="92355" tar_type="道具" tar_id="7020" tar_prob="1" tar_num="21" />
+  <SpecialValueSetting id="5" group_id="92355" tar_type="道具" tar_id="7026" tar_prob="1" tar_num="21" />
+  <SpecialValueSetting id="6" group_id="92355" tar_type="道具" tar_id="7014" tar_prob="1" tar_num="70" />
   <SpecialValueSetting id="1" group_id="80101" tar_type="道具" tar_id="7035" tar_prob="0" tar_num="30" />
   <SpecialValueSetting id="2" group_id="80101" tar_type="商城幣" tar_id="0" tar_prob="0" tar_num="1000" />
   <SpecialValueSetting id="3" group_id="80101" tar_type="道具" tar_id="80601" tar_prob="0" tar_num="1" />
@@ -10208,6 +10229,47 @@
   <SpecialValueSetting id="7" group_id="90141" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
   <SpecialValueSetting id="8" group_id="90141" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
   <SpecialValueSetting id="5" group_id="90142" tar_type="商城幣" tar_id="0" tar_prob="0" tar_num="300" />
+  <SpecialValueSetting id="1" group_id="90143" tar_type="商城幣" tar_id="0" tar_prob="0" tar_num="100" />
+  <SpecialValueSetting id="2" group_id="90143" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="3" group_id="90143" tar_type="道具" tar_id="332" tar_prob="0" tar_num="1" />
+  <SpecialValueSetting id="4" group_id="90143" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="5" group_id="90143" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="6" group_id="90143" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="7" group_id="90143" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="8" group_id="90143" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="1" group_id="90144" tar_type="道具" tar_id="9214" tar_prob="0" tar_num="20" />
+  <SpecialValueSetting id="2" group_id="90144" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="3" group_id="90144" tar_type="道具" tar_id="333" tar_prob="0" tar_num="1" />
+  <SpecialValueSetting id="4" group_id="90144" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="5" group_id="90144" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="6" group_id="90144" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="7" group_id="90144" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="8" group_id="90144" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="1" group_id="90145" tar_type="道具" tar_id="9204" tar_prob="0" tar_num="20" />
+  <SpecialValueSetting id="2" group_id="90145" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="3" group_id="90145" tar_type="道具" tar_id="334" tar_prob="0" tar_num="1" />
+  <SpecialValueSetting id="4" group_id="90145" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="5" group_id="90145" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="6" group_id="90145" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="7" group_id="90145" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="8" group_id="90145" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="1" group_id="90146" tar_type="道具" tar_id="9225" tar_prob="0" tar_num="20" />
+  <SpecialValueSetting id="2" group_id="90146" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="3" group_id="90146" tar_type="道具" tar_id="335" tar_prob="0" tar_num="1" />
+  <SpecialValueSetting id="4" group_id="90146" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="5" group_id="90146" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="6" group_id="90146" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="7" group_id="90146" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="8" group_id="90146" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="1" group_id="90147" tar_type="道具" tar_id="30050" tar_prob="0" tar_num="1" />
+  <SpecialValueSetting id="2" group_id="90147" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="3" group_id="90147" tar_type="道具" tar_id="336" tar_prob="0" tar_num="1" />
+  <SpecialValueSetting id="4" group_id="90147" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="5" group_id="90147" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="6" group_id="90147" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="7" group_id="90147" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="8" group_id="90147" tar_type="None" tar_id="0" tar_prob="0" tar_num="0" />
+  <SpecialValueSetting id="5" group_id="90148" tar_type="商城幣" tar_id="0" tar_prob="0" tar_num="300" />
   <SpecialValueSetting id="1" group_id="9000001" tar_type="道具" tar_id="7001" tar_prob="0" tar_num="10" />
   <SpecialValueSetting id="2" group_id="9000001" tar_type="道具" tar_id="7001" tar_prob="0" tar_num="30" />
   <SpecialValueSetting id="3" group_id="9000001" tar_type="道具" tar_id="7002" tar_prob="0" tar_num="20" />

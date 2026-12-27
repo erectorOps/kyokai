@@ -13513,7 +13513,7 @@
     <param>activity-banner-records/活動_恵みを守れ_320x88</param>
     <param>一般活動</param>
     <param>Year2025</param>
-    <param>52170110</param>
+    <param>52170110/53700110</param>
     <param />
     <param />
     <param>16.12</param>
@@ -13522,7 +13522,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1089" group_func="章節設定" order="1">
     <param>恵みを守れ 第1節</param>
-    <param>52170110</param>
+    <param>52170110/53700110</param>
     <param />
     <param />
     <param>5093010</param>
@@ -13535,7 +13535,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1089" group_func="章節設定" order="2">
     <param>恵みを守れ 第2節</param>
-    <param>52170112</param>
+    <param>52170112/53700112</param>
     <param />
     <param />
     <param>5093020</param>
@@ -13548,7 +13548,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1089" group_func="章節設定" order="3">
     <param>恵みを守れ 第3節</param>
-    <param>52170114</param>
+    <param>52170114/53700114</param>
     <param />
     <param />
     <param>5093030</param>
@@ -13561,7 +13561,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1089" group_func="章節設定" order="4">
     <param>恵みを守れ 第4節</param>
-    <param>52170115</param>
+    <param>52170115/53700115</param>
     <param />
     <param />
     <param>5093040</param>
@@ -13574,7 +13574,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1089" group_func="章節設定" order="5">
     <param>恵みを守れ 第5節</param>
-    <param>52170118</param>
+    <param>52170118/53700118</param>
     <param />
     <param />
     <param>5093050</param>
@@ -13587,7 +13587,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1089" group_func="章節設定" order="6">
     <param>恵みを守れ 第6節</param>
-    <param>52170119</param>
+    <param>52170119/53700119</param>
     <param />
     <param />
     <param>5093060</param>
@@ -13600,7 +13600,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1089" group_func="章節設定" order="7">
     <param>恵みを守れ 第7節</param>
-    <param>52170122</param>
+    <param>52170122/53700122</param>
     <param />
     <param />
     <param>5093070</param>
@@ -13613,7 +13613,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1089" group_func="章節設定" order="8">
     <param>恵みを守れ 第8節</param>
-    <param>52170125</param>
+    <param>52170125/53700125</param>
     <param />
     <param />
     <param>5093080</param>
@@ -13626,7 +13626,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1089" group_func="章節設定" order="9">
     <param>恵みを守れ 第9節</param>
-    <param>52170126</param>
+    <param>52170126/53700126</param>
     <param />
     <param />
     <param>5093090</param>
@@ -13639,7 +13639,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1089" group_func="章節設定" order="10">
     <param>恵みを守れ 第10節</param>
-    <param>52170130</param>
+    <param>52170130/53700130</param>
     <param />
     <param />
     <param>5093100</param>
@@ -13652,7 +13652,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1089" group_func="章節設定" order="11">
     <param>恵みを守れ 第11節</param>
-    <param>52170131</param>
+    <param>52170131/53700131</param>
     <param />
     <param />
     <param>5093110</param>
@@ -13665,7 +13665,7 @@
   </NewStorySetting>
   <NewStorySetting group_id="1089" group_func="章節設定" order="12">
     <param>恵みを守れ 第12節</param>
-    <param>52170135</param>
+    <param>52170135/53700135</param>
     <param />
     <param />
     <param>5093120</param>
@@ -18421,10 +18421,101 @@
     <param />
     <param />
   </NewStorySetting>
-  <NewStorySetting group_id="5001" group_func="特殊回想設定" order="1">
+  <NewStorySetting group_id="1127" group_func="標題設定" order="1">
+    <param>活動</param>
+    <param>創造と、破壊と</param>
+    <param>activity-banner-records/活動_Fanzine26_320x88</param>
+    <param>FANZINE</param>
+    <param>Year2026</param>
+    <param>52700110</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1127" group_func="章節設定" order="1">
+    <param>創造と、破壊と 第1節</param>
+    <param>52690110</param>
+    <param />
+    <param />
+    <param>5131010</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1127" group_func="章節設定" order="2">
+    <param>創造と、破壊と 第2節</param>
+    <param>52700112</param>
+    <param />
+    <param />
+    <param>5131020</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1127" group_func="章節設定" order="3">
+    <param>創造と、破壊と 第3節</param>
+    <param>52700113</param>
+    <param />
+    <param />
+    <param>5131030</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1127" group_func="章節設定" order="4">
+    <param>創造と、破壊と 第4節</param>
+    <param>52700115</param>
+    <param />
+    <param />
+    <param>5131040</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1127" group_func="章節設定" order="5">
+    <param>創造と、破壊と 第5節</param>
+    <param>52700116</param>
+    <param />
+    <param />
+    <param>5131050</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="1127" group_func="章節設定" order="6">
+    <param>創造と、破壊と 第6節</param>
+    <param>52700118</param>
+    <param />
+    <param />
+    <param>5131060</param>
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+    <param />
+  </NewStorySetting>
+  <NewStorySetting group_id="7001" group_func="特殊回想設定" order="1">
     <param>H1</param>
     <param>activity-banner-sp-records/test</param>
-    <param>2353010</param>
+    <param>5129010</param>
     <param>35001;1</param>
     <param />
     <param />

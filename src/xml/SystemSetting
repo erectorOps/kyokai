@@ -273,7 +273,7 @@
   <SystemSetting def="AP購買提示儲值月卡" val="com.userjoy.lm4_w" />
   <SystemSetting def="一般提示儲值月卡" val="com.userjoy.lm4_m" />
   <SystemSetting def="升星提示儲值月卡" val="com.userjoy.lm4_hm" />
-  <SystemSetting def="月卡續費時間限制" val="24" />
+  <SystemSetting def="月卡續費時間限制" val="48" />
   <SystemSetting def="Rank提升歸還強化道具編號" val="3801/3802/3803/3804" />
   <SystemSetting def="Rank提升歸還強化經驗比率" val="0.8" />
   <SystemSetting def="冒險者基本探索度" val="3" />
@@ -422,7 +422,7 @@
   <SystemSetting def="飾品2格開放需求英雄等級" val="41" />
   <SystemSetting def="飾品4格開放需求英雄等級" val="51" />
   <SystemSetting def="飾品5格開放需求英雄等級" val="61" />
-  <SystemSetting def="新角色影片名稱" val="PS8_hero_2354.mp4" />
+  <SystemSetting def="新角色影片名稱" val="PS8_hero_2355.mp4" />
   <SystemSetting def="新角色影片更換時間" />
   <SystemSetting def="新角色影片更換名稱" />
   <SystemSetting def="新角色影片名稱2" />
@@ -527,8 +527,8 @@
   <SystemSetting def="覺醒需求英雄等級" val="100" />
   <SystemSetting def="覺醒需求英雄Grade" val="10" />
   <SystemSetting def="覺醒需求英雄好感度" val="4" />
-  <SystemSetting def="儲值表特殊頁籤開始時間" val="2026-11-24 11:00:00" />
-  <SystemSetting def="儲值表特殊頁籤結束時間" val="2026-12-03 11:00:00" />
+  <SystemSetting def="儲值表特殊頁籤開始時間" val="2026-12-31 00:00:00" />
+  <SystemSetting def="儲值表特殊頁籤結束時間" val="2027-01-14 11:00:00" />
   <SystemSetting def="儲值表特殊頁籤2開始時間" val="2025-11-20 11:00:00" />
   <SystemSetting def="儲值表特殊頁籤2結束時間" val="2025-11-27 11:00:00" />
   <SystemSetting def="RAID救援額外增加箱數" val="1" />
