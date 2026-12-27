@@ -125,6 +125,8 @@ export const def = {
     "自身スキルダメで追撃": "cp",
     "自身通常ダメで追撃": "cq",
     "自身奥義ダメで追撃": "cr",
+    "単体防御DOWN": "cs",
+    "複数防御DOWN": "ct",
 };
 
 export const sk_buttons = [
@@ -169,7 +171,8 @@ export const sk_buttons = [
 
     // --- 👹 敵 (enemy) ---
     ["sk_type.taunt", "挑発", "enemy"],
-    ["sk_type.defense_down", "物理防御DOWN,魔法防御DOWN", "enemy"],
+    ["sk_type.defense_down_single", "単体防御DOWN", "enemy"],
+    ["sk_type.defense_down_multi", "複数防御DOWN", "enemy"],
     ["sk_type.speed_down", "行動速度DOWN", "enemy"],
     ["sk_type.damage_taken_up", "被ダメージUP", "enemy"],
     ["sk_type.status_effect", "毒,火傷,凍結,出血,沈黙,解消,麻痺,睡眠,石化,眩暈,混乱,魅了,呪い,盲目,恐怖,解消", "enemy"],

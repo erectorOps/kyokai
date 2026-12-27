@@ -1,6 +1,6 @@
 import Big from 'big.js';
 
-import { calcWaitTime, timeErrorMsg } from './_util.mjs';
+import { calcWaitTime, getFirstHitDelay, timeErrorMsg } from './_util.mjs';
 
 const mp_charge_array = [];
 
@@ -875,8 +875,11 @@ export const parseSkill = (sid, lv, kf) => {
     .replace(/<color=(#[A-F0-9]+?)>/ig, `<span class="value">`).replace(/<\/color>/ig, "</span>");
 
   let waitShowTime = "0";
+  let hitDelay = "0";
   if (s['@_effect_id'] && kf.SkillEffectSetting.find(item => item['@_Id'] === s['@_effect_id'])) {
-    waitShowTime = kf.SkillEffectSetting.find(item => item['@_Id'] === s['@_effect_id'])['@_WaitShowTime'];
+    const effect = kf.SkillEffectSetting.find(item => item['@_Id'] === s['@_effect_id']);
+    waitShowTime = effect['@_WaitShowTime'];
+    hitDelay = getFirstHitDelay(effect);
   }
 
   const hpScale = s['@_target_hp_scale'] ? new Big(s['@_target_hp_scale']) :new Big(0);
@@ -1012,6 +1015,7 @@ export const parseSkill = (sid, lv, kf) => {
     result.time2 = calcWaitTime(s['@_freeze_time'], waitShowTime).toFixed(2, Big.roundUp);
     result.freezeTime = new Big(s['@_freeze_time']);
     result.waitShowTime = new Big(waitShowTime);
+    result.hitDelay = hitDelay;
   }
   
   result.time_error_msg = timeErrorMsg(s['@_freeze_time'], waitShowTime);

@@ -1,3 +1,5 @@
+import { ceilToFrame, FIRST_ACTION_TIME } from './_util.mjs';
+
 const mpChargedWeapons = [
   { id: "4361", mp_recovery: 29, mp_charge_time: 3, mp_charge_value: 300, chara_id: 2162, equip_type: "專武" }, // ハワイアンバーガーセット
   { id: "4362", mp_recovery: 0, mp_charge_time: 3, mp_charge_value: 200, chara_id: 2168, equip_type: "專武" }, // にじげんファン
@@ -40,6 +42,22 @@ class MpAddEvent {
         this.comment = comment;
     }
 }
+
+// 小数の足し算の誤差を消す(時刻はすべて0.02秒単位)
+const addSeconds = (time, sec) => Math.round((time + parseFloat(sec)) * 100) / 100;
+
+/**
+ * MP回復バフの分が入る時刻の一覧。
+ * ゲームは戦闘開始からの毎秒ちょうど(0秒、1秒、2秒…)に回復し、その直後に期限の切れたバフを外すので、N秒間のバフはN+1回入る
+ * @param {number} appliedTime - バフが付いた時刻
+ * @param {number} duration - バフの効果時間(0ならその場限りで、次の回復で1回だけ入る)
+ * @param {boolean} onActionStart - 行動を始めた瞬間に付くバフか(その時刻の回復には間に合わない)
+ */
+const getRecoveryTimes = (appliedTime, duration, onActionStart = false) => {
+    const first = onActionStart ? Math.floor(appliedTime) + 1 : Math.ceil(appliedTime);
+    const last = Math.max(first, Math.ceil(appliedTime + duration));
+    return Array.from({ length: last - first + 1 }, (_, i) => first + i);
+};
 
 export class MpGantt {
 
@@ -91,27 +109,20 @@ export class MpGantt {
         return null_value;
     }
 
-    static _addSkillEvents(skill, name, baseTime, events) {
-        skill.mp_charge_array.forEach(chargeEvent => {
-            if (chargeEvent.mp_charge_if === "擊倒敵人") return;
-            const chargeValue = chargeEvent.mp_charge_value;
-            if (chargeEvent.mp_charge_time === 0 || chargeEvent.mp_charge_time === 1) {
-                events.push(new MpAddEvent(baseTime + 1, chargeValue, `${name}のMP回復`));
-            } else {
-                for (let i = 1; i <= chargeEvent.mp_charge_time; i++) {
-                    events.push(new MpAddEvent(baseTime + i, chargeValue, `${name}のMP継続回復`));
-                }
-            }
-        });
+    // 「技能發動前」「…前」のバフは行動を始めた瞬間、それ以外は1ヒット目に付く
+    static _addChargeEvents(events, { mp_charge_time: duration, mp_charge_value: value, mp_charge_if: condition }, actionTime, hitTime, comment) {
+        const onActionStart = condition.endsWith("前");
+        getRecoveryTimes(onActionStart ? actionTime : hitTime, duration, onActionStart)
+            .forEach(time => events.push(new MpAddEvent(time, value, comment)));
     }
 
     static _generateBaseEvents() {
         const events = [];
 
         // MP継続回復(殲滅など武器の効果)
-        for (let i = 0; i <= this._weapon.mp_charge_time; i++) {
+        for (const time of getRecoveryTimes(0, this._weapon.mp_charge_time)) {
             events.push(new MpAddEvent(
-                i,
+                time,
                 this._weapon.mp_charge_value,
                 `${(this._weapon.equip_type === "專武" ? "専用" : this._weapon.name !== undefined ? this._weapon.name : "殲滅")}武器のMP継続回復`
             ));
@@ -127,10 +138,10 @@ export class MpGantt {
             if (passive) {
                 const passiveName = `パッシブ${i + 1}`;
                 passive.mp_charge_array.forEach(chargeEvent => {
-                    const { mp_charge_time: time, mp_charge_value: value, mp_charge_if: condition } = chargeEvent;
+                    const { mp_charge_time: duration, mp_charge_value: value, mp_charge_if: condition } = chargeEvent;
                     if (condition === "戰鬥開場" || condition === "第一擊觸發") {
-                        for (let j = 0; j <= time; j++) {
-                            events.push(new MpAddEvent(j, value, `${passiveName}によるMP回復（${j}秒目）`));
+                        for (const time of getRecoveryTimes(0, duration)) {
+                            events.push(new MpAddEvent(time, value, `${passiveName}によるMP回復（${time}秒目）`));
                         }
                     }
                 });
@@ -141,53 +152,52 @@ export class MpGantt {
     }
 
     static _calculateTimelineForScale(scale, baseEvents) {
-        let currentTime = 0;
+        let currentTime = parseFloat(FIRST_ACTION_TIME);
         const currentEvents = structuredClone(baseEvents);
-        const attackEvents = [];
-        const skillEvents = [];
+        const attackCharges = [];
+        const skillCharges = [];
         const skill_order = this._skillOrder;
 
-        // パッシブスキルによる攻撃/スキル後のイベント生成関数
+        // パッシブスキルによる攻撃/スキル前後のMP回復
         const passives = [this._json.passive1, this._json.passive2, this._json.passive3];
         passives.forEach((passive, i) => {
             if (passive) {
                 const passiveName = `パッシブ${i + 1}`;
-                passive.mp_charge_array.forEach(chargeEvent => {
-                    const { mp_charge_time: time, mp_charge_value: value, mp_charge_if: condition } = chargeEvent;
+                passive.mp_charge_array.forEach(charge => {
+                    const condition = charge.mp_charge_if;
                     if (condition.indexOf("自身施放技能") !== -1) {
-                        for (let i = 0; i < time + 1; i++) {
-                            skillEvents.push((t) => new MpAddEvent(i + t, value, `${passiveName}による自身のスキル使用後MP回復`));
-                        }
+                        skillCharges.push([charge, `${passiveName}による自身のスキル使用時MP回復`]);
                     } else if (condition.indexOf("我方施放技能") !== -1) {
-                        for (let i = 0; i < time + 1; i++) {
-                            skillEvents.push((t) => new MpAddEvent(i + t, value * 6, `${passiveName}による味方のスキル使用時MP回復(6人使用想定)`));
-                        }
+                        skillCharges.push([{ ...charge, mp_charge_value: charge.mp_charge_value * 6 }, `${passiveName}による味方のスキル使用時MP回復(6人使用想定)`]);
                     } else if (condition.indexOf("自身施放普通攻擊") !== -1) {
-                        for (let i = 0; i < time + 1; i++) {
-                            attackEvents.push((t) => new MpAddEvent(i + t, value, `${passiveName}による自身の通常攻撃時MP回復`));
-                        }
+                        attackCharges.push([charge, `${passiveName}による自身の通常攻撃時MP回復`]);
                     }
                 });
             }
         });
 
         // スキル回しに従ってタイムラインを構築
+        const skillAction = (skill, name, interval) => ({
+            name: name,
+            hitDelay: skill.hitDelay,
+            interval: interval,
+            charges: skillCharges.concat(skill.mp_charge_array
+                .filter(charge => charge.mp_charge_if !== "擊倒敵人")
+                .map(charge => [charge, `${name}の${charge.mp_charge_time > 1 ? "MP継続回復" : "MP回復"}`]))
+        });
+        const actions = {
+            "0": { name: "攻撃", hitDelay: this._json.atkskill.hitDelay, interval: scale.attack, charges: attackCharges },
+            "1": skillAction(this._json.awake_skill1 ?? this._json.skill1, "スキル1", scale.skill1),
+            "2": skillAction(this._json.awake_skill2 ?? this._json.skill2, "スキル2", scale.skill2)
+        };
+
         skill_order.forEach(actIndex => {
-            if (actIndex === "0") {
-                currentEvents.push(new MpAddEvent(currentTime, this._finalMpRecovery, "攻撃によるMPチャージ"));
-                attackEvents.forEach(func => currentEvents.push(func(currentTime)));
-                currentTime += parseFloat(scale.attack);
-            } else if (actIndex === "1") {
-                currentEvents.push(new MpAddEvent(currentTime, this._finalMpRecovery, "スキル1によるMPチャージ"));
-                skillEvents.forEach(func => currentEvents.push(func(currentTime)));
-                this._addSkillEvents(this._json.awake_skill1 ?? this._json.skill1, "スキル1", currentTime, currentEvents);
-                currentTime += parseFloat(scale.skill1);
-            } else if (actIndex === "2") {
-                currentEvents.push(new MpAddEvent(currentTime, this._finalMpRecovery, "スキル2によるMPチャージ"));
-                skillEvents.forEach(func => currentEvents.push(func(currentTime)));
-                this._addSkillEvents(this._json.awake_skill2 ?? this._json.skill2, "スキル2", currentTime, currentEvents);
-                currentTime += parseFloat(scale.skill2);
-            }
+            const action = actions[actIndex];
+            if (!action) return;
+            const hitTime = addSeconds(currentTime, ceilToFrame(action.hitDelay, scale.speed));
+            currentEvents.push(new MpAddEvent(currentTime, this._finalMpRecovery, `${action.name}によるMPチャージ`));
+            action.charges.forEach(([charge, comment]) => this._addChargeEvents(currentEvents, charge, currentTime, hitTime, comment));
+            currentTime = addSeconds(currentTime, action.interval);
         });
 
         currentEvents.sort((a, b) => a.time - b.time);

@@ -118,17 +118,33 @@ export const toBig = (value) => {
   throw new Error('Invalid value type for Big conversion');
 }
 
+// ゲームの戦闘は0.02秒ごとに進む
+const FRAME_SEC = new Big("0.02");
+
+// 戦闘開始から最初の行動までの秒数(開始時点では動かず、次のコマで動く)
+export const FIRST_ACTION_TIME = "0.02";
+
+// 行動速度で縮めた時間が何コマ分か(ゲーム内の時刻の精度に合わせて0.0000001秒未満は切り捨てる)
+const toFrameCount = (sec, atk_speed) =>
+  toBig(sec).div(new Big(1).plus(toBig(atk_speed ?? 0))).round(7, Big.roundDown).div(FRAME_SEC);
+
+export const ceilToFrame = (sec, atk_speed) => toFrameCount(sec, atk_speed).round(0, Big.roundUp).mul(FRAME_SEC);
+
+/**
+ * 行動を始めてから次の行動までの秒数。演出と硬直は別々に0.02秒単位へ切り上げられる。
+ * 硬直は終わる時刻を過ぎるまで動けないので、0.02秒で割り切れるときも1コマ多くかかる
+ */
 export const calcWaitTime = (freeze_time, wait_show_time, atk_speed) => {
   try {
-  const c = 0.81
-  const ft = toBig(freeze_time);
-  const wst = toBig(wait_show_time);
-  return ft.plus("0.125").plus(wst).div(new Big(1).plus(toBig(atk_speed ?? 0).mul(new Big(c))));
+    const freeze = toFrameCount(toBig(freeze_time).plus("0.125"), atk_speed).round(0, Big.roundDown).plus(1).mul(FRAME_SEC);
+    return ceilToFrame(wait_show_time, atk_speed).plus(freeze);
   } catch (e) {
     console.error(e);
   }
-  //return (freeze_time + 0.125 + wait_show_time) / (1 + atk_speed + c)
 }
+
+// 行動を始めてから1ヒット目までの秒数(行動速度0%のとき)。HitTimesDelayは「1ヒット目/2ヒット目/…」の形
+export const getFirstHitDelay = (effect) => effect?.['@_HitTimesDelay']?.split('/')[0] || "0";
 
 export const calcStatisticValue = (base, growth, level) => {
   return parseFloat(base) + parseFloat(growth) * (level - 1);

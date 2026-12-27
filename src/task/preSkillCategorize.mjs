@@ -93,6 +93,9 @@ class SkillCheck {
 
                     if (info.target === '技能對象') {
                         info.target = s['@_target'];
+                        info.multi = this.is_allrange(s) || 1 < this.get_targetCount(s);
+                    } else {
+                        info.multi = /全體|排$/.test(info.target ?? "");
                     }
 
                     const buff = this.kf.BuffSetting.find(item => item['@_id'] === info.id);
@@ -160,7 +163,8 @@ class SkillCheck {
     }
 
     isSingleAttack() {
-        return this.list.some(x => this.is_attack(x) && this.get_targetCount(x) === 1);
+        // 全体攻撃は対象の並び(sort_order)を持たないので、人数だけでは単体と区別できない
+        return this.list.some(x => this.is_attack(x) && !this.is_allrange(x) && this.get_targetCount(x) === 1);
     }
 
     isMultiAttack() {
@@ -392,6 +396,12 @@ class SkillCheck {
         return this.is_buff((info) => info.target.indexOf("敵方") != -1 && info.debuff == true && info.type == "MDEF上升或下降");
     }
 
+    // multi: true=敵複数、false=敵単体。物理・魔法は問わない
+    isDecreasesDefense(multi) {
+        return this.is_buff((info) => info.target.indexOf("敵方") != -1 && info.debuff == true && info.multi === multi
+            && (info.type == "DEF上升或下降" || info.type == "MDEF上升或下降"));
+    }
+
     isDecreasesSPD() {
         return this.is_buff((info) => info.target.indexOf("敵方") != -1 && info.debuff == true && info.type == "速度上升或下降");
     }
@@ -535,6 +545,7 @@ export class PreSkillCategorize {
             this.checkBoth(json.sk_type, skills);
             this.checkActiveOnly(json.sk_type, actives);
             this.checkSelf(json.sk_type, actives, passives, skills);
+            this.checkDefenseDown(json.sk_type, skills);
 
             // 奥義チェック
             this.checkUltimateType(json.ub_type, ultimate);
@@ -600,6 +611,14 @@ export class PreSkillCategorize {
 
         if (ultimate.some(v => v.isBuffOnly())) {
             type.push(def["バフのみ"]);
+        }
+
+        if (ultimate.some(v => v.isDecreasesDEF())) {
+            type.push(def["物理防御DOWN"]);
+        }
+
+        if (ultimate.some(v => v.isDecreasesMDEF())) {
+            type.push(def["魔法防御DOWN"]);
         }
 
         if (ultimate.some(v => v.isHealing())) {
@@ -672,6 +691,16 @@ export class PreSkillCategorize {
 
         if (actives.some(v => v.isHealing())) {
             type.push(def["HP回復"]);
+        }
+    }
+
+    checkDefenseDown(type, skills) {
+        if (skills.some(v => v.isDecreasesDefense(false))) {
+            type.push(def["単体防御DOWN"]);
+        }
+
+        if (skills.some(v => v.isDecreasesDefense(true))) {
+            type.push(def["複数防御DOWN"]);
         }
     }
 
@@ -815,14 +844,6 @@ export class PreSkillCategorize {
 
         if (skills.some(v => v.isDebuffResistance())) {
             type.push(def["デバフ耐性"]);
-        }
-
-        if (skills.some(v => v.isDecreasesDEF())) {
-            type.push(def["物理防御DOWN"]);
-        }
-
-        if (skills.some(v => v.isDecreasesMDEF())) {
-            type.push(def["魔法防御DOWN"]);
         }
 
         outer = {};

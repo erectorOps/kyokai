@@ -1,10 +1,11 @@
 import Big from 'big.js';
 
-import { calcWaitTime } from './_util.mjs';
+import { calcWaitTime, FIRST_ACTION_TIME } from './_util.mjs';
 
 export class ScaleCheck  {
   constructor() {
     this.name = "";
+    this.speed = "0";
     this.attack = new Big(0);
     this.crit = new Big(0);
     this.skill1 = new Big(0);
@@ -14,6 +15,7 @@ export class ScaleCheck  {
 
   build(scale, json) {
     this.name = new Big(scale).mul(100).toFixed(0) + "%";
+    this.speed = scale;
     this.attack = calcWaitTime(json.atkskill.freezeTime, json.atkskill.waitShowTime, scale);
     this.crit = calcWaitTime(json.atkskill.freezeTime, json.atkskill.crit_waitShowTime, scale);
     this.skill1 = calcWaitTime(json.skill1.freezeTime, json.skill1.waitShowTime, scale);
@@ -61,11 +63,8 @@ export class ScaleCheck  {
     return this.skill2.toFixed(2, Big.roundUp);
   }
 
-  makeTimeline(order, totalTime) {
+  makeTimeline(order, totalTime = new Big(FIRST_ACTION_TIME)) {
     const timeline = [];
-    if (totalTime === undefined) {
-      totalTime = new Big(0);
-    }
     order.split("").forEach((v, i) => {
       if (v.trim() === "1") {
         timeline.push(totalTime.toFixed(1, Big.roundHalfEven));

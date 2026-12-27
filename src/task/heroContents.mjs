@@ -236,11 +236,13 @@ export class HeroContents {
       json.position = Util.getPositionKey(parseInt(json.range));
 
       const freezeTime = atkSkill['@_freeze_time'];
-      const waitShowTime = kf.SkillEffectSetting.find(item => item['@_Id'] === atkSkill['@_effect_id'])?.['@_WaitShowTime'] ?? 0;
+      const atkEffect = kf.SkillEffectSetting.find(item => item['@_Id'] === atkSkill['@_effect_id']);
+      const waitShowTime = atkEffect?.['@_WaitShowTime'] ?? 0;
       const critWaitShowTime = kf.SkillEffectSetting.find(item => item['@_Id'] === atkSkill['@_crit_effect_id'])?.['@_WaitShowTime'] ?? waitShowTime;
 
       json.atkskill = {
         name: "通常攻撃",
+        hitDelay: Util.getFirstHitDelay(atkEffect),
         icon: atkSkill['@_icon'] ?? (atkSkill['@_target_hp_effect'] === "魔法傷害" ? "skill001/skill0004" : "skill001/skill0001"),
         time: "",
         time2: "",
