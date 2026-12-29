@@ -55,6 +55,9 @@ const isDetailPage = page.isDetailPage || false;
     
     <nav class="lang-switcher">
         <ul>
+            <% if (!isDetailPage) { %>
+                <li class="simulator-link"><a href="https://kyokai-sim.erectorops.workers.dev/"><%= t('simulator') %></a></li>
+            <% } %>
             <% supportedLangs.forEach(lang => { %>
                 <% if (lang.code !== currentLang) { %>
                     <li>
