@@ -402,6 +402,16 @@ export class HeroContents {
     return this.createPages(this.kf.HeroSetting.filter(item => item['@_id'] !== undefined && parseInt(item['@_id']) < 10000));
   }
 
+  // 寸評のHTML(src/review/<id>.html)。無いキャラはnull
+  async readReview(id) {
+    try {
+      return await fs.readFile(path.join(srcBase, "review", `${id}.html`), "utf-8");
+    } catch (e) {
+      if (e.code === 'ENOENT') return null;
+      throw e;
+    }
+  }
+
   async createPages(heroList) {
     const templatePath = path.join(srcBase, "hero", "hero.ejs");
     const template = await fs.readFile(templatePath, "utf-8");
@@ -422,6 +432,8 @@ export class HeroContents {
         log(chalk.yellow(`[WARN] Hero ${id} は hero_add が存在しないためビルド対象から除外されました`));
         return;
       }
+
+      json.review = await this.readReview(id);
 
       const html = renderFunc({json: json});
 

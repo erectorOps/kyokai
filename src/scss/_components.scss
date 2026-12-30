@@ -542,6 +542,45 @@ summary {
     width: 100%;
 }
 
+/* Review */
+.review-lead {
+    margin: 0 0 12px;
+    padding: 10px;
+    font-size: 1.5rem;
+    line-height: 2.2rem;
+    font-weight: bold;
+    text-align: center;
+    background-color: #f7f2f0;
+    border: 1px solid #b9b49e;
+}
+
+.review-team {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px 4px;
+
+    @include s.media(sp) {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    a {
+        display: block;
+        font-size: 1.1rem;
+        line-height: 1.5rem;
+        text-align: center;
+    }
+
+    .s-img {
+        margin-bottom: 4px;
+    }
+}
+
+.review-note {
+    font-size: 1.1rem;
+    line-height: 1.7rem;
+    margin-bottom: 20px;
+}
+
 /* Misc */
 .value {
     font-weight: bold;

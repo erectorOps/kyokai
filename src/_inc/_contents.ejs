@@ -35,6 +35,11 @@ const hitCountText = (skill) => "【ヒット数】" + skill.hit_counts.join(" /
         </tbody>
     </table>
 
+    <% if (page.review) { %>
+    <h3 class="s-header--3">寸評</h3>
+    <%- page.review %>
+    <% } %>
+
     <h3 class="s-header--3">行動タイムライン</h3>
 
     <% 

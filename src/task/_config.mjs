@@ -16,6 +16,7 @@ export const srcPath = {
     'hero': [
         srcBase + '/hero/hero.ejs', 
         srcBase + '/_inc/_contents.ejs', 
+        srcBase + '/review/*.html',
         srcBase + '/_inc/_head.ejs'
     ],
     '_ejs': '!' + srcBase + '/_inc/**/*.ejs',
