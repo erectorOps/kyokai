@@ -14,7 +14,6 @@ import { srcBase, srcPath, distPath } from './_config.mjs';
 import { ScaleCheck } from './hero/_scaleCheck.mjs';
 import log from 'fancy-log';
 import { MpGantt } from './hero/_mpGantt.mjs';
-import { LangUtil, supportedLangs, languages } from './_lang.mjs';
 
 
 const paramNameList = ["hp","atk","matk", "def", "mdef", "atk_crit", "matk_crit", "hit", "block", "end_hp_recovery", "end_mp_recovery", "dmg_suck_hp", "healing_power", "mp_recovery", "mp_cost_down"];
@@ -52,7 +51,7 @@ export class HeroContents {
       return skill['@_awake_change_skill_id'];
   }
 
-  processHeroData(hero, lang, t) {
+  processHeroData(hero) {
     const kf = this.kf;
     const id = hero['@_id'];
 
@@ -80,18 +79,15 @@ export class HeroContents {
       first_skill_order: hero['@_first_skill_order'],
       loop_skill_order: hero['@_loop_skill_order'],
       introduction: heroGroup['@_introduction'],
-      attr_jp: heroGroup['@_attr'],
-      atk_attr_jp: heroGroup['@_atk_attr'],
-      attr: Util.getAttrKey(heroGroup['@_attr']),
-      atk_attr: Util.getAtkAttrKey(heroGroup['@_atk_attr']),
-      role_set: Util.getRoleKey(hero['@_role_set']),
-      skill_set: Util.getSkillSetKey(hero['@_skill_set']).map(x => t(x)).join(", "),
+      attr: heroGroup['@_attr'],
+      atk_attr: heroGroup['@_atk_attr'],
+      role_set: hero['@_role_set'],
+      skill_set: hero['@_skill_set'],
       drawer: heroGroup['@_drawer'],
       voicer: heroGroup['@_voicer'],
       height: heroGroup['@_height'].replace(/&#x[DA];/ig, ""),
       measurements: heroGroup['@_measurements'].replace(/&#x[DA];/ig, ""),
-      equip_type_jp: hero['@_equip_type'],
-      equip_type: Util.getEquipType(hero['@_equip_type']),
+      equip_type: hero['@_equip_type'],
       gacha_type: "",
       added_date: "",
       obtain: "",
@@ -233,7 +229,7 @@ export class HeroContents {
     if (atkSkill) {
       json.atk_speed = Util.getAtkSpeed(parseFloat(atkSkill['@_freeze_time']));
       json.range = atkSkill['@_range'];
-      json.position = Util.getPositionKey(parseInt(json.range));
+      json.position = Util.getPosition(parseInt(json.range));
 
       const freezeTime = atkSkill['@_freeze_time'];
       const atkEffect = kf.SkillEffectSetting.find(item => item['@_Id'] === atkSkill['@_effect_id']);
@@ -393,44 +389,40 @@ export class HeroContents {
     }
   }
 
-  async createOne(id, lang) {
-    const langUtil = new LangUtil(lang, `./${id}.html`);
-
-    const t = await LangUtil.loadT(lang);
-
-    const kf = this.kf;
-
-    const h = kf.HeroSetting.find(item => item['@_id'] !== undefined && parseInt(item['@_id']) == id);
-    if (!h) {
+  async createOne(id) {
+    const heroList = this.kf.HeroSetting.filter(item => item['@_id'] !== undefined && parseInt(item['@_id']) == id);
+    if (heroList.length === 0) {
       log.error(`Hero with ID ${id} not found.`);
       return;
     }
+    return this.createPages(heroList);
+  }
 
-    const heroList = kf.HeroSetting.filter(item => item['@_id'] !== undefined && parseInt(item['@_id']) == id);
+  async createAll() {
+    return this.createPages(this.kf.HeroSetting.filter(item => item['@_id'] !== undefined && parseInt(item['@_id']) < 10000));
+  }
+
+  async createPages(heroList) {
     const templatePath = path.join(srcBase, "hero", "hero.ejs");
-    const template = await fs.readFile(path.join(srcBase, "hero", "hero.ejs"), "utf-8");
-    const includeRoot = path.join(srcBase, "_inc");
+    const template = await fs.readFile(templatePath, "utf-8");
     const renderFunc = ejs.compile(template, {
       filename: templatePath,
       async: false,
-      root: includeRoot
+      root: path.join(srcBase, "_inc")
     });
     await fs.mkdir(distPath.hero, { recursive: true });
 
-    return Promise.all(heroList.map(async hero => {
+    const limit = pLimit(4);
+
+    return Promise.all(heroList.map(hero => limit(async () => {
       const id = hero['@_id'];
-      const json = this.processHeroData(hero, lang, t);
+      const json = this.processHeroData(hero);
 
       if (!json) {
         log(chalk.yellow(`[WARN] Hero ${id} は hero_add が存在しないためビルド対象から除外されました`));
         return;
       }
 
-      json.parent_title = t('breadcrumb-list_title');
-      json.lang = lang;
-      json.t = t;
-      json.supportedLangs = supportedLangs;
-      json.langUtil = langUtil;
       const html = renderFunc({json: json});
 
       const minifiedHtml = minify(html, {
@@ -443,71 +435,8 @@ export class HeroContents {
         minifyJS: true
       });
 
-      await fs.writeFile(path.join(distPath.hero, `${id}.${lang}.html`), minifiedHtml, "utf-8");
-      log(`Created ${id}.${lang}.html`);
-    }));
-  }
-
-  createMultiLangTasks() {
-    return languages.map(lang => {
-      const task = async () => {
-        log(`Starting hero contents build for language: ${lang}`);
-
-        const t = await LangUtil.loadT(lang);
-
-        const kf = this.kf;
-        const heroList = kf.HeroSetting.filter(item => item['@_id'] !== undefined && parseInt(item['@_id']) < 10000);
-        const templatePath = path.join(srcBase, "hero", "hero.ejs");
-        const template = await fs.readFile(path.join(srcBase, "hero", "hero.ejs"), "utf-8");
-        const includeRoot = path.join(srcBase, "_inc");
-
-        const renderFunc = ejs.compile(template, {
-          filename: templatePath,
-          async: false,
-          root: includeRoot
-        });
-
-        await fs.mkdir(distPath.hero, { recursive: true });
-
-        const limit = pLimit(4);
-
-        return Promise.all(
-          heroList.map(hero =>
-              limit(async () => {
-              const id = hero['@_id'];
-              const langUtil = new LangUtil(lang, `./${id}.html`);
-              const json = this.processHeroData(hero, lang, t);
-
-              if (!json) {
-                log(chalk.yellow(`[WARN] Hero ${id} は hero_add が存在しないためビルド対象から除外されました`));
-                return;
-              }
-
-              json.parent_title = t('breadcrumb-list_title');
-              json.lang = lang;
-              json.t = t;
-              json.supportedLangs = supportedLangs;
-              json.langUtil = langUtil;
-
-              const html = renderFunc({json: json});
-
-              const minifiedHtml = minify(html, {
-                collapseWhitespace: true,
-                removeComments: true,
-                removeRedundantAttributes: true,
-                removeStyleLinkTypeAttributes: true,
-                useShortDoctype: true,
-                minifyCSS: true,
-                minifyJS: true
-              });
-
-              await fs.writeFile(path.join(distPath.hero, `${id}.${lang}.html`), minifiedHtml, "utf-8");
-              log(`Created ${id}.${lang}.html`);
-            })
-          )
-        );
-      };
-      return task.bind(this);
-    });
+      await fs.writeFile(path.join(distPath.hero, `${id}.html`), minifiedHtml, "utf-8");
+      log(`Created ${id}.html`);
+    })));
   }
 }

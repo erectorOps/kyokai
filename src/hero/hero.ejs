@@ -1,12 +1,10 @@
 <%
 var baseUrl = '..';
-var parentUrl = `../index.${json.lang}.html`;
 %>
 
 <%-
     include('../_inc/_head.ejs', {
         baseUrl: baseUrl,
-        parentUrl: parentUrl,
         page: json
     });
 %>
@@ -14,9 +12,7 @@ var parentUrl = `../index.${json.lang}.html`;
 <%-
     include('../_inc/_contents.ejs', {
         baseUrl: baseUrl,
-        parentUrl: parentUrl,
-        page: json,
-        t: json.t
+        page: json
     });
 %>
 </body>

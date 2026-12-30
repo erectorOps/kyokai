@@ -1,15 +1,4 @@
-<% 
-// ----------------------------------------------------
-// 1. Gulpから渡された変数の取得
-// ----------------------------------------------------
-// t: 翻訳関数 (t('key'))
-// sk_buttons: 修正されたボタンリスト [キー, データ値, 範囲]
-const t = page.t;
-const sk_buttons = page.sk_buttons;
-
-// ----------------------------------------------------
-// 2. アイコン取得ヘルパー関数 (EJS内で定義)
-// ----------------------------------------------------
+<%
 const getIcon = (range) => {
     if (range === 'self') return '👤';
     if (range === 'all') return '👥';
@@ -18,25 +7,21 @@ const getIcon = (range) => {
 };
 %>
 
-<ul class="filter_container" data-filter="sk_type" data-count="<%= sk_buttons.length %>">
+<ul class="filter_container" data-filter="sk_type" data-count="<%= page.sk_buttons.length %>">
     <div class="target-container target-cell" id="sk-target-container">
-        <span class="target-label"><%- t('filter.target') %></span>
+        <span class="target-label">対象:</span>
         <div class="target-selector">
-            <button class="target-button" data-range="self">👤<%- t('filter.target.self') %></button>
-            <button class="target-button" data-range="all">👥<%- t('filter.target.ally') %></button>
-            <button class="target-button" data-range="enemy">👹<%- t('filter.target.enemy') %></button>
+            <button class="target-button" data-range="self">👤自身</button>
+            <button class="target-button" data-range="all">👥味方</button>
+            <button class="target-button" data-range="enemy">👹敵</button>
         </div>
     </div>
-    <% for (const button of sk_buttons) {
-        const key = button[0]; // 例: "sk_type.mp_recovery"
-        const val = button[1].split(",").map(x => page.def[x]).join(","); // 例: "MP回復" -> データ値
-        const range = button[2]; // 例: "self", "all", "enemy", ""
+    <% for (const [name, keys, range] of page.sk_buttons) {
+        // ページサイズ削減のためdefのキーを短いコードにマッピングする
+        const val = keys.split(",").map(x => page.def[x]).join(",");
 
-        const name = t(key);
-        const icon = getIcon(range);
-
-        // アイコンと翻訳済みラベルを結合し、昇順/降順マークをHTMLに変換
-        const label = icon + name
+        // 昇順/降順マークをHTMLに変換
+        const label = getIcon(range) + name
         .replace(/⬆/g, '<span class="arrow-mark up">⬆</span>')
         .replace(/⬇/g, '<span class="arrow-mark down">⬇</span>');
     %>

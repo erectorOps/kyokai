@@ -527,19 +527,10 @@ summary {
     }
 }
 
-.lang-switcher ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    white-space: nowrap;
-}
-
 .simulator-link {
     font-size: 1.2rem;
     font-weight: bold;
+    white-space: nowrap;
 }
 
 #top-nav-row {
