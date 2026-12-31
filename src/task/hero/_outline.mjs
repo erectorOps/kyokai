@@ -5,25 +5,34 @@ const sections = (review) => review.split(/(?=<h4 class="s-header--4">)/).filter
 const titleOf = (part) => part.match(/^<h4 class="s-header--4">(.*?)<\/h4>/)?.[1];
 const RANK_TABLE = /<table class="s-table rank-table">([\s\S]*?)<\/table>/;
 
-/** ランクの表の中身。1つだけなら、名前は見出しと重なるので空にする */
+/** ランクの表の中身。役割は、アタッカーとサポートのどちらとしての評価か。名前は、1つだけなら見出しと、救援戦なら役割と重なるので空にする */
 const ranksOf = (table) => {
     const names = [...table.matchAll(/<th[^>]*>(.*?)<\/th>/g)].map(m => m[1].replace('の評価', ''));
-    const cells = [...table.matchAll(/<td class="(rank-[a-z])"><span class="rank">(.*?)<\/span>/g)];
-    return cells.map(([, style, rank], i) => ({ name: cells.length > 1 ? names[i] : '', style, rank }));
+    const cells = [...table.matchAll(/<td class="(rank-[a-z])" data-role="(.*?)"><span class="rank">(.*?)<\/span>/g)];
+    return cells.map(([, style, role, rank], i) => ({ name: cells.length > 1 && names[i] !== role ? names[i] : '', style, role, rank }));
 };
 
-/** 一覧の札に使う短い名前 */
-const SHORT = {
-    '競撃戦（SR限定）': '競撃SR', '無限討伐戦': '無限', '疾走討伐戦': '疾走', '深淵の地下神殿EX': '地下神殿', 'アタッカー': '救援・攻', 'サポート': '救援・援',
-};
-/** 一覧で選ぶ順 */
-export const CONTENTS = ['同盟戦', '1vs1', '3vs3', '競撃戦', '競撃SR', '異策戦', '救援・攻', '救援・援', '無限', '疾走', '地下神殿'];
+/** 一覧で選ぶ順。tagはカードの札に使う短い名前、kindは札の色分け */
+export const CONTENTS = [
+    { name: '同盟戦', tag: '同盟', kind: 'guild' },
+    { name: '1vs1', label: '闘技場1vs1', tag: '闘技1', kind: 'arena' },
+    { name: '3vs3', label: '闘技場3vs3', tag: '闘技3', kind: 'arena' },
+    { name: '競撃戦', tag: '競撃', kind: 'limit' },
+    { name: '競撃戦（SR限定）', tag: '競撃SR', kind: 'limit' },
+    { name: '異策戦', tag: '異策', kind: 'limit' },
+    { name: '救援戦', tag: '救援', kind: 'raid' },
+    { name: '無限討伐戦', tag: '無限', kind: 'hunt' },
+    { name: '疾走討伐戦', tag: '疾走', kind: 'hunt' },
+    { name: '深淵の地下神殿EX', tag: '神殿', kind: 'dungeon' },
+];
+const ORDER = ['S+', 'S', 'A', 'B', 'C', 'D', 'E'];
 
-/** コンテンツごとのランク */
-export const reviewRanks = (review) => sections(review).flatMap(part => ranksOf(part.match(RANK_TABLE)?.[1] ?? '').map(({ name, style, rank }) => {
-    const content = name || titleOf(part);
-    return { content: SHORT[content] ?? content, style, rank };
-}));
+/** コンテンツごとのランク。救援戦はアタッカーとサポートの2つがあるので、低い方にsubを付ける */
+export const reviewRanks = (review) => sections(review).flatMap(part => {
+    const ranks = ranksOf(part.match(RANK_TABLE)?.[1] ?? '').map(({ name, ...rest }) => ({ ...CONTENTS.find(c => c.name === (name || titleOf(part))), ...rest }));
+    const best = (r) => ranks.filter(x => x.tag === r.tag).sort((x, y) => ORDER.indexOf(x.rank) - ORDER.indexOf(y.rank))[0];
+    return ranks.map(r => ({ ...r, sub: best(r) !== r }));
+});
 
 /** 寸評(src/review/<id>.html)を、項目ごとに折りたたむ。閉じていても、ランクと一言は見える */
 export const foldReview = (review) => sections(review).map(part => {
@@ -31,7 +40,7 @@ export const foldReview = (review) => sections(review).map(part => {
     if (!title) return part;
     let body = part.slice(part.indexOf('</h4>') + 5), ranks = '', lead = '';
     body = body.replace(RANK_TABLE, (_, table) => {
-        ranks = ranksOf(table).map(({ name, style, rank }) => `<span class="review-rank ${style}">${name && `<small>${name}</small>`}${rank}</span>`).join('');
+        ranks = ranksOf(table).map(({ name, style, role, rank }) => `<span class="review-rank ${style}">${name && `<b>${name}</b>`}<small>${role}</small>${rank}</span>`).join('');
         return '';
     }).replace(/<p class="review-lead">(.*?)<\/p>/, (_, text) => {
         lead = `<span class="review-point">${text}</span>`;

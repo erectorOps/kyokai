@@ -568,6 +568,10 @@ summary {
     }
 }
 
+.tier_roles {
+    margin-top: 6px;
+}
+
 .tier_cards.hero_container {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
@@ -627,12 +631,18 @@ summary {
         padding: 0 4px;
         font-size: 1rem;
         color: #fff;
-        background-color: #847057;
         border-radius: 2px;
     }
 
-    &[hidden] {
+    &[hidden], > i[hidden] {
         display: none;
+    }
+}
+
+/* 札は同じ長さで見分けにくいので、コンテンツの系統で色を分ける */
+@each $kind, $color in (guild: #7a5a2e, arena: #3f6489, limit: #a04444, raid: #3d7350, hunt: #75528f, dungeon: #5a5a5a) {
+    .tag-#{$kind} {
+        background-color: $color;
     }
 }
 
@@ -729,9 +739,12 @@ summary {
     font-weight: bold;
     border-radius: 3px;
 
-    small {
+    small, b {
         margin-right: 4px;
         font-size: 1rem;
+    }
+
+    small {
         font-weight: normal;
     }
 }

@@ -242,7 +242,8 @@ function hero_search() {
     // Tier順は1人が何度も出るので、絞り込みに使う項目を持たせず、レア別の一覧から読む
     const heroData = {};
     document.querySelectorAll(".hero_container > li[data-id]").forEach(li => { heroData[li.dataset.id] = li.dataset; });
-    const content = document.querySelector(".tier_contents > li[data-check='1']").dataset.content;
+    const content = document.querySelector(".tier_contents > li[data-content][data-check='1']").dataset.content;
+    const role = document.querySelector(".tier_roles > li[data-check='1']").dataset.role;
     // 1つに絞ると、どのカードも同じ札になるので出さない
     document.querySelectorAll(".tier_marks").forEach(marks => { marks.hidden = content !== ""; });
 
@@ -275,8 +276,16 @@ function hero_search() {
                 }
             }
 
-            // Tier順でコンテンツを選んでいれば、その札があるキャラだけにする
-            if (li.dataset.hero && content !== "" && !li.querySelector(`i[data-content="${content}"]`)) disp_bool = false;
+            // Tier順は、選んだコンテンツと役割の札が残るキャラだけにする
+            if (li.dataset.hero) {
+                let left = 0;
+                li.querySelectorAll("i").forEach(mark => {
+                    const { content: tag, role: as, sub } = mark.dataset;
+                    mark.hidden = content !== "" && tag !== content || (role === "" ? sub !== undefined : as !== role);
+                    if (!mark.hidden) left++;
+                });
+                if (left === 0) disp_bool = false;
+            }
 
             li.setAttribute("data-disp", disp_bool ? 1 : 0);
             if (disp_bool) disp_count++;

@@ -1,14 +1,21 @@
 <%
 // 1人が、ランクごとに何度も出る。そのランクを取ったコンテンツを札にする。絞り込みに使う項目は、レア別の一覧から読む
+// data-subは、同じコンテンツのもう一方の役割の方がランクが高いという印。役割を選んだときだけ出す
 const TIERS = ["S+", "S", "A", "B", "C", "D", "E"];
+const count = (card) => card.ranks.filter(r => !r.sub).length;
 const cards = (tier) => page.heros.map(item => ({ item, ranks: item.ranks.filter(r => r.rank === tier) })).filter(card => card.ranks.length)
-    .sort((a, b) => b.ranks.length - a.ranks.length || b.item.id - a.item.id);
+    .sort((a, b) => count(b) - count(a) || b.item.id - a.item.id);
 %>
 <tr class="hero_tr" data-tab="Tier順" data-disp_tab="0">
     <td>
         <ul class="tier_contents">
             <li data-content="" data-check="1">すべて</li>
-            <% for (const content of page.contents.filter(name => page.heros.some(item => item.ranks.some(r => r.content === name)))) { %><li data-content="<%= content %>" data-check="0"><%= content %></li><% } %>
+            <% for (const { tag, name, label } of page.contents) { %><li data-content="<%= tag %>" data-check="0"><%= label || name %></li><% } %>
+        </ul>
+        <ul class="tier_contents tier_roles">
+            <li data-role="" data-check="1">すべて</li>
+            <li data-role="アタッカー" data-check="0">アタッカーのみ</li>
+            <li data-role="サポート" data-check="0">サポートのみ</li>
         </ul>
     </td>
 </tr>
@@ -20,7 +27,7 @@ const cards = (tier) => page.heros.map(item => ({ item, ranks: item.ranks.filter
     <td>
         <ul class="hero_container tier_cards" data-val="<%= tier %>" data-tab="Tier順">
     <% for (const { item, ranks } of cards(tier)) { const [, title, name] = item.name.match(/^(.*】)?(.*)$/); %>
-        <li data-disp="1" data-hero="<%= item.id %>"><a href="./hero/<%= item.id %>.html"><img src="./img/s/<%= item.id %>.png" alt="" loading="lazy"><span class="tier_text"><span class="tier_marks"><% for (const r of ranks) { %><i data-content="<%= r.content %>"><%= r.content %></i><% } %></span><small><%- (title || "").replace(/[【】]/g, "") %></small><b><%- name %></b></span></a></li>
+        <li data-disp="1" data-hero="<%= item.id %>"><a href="./hero/<%= item.id %>.html"><img src="./img/s/<%= item.id %>.png" alt="" loading="lazy"><span class="tier_text"><span class="tier_marks"><% for (const r of ranks) { %><i class="tag-<%= r.kind %>" data-content="<%= r.tag %>" data-role="<%= r.role %>"<% if (r.sub) { %> data-sub<% } %>><%= r.tag %></i><% } %></span><small><%- (title || "").replace(/[【】]/g, "") %></small><b><%- name %></b></span></a></li>
     <% } %>
         </ul>
     </td>
