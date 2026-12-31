@@ -27,7 +27,7 @@ const cards = (tier) => page.heros.map(item => ({ item, ranks: item.ranks.filter
     <td>
         <ul class="hero_container tier_cards" data-val="<%= tier %>" data-tab="Tier順">
     <% for (const { item, ranks } of cards(tier)) { const [, title, name] = item.name.match(/^(.*】)?(.*)$/); %>
-        <li data-disp="1" data-hero="<%= item.id %>"><a href="./hero/<%= item.id %>.html"><img src="./img/s/<%= item.id %>.png" alt="" loading="lazy"><span class="tier_text"><span class="tier_marks"><% for (const r of ranks) { %><i class="tag-<%= r.kind %>" data-content="<%= r.tag %>" data-role="<%= r.role %>"<% if (r.sub) { %> data-sub<% } %>><%= r.tag %></i><% } %></span><small><%- (title || "").replace(/[【】]/g, "") %></small><b><%- name %></b></span></a></li>
+        <li data-disp="1" data-hero="<%= item.id %>"><a href="./hero/<%= item.id %>.html"><img src="./img/s/<%= item.id %>.png" alt="<%= item.shortname %>" loading="lazy"><span class="tier_text"><span class="tier_marks"><% for (const r of ranks) { %><i class="tag-<%= r.kind %>" data-content="<%= r.tag %>" data-role="<%= r.role %>"<% if (r.sub) { %> data-sub<% } %>><%= r.tag %></i><% } %></span><small><%- (title || "").replace(/[【】]/g, "") %></small><b><%- name %></b></span></a></li>
     <% } %>
         </ul>
     </td>

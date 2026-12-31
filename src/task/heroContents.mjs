@@ -331,7 +331,8 @@ export class HeroContents {
     const relicIndex = ["魂", "吐息", "角", "甲羅", "小枝", "羽", "牙", "封蝋", "女神像", "秘薬"].indexOf(hero['@_key_item_type']) + 1;
     const tier = hero['@_rare'] === "R" ? 1 : 2;
     const findTierItem = (groupId, index) => kf.SpecialValueSetting.find(item => item['@_group_id'] === String(groupId) && item['@_id'] === String(index))?.['@_tar_id'];
-    json.need_items = [findTierItem(2000 + tier, attrIndex), findTierItem(2010 + tier, relicIndex), "7014"].filter(x => x && x !== "0");
+    json.need_items = [findTierItem(2000 + tier, attrIndex), findTierItem(2010 + tier, relicIndex), "7014"].filter(x => x && x !== "0")
+      .map(id => ({ id, name: kf.ItemSetting.find(item => item['@_id'] === id)?.['@_name'] ?? "" }));
 
     json.mp_gantt = MpGantt.generateTimelines(json);
 

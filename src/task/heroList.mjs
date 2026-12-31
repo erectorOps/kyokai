@@ -83,6 +83,8 @@ export class HeroList {
                 const json = {
                     id: id,
                     name: rubyName,
+                    // アイコンのaltに使う、二つ名を除いた名前
+                    shortname: name.replace(/^【.+?】/, ""),
                     altname: name,
                     rare: hero['@_rare'],
                     attr: heroGroup['@_attr'],
