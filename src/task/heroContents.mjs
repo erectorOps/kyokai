@@ -10,11 +10,11 @@ import * as Util from './hero/_util.mjs';
 
 import { calcPassive } from './hero/_calcPassive.mjs';
 import { parseSkill } from './hero/_parseSkill.mjs';
-import { srcBase, srcPath, distPath } from './_config.mjs';
+import { siteUrl, srcBase, srcPath, distPath } from './_config.mjs';
 import { ScaleCheck } from './hero/_scaleCheck.mjs';
 import log from 'fancy-log';
 import { MpGantt } from './hero/_mpGantt.mjs';
-import { addIndex, foldReview } from './hero/_outline.mjs';
+import { addIndex, bestRanks, foldReview } from './hero/_outline.mjs';
 
 
 const paramNameList = ["hp","atk","matk", "def", "mdef", "atk_crit", "matk_crit", "hit", "block", "end_hp_recovery", "end_mp_recovery", "dmg_suck_hp", "healing_power", "mp_recovery", "mp_cost_down"];
@@ -68,8 +68,10 @@ export class HeroContents {
     }
 
     const json = {
-      title: name,
-      description: name,
+      title: `${name}の評価・性能`,
+      description: "",
+      path: `hero/${id}.html`,
+      image: `img/r/${id}.png`,
       keywords: name,
       isDetailPage: true,
       // ----
@@ -436,8 +438,10 @@ export class HeroContents {
 
       const review = await this.readReview(id);
       json.review = review && foldReview(review);
+      const ranks = review ? bestRanks(review) : "";
+      json.description = `巨乳ファンタジーバーストの${json.altname}（${json.rare}・${json.attr}属性・${json.atk_attr}・${json.role_set}）の評価と性能。${ranks && `評価は${ranks}。`}コンテンツ別の寸評と一番合う編成、奥義・スキル・パッシブの効果、行動タイムラインが見られます。`;
 
-      const html = addIndex(renderFunc({json: json}));
+      const html = addIndex(renderFunc({json: json, siteUrl}));
 
       const minifiedHtml = minify(html, {
         collapseWhitespace: true,

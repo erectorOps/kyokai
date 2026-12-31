@@ -1,3 +1,5 @@
+/** 公開しているURL。末尾に/は付けない */
+export const siteUrl = 'https://erectorops.github.io/kyokai';
 export const srcBase = './src'
 export const distBase = './dist'
 export const srcPath = {

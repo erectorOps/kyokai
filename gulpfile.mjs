@@ -8,6 +8,7 @@ import { Watch } from './src/task/watch.mjs'
 import { HeroList } from './src/task/heroList.mjs';
 import { HeroContents } from './src/task/heroContents.mjs';
 import { createPages } from './src/task/pages.mjs';
+import { createSitemap } from './src/task/sitemap.mjs';
 import { KFData } from './src/task/_kfdata.mjs';
 import { PreSkillCategorize } from './src/task/preSkillCategorize.mjs';
 //import { clean } from './src/task/clean.mjs'
@@ -54,6 +55,8 @@ const checkId = (cb) => {
   cb();
 }
 
+const sitemap = createSitemap(kf);
+
 // 旧URL(*.ja.html / *.en.html)から転送するための404ページ
 const copy404Html = () => {
   return gulp.src(srcBase + '/404.html')
@@ -73,11 +76,11 @@ export const list = gulp.series(
 
 export default gulp.series(
   // clean,
-  gulp.parallel(cssSass, heroContents.createAll.bind(heroContents), heroList.createFunc(), createPages, imgFunc, copy404Html),
+  gulp.parallel(cssSass, heroContents.createAll.bind(heroContents), heroList.createFunc(), createPages, sitemap, imgFunc, copy404Html),
   gulp.parallel(watcher.createFuncs())
 )
  
 export const build = gulp.series(
   // clean,
-  gulp.parallel(cssSass, heroContents.createAll.bind(heroContents), heroList.createFunc(), createPages, imgFunc, copy404Html)
+  gulp.parallel(cssSass, heroContents.createAll.bind(heroContents), heroList.createFunc(), createPages, sitemap, imgFunc, copy404Html)
 );

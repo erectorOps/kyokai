@@ -34,6 +34,10 @@ export const reviewRanks = (review) => sections(review).flatMap(part => {
     return ranks.map(r => ({ ...r, sub: best(r) !== r }));
 });
 
+/** 検索結果に出す説明のための、評価の高い順に3つ。C以下は載せない */
+export const bestRanks = (review) => reviewRanks(review).filter(r => !r.sub && ORDER.indexOf(r.rank) < ORDER.indexOf('C'))
+    .sort((x, y) => ORDER.indexOf(x.rank) - ORDER.indexOf(y.rank)).slice(0, 3).map(r => `${r.label ?? r.name}${r.rank}`).join('・');
+
 /** 寸評(src/review/<id>.html)を、項目ごとに折りたたむ。閉じていても、ランクと一言は見える */
 export const foldReview = (review) => sections(review).map(part => {
     const title = titleOf(part);

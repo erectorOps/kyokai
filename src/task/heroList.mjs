@@ -9,7 +9,7 @@ import fs from 'fs';
 
 import { getAtkSpeed, getPosition } from './hero/_util.mjs';
 import { CONTENTS, reviewRanks } from './hero/_outline.mjs';
-import { srcBase, srcPath, distBase, def, sk_buttons, ub_buttons } from './_config.mjs';
+import { siteUrl, srcBase, srcPath, distBase, def, sk_buttons, ub_buttons } from './_config.mjs';
 import { PreSkillCategorize } from './preSkillCategorize.mjs';
 import log from 'fancy-log';
 import chalk from 'chalk';
@@ -46,8 +46,9 @@ export class HeroList {
 
 
             let jsonRoot = {
-                title: "聖騎士一覧",
-                description: "聖騎士一覧",
+                title: "聖騎士一覧・Tier表",
+                description: "",
+                path: "",
                 keywords: "聖騎士一覧,キャラ一覧,キャラクター一覧,パラディン一覧,パラディン検索,聖騎士検索",
                 heros: [],
                 def: def,
@@ -153,9 +154,10 @@ export class HeroList {
             
                 jsonRoot.heros.push(json);
             }
+            jsonRoot.description = `巨乳ファンタジーバーストの聖騎士（キャラ）${jsonRoot.heros.length}人の一覧。同盟戦・闘技場・競撃戦・異策戦・救援戦・討伐戦のTier表と、奥義・スキルの効果、属性、レアリティからキャラを探せます。`;
             // HTMLファイル作成
             return gulp.src([srcBase + "/index.ejs", srcPath._ejs])
-            .pipe(ejs({json: jsonRoot}))
+            .pipe(ejs({json: jsonRoot, siteUrl}))
             .pipe(rename(
             {
                 basename: 'index',

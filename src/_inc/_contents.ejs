@@ -3,6 +3,7 @@ const hitCountText = (skill) => "【ヒット数】" + skill.hit_counts.join(" /
 %>
 <div id="wrapper" class="style-wrapper">
   <h2 class="s-header--2"><%- page['name'] %>の性能</h2>
+  <a class="simulator-button" href="https://kyokai-sim.erectorops.workers.dev/?hero=<%= page.id %>">シミュレーターで試す</a>
   <table class="s-table">
         <tbody>
             <tr>

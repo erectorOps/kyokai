@@ -534,6 +534,24 @@ summary {
     white-space: nowrap;
 }
 
+.simulator-button {
+    display: block;
+    width: fit-content;
+    margin: 10px 0 12px auto;
+    padding: 8px 16px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    line-height: 2rem;
+    color: #fff;
+    background-color: #846d51;
+    border-radius: 3px;
+
+    &:hover {
+        color: #fff;
+        background-color: #6b573f;
+    }
+}
+
 #top-nav-row {
     display: flex;
     justify-content: space-between;
@@ -757,11 +775,13 @@ summary {
 
 .review-team {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 10px 4px;
+    // 長い衣装名でも、スマホの幅で表をはみ出させない
+    overflow-wrap: anywhere;
 
     @include s.media(sp) {
-        grid-template-columns: repeat(6, 1fr);
+        grid-template-columns: repeat(6, minmax(0, 1fr));
     }
 
     a {
@@ -787,6 +807,35 @@ summary {
     font-size: 1.1rem;
     line-height: 1.7rem;
     margin-bottom: 20px;
+}
+
+/* 押すかマウスを載せると説明が出る言葉。説明は画面の端で切れないように、言葉ではなく見出しのセルの中央に出す */
+.review th {
+    position: relative;
+}
+
+.noted {
+    text-decoration: underline dashed;
+    text-underline-offset: 3px;
+    cursor: help;
+
+    &:hover::after, &:focus::after {
+        content: attr(data-note);
+        position: absolute;
+        z-index: 1;
+        top: calc(100% - 4px);
+        left: 50%;
+        width: max-content;
+        max-width: 100%;
+        padding: 4px 10px;
+        font-size: 1.2rem;
+        line-height: 1.8rem;
+        font-weight: normal;
+        color: #fff;
+        background-color: #313131;
+        border-radius: 3px;
+        transform: translateX(-50%);
+    }
 }
 
 /* Misc */
