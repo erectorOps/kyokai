@@ -47,7 +47,7 @@
     word-break: normal;
 }
 
-.rank-table td {
+.rank-table td, .review-rank, .hero_tr > th {
     text-align: center;
 
     > span.rank {
@@ -528,6 +528,7 @@ summary {
 }
 
 .simulator-link {
+    margin-left: 12px;
     font-size: 1.2rem;
     font-weight: bold;
     white-space: nowrap;
@@ -542,16 +543,203 @@ summary {
     width: 100%;
 }
 
+/* Tier順。1人が何度も出るので、カードを小さくする */
+.tier_contents {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+
+    > li {
+        padding: 4px 10px;
+        font-size: 1.2rem;
+        line-height: 1.8rem;
+        font-weight: bold;
+        color: #6b6b6b;
+        background-color: #f6f6f6;
+        border: 1px solid rgba(129, 129, 129, 0.3);
+        border-radius: 3px;
+        cursor: pointer;
+        user-select: none;
+
+        &[data-check="1"] {
+            color: #fff;
+            background-color: #847057;
+        }
+    }
+}
+
+.tier_cards.hero_container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+    gap: 4px;
+    padding: 4px;
+
+    > li {
+        padding: 0;
+        border: 1px solid #d5d0bd;
+        border-radius: 3px;
+    }
+
+    a {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 3px;
+        line-height: 1.4rem;
+        text-align: left;
+    }
+
+    img {
+        flex: none;
+        width: 44px;
+        height: 44px;
+    }
+
+    .tier_text {
+        flex: 1;
+        min-width: 0;
+    }
+
+    small, b {
+        display: block;
+        overflow: hidden;
+        font-size: 1rem;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    b {
+        font-size: 1.2rem;
+        font-weight: bold;
+    }
+
+    small:empty {
+        display: none;
+    }
+}
+
+.tier_marks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+
+    > i {
+        padding: 0 4px;
+        font-size: 1rem;
+        color: #fff;
+        background-color: #847057;
+        border-radius: 2px;
+    }
+
+    &[hidden] {
+        display: none;
+    }
+}
+
+.hero_tr > th[class^="rank-"] {
+    font-size: 1.6rem;
+}
+
+/* 当てはまるキャラがいないランクは、見出しと一緒に中身の行も消す */
+.hero_tr[data-disp_val="0"] + .hero_tr:has(.tier_cards) {
+    display: none;
+}
+
+/* C以下は、見出しを押すと開く */
+.tier_fold {
+    cursor: pointer;
+
+    > th::after {
+        content: "（押すと開く）";
+        font-size: 1.1rem;
+        font-weight: normal;
+    }
+
+    &.open > th::after {
+        content: "";
+    }
+
+    &:not(.open) + .hero_tr {
+        display: none;
+    }
+}
+
+/* 目次。長いページなので、送っても上に残す */
+.page-index {
+    display: flex;
+    gap: 4px 14px;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    padding: 8px 10px;
+    overflow-x: auto;
+    white-space: nowrap;
+    background-color: #fff;
+    border-bottom: 1px solid #b9b49e;
+
+    a {
+        font-size: 1.2rem;
+        line-height: 1.8rem;
+    }
+}
+
+.s-header--3[id] {
+    scroll-margin-top: 45px;
+}
+
 /* Review */
-.review-lead {
-    margin: 0 0 12px;
-    padding: 10px;
-    font-size: 1.5rem;
-    line-height: 2.2rem;
+.review {
+    min-height: 0;
+    max-height: none;
+    margin-bottom: 8px;
+    overflow: visible;
+    word-break: normal;
+    box-shadow: none;
+    cursor: auto;
+    scroll-margin-top: 45px;
+
+    > summary {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 4px 12px;
+        padding-right: 40px !important;
+        text-align: left;
+        color: #313131;
+        background-color: #f7f2f0;
+        cursor: pointer;
+    }
+}
+
+.review-title {
+    font-size: 1.4rem;
     font-weight: bold;
-    text-align: center;
-    background-color: #f7f2f0;
-    border: 1px solid #b9b49e;
+}
+
+.review-ranks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.review-rank {
+    padding: 2px 8px;
+    font-size: 1.3rem;
+    line-height: 1.8rem;
+    font-weight: bold;
+    border-radius: 3px;
+
+    small {
+        margin-right: 4px;
+        font-size: 1rem;
+        font-weight: normal;
+    }
+}
+
+.review-point {
+    flex-basis: 100%;
+    font-size: 1.3rem;
+    line-height: 1.8rem;
 }
 
 .review-team {
@@ -572,6 +760,13 @@ summary {
 
     .s-img {
         margin-bottom: 4px;
+    }
+
+    small {
+        display: block;
+        font-size: 1.1rem;
+        line-height: 1.5rem;
+        text-align: center;
     }
 }
 

@@ -239,15 +239,23 @@ function hero_search() {
 
     let total_count = 0;
 
+    // Tier順は1人が何度も出るので、絞り込みに使う項目を持たせず、レア別の一覧から読む
+    const heroData = {};
+    document.querySelectorAll(".hero_container > li[data-id]").forEach(li => { heroData[li.dataset.id] = li.dataset; });
+    const content = document.querySelector(".tier_contents > li[data-check='1']").dataset.content;
+    // 1つに絞ると、どのカードも同じ札になるので出さない
+    document.querySelectorAll(".tier_marks").forEach(marks => { marks.hidden = content !== ""; });
+
     document.querySelectorAll(".hero_container").forEach(container => {
         const containerVal = container.dataset.val;
         let disp_count = 0;
 
         container.querySelectorAll("li").forEach(li => {
             let disp_bool = true;
+            const data = li.dataset.hero ? heroData[li.dataset.hero] : li.dataset;
 
             for (const type in conditions) {
-                const currentData = li.dataset[type].split(',');
+                const currentData = data[type].split(',');
 
                 if (type === "gacha_type") {
                     if (!matchOR(currentData, conditions[type])) {
@@ -266,6 +274,9 @@ function hero_search() {
                     }
                 }
             }
+
+            // Tier順でコンテンツを選んでいれば、その札があるキャラだけにする
+            if (li.dataset.hero && content !== "" && !li.querySelector(`i[data-content="${content}"]`)) disp_bool = false;
 
             li.setAttribute("data-disp", disp_bool ? 1 : 0);
             if (disp_bool) disp_count++;
@@ -343,6 +354,17 @@ document.querySelectorAll('.filter_container > li').forEach(li => {
         this.setAttribute("data-check", current_check == 0 ? 1 : 0);
         hero_search();
     });
+});
+
+document.querySelectorAll(".tier_contents > li").forEach(li => {
+    li.addEventListener("click", function() {
+        this.parentElement.querySelectorAll("li").forEach(other => other.setAttribute("data-check", other === this ? 1 : 0));
+        hero_search();
+    });
+});
+
+document.querySelectorAll(".tier_fold").forEach(tr => {
+    tr.addEventListener("click", () => tr.classList.toggle("open"));
 });
 
 document.querySelectorAll(".tab_container > li").forEach(li => {

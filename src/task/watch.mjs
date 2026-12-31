@@ -7,6 +7,7 @@ import { HeroList } from './heroList.mjs';
 //import { jsFunc } from './js.mjs';
 import { imgFunc } from './image.mjs';
 import { cssSass } from './sass.mjs';
+import { createPages } from './pages.mjs';
 
 import { srcBase, srcPath, distBase } from './_config.mjs';
 
@@ -41,6 +42,7 @@ const createWatchFiles = (kf) => {
         gulp.watch(srcPath.img, gulp.series(imgFunc, browserSyncReload))
         gulp.watch(srcPath.hero, gulp.series(heroContents.createAll.bind(heroContents), browserSyncReload))
         gulp.watch(srcPath.herolist, gulp.series(heroList.createFunc(), browserSyncReload))
+        gulp.watch(srcPath.page, gulp.series(createPages, browserSyncReload))
         //gulp.watch(srcPath.js, gulp.series(jsFunc, browserSyncReload))
     }
 }

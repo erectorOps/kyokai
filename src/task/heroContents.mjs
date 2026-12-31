@@ -14,6 +14,7 @@ import { srcBase, srcPath, distPath } from './_config.mjs';
 import { ScaleCheck } from './hero/_scaleCheck.mjs';
 import log from 'fancy-log';
 import { MpGantt } from './hero/_mpGantt.mjs';
+import { addIndex, foldReview } from './hero/_outline.mjs';
 
 
 const paramNameList = ["hp","atk","matk", "def", "mdef", "atk_crit", "matk_crit", "hit", "block", "end_hp_recovery", "end_mp_recovery", "dmg_suck_hp", "healing_power", "mp_recovery", "mp_cost_down"];
@@ -433,9 +434,10 @@ export class HeroContents {
         return;
       }
 
-      json.review = await this.readReview(id);
+      const review = await this.readReview(id);
+      json.review = review && foldReview(review);
 
-      const html = renderFunc({json: json});
+      const html = addIndex(renderFunc({json: json}));
 
       const minifiedHtml = minify(html, {
         collapseWhitespace: true,

@@ -5,7 +5,10 @@ import rename from 'gulp-rename'; //ファイル出力時にファイル名を�
 import { minify } from 'html-minifier';
 import through2 from 'through2';
 
+import fs from 'fs';
+
 import { getAtkSpeed, getPosition } from './hero/_util.mjs';
+import { CONTENTS, reviewRanks } from './hero/_outline.mjs';
 import { srcBase, srcPath, distBase, def, sk_buttons, ub_buttons } from './_config.mjs';
 import { PreSkillCategorize } from './preSkillCategorize.mjs';
 import log from 'fancy-log';
@@ -49,7 +52,8 @@ export class HeroList {
                 heros: [],
                 def: def,
                 sk_buttons: sk_buttons,
-                ub_buttons: ub_buttons
+                ub_buttons: ub_buttons,
+                contents: CONTENTS
             };
             
             for(const hero of heroList) {
@@ -104,7 +108,8 @@ export class HeroList {
                     ub_type: categorize[id] ? categorize[id].ub_type : "",
                     sk_type: categorize[id] ? categorize[id].sk_type : "",
                   //  sk_type: gachaTypeEntity?.['@_sk_type'] ?? "",
-                    rank: gachaTypeEntity?.review?.['@_rank'] ?? "未",
+                    // 寸評(src/review/<id>.html)に書いてある、コンテンツごとのランク
+                    ranks: fs.existsSync(`${srcBase}/review/${id}.html`) ? reviewRanks(fs.readFileSync(`${srcBase}/review/${id}.html`, "utf-8")) : [],
                     // 3つめのパッシブがあれば覚醒済み(SSRの覚醒解放分と、最初から覚醒相当のBBR)
                     awake: hero['@_passive_skill3'] && hero['@_passive_skill3'] !== "0" ? "1" : "0",
                 };

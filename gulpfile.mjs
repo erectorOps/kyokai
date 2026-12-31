@@ -7,6 +7,7 @@ import { jsFunc } from './src/task/js.mjs';
 import { Watch } from './src/task/watch.mjs'
 import { HeroList } from './src/task/heroList.mjs';
 import { HeroContents } from './src/task/heroContents.mjs';
+import { createPages } from './src/task/pages.mjs';
 import { KFData } from './src/task/_kfdata.mjs';
 import { PreSkillCategorize } from './src/task/preSkillCategorize.mjs';
 //import { clean } from './src/task/clean.mjs'
@@ -72,11 +73,11 @@ export const list = gulp.series(
 
 export default gulp.series(
   // clean,
-  gulp.parallel(cssSass, heroContents.createAll.bind(heroContents), heroList.createFunc(), imgFunc, copy404Html),
+  gulp.parallel(cssSass, heroContents.createAll.bind(heroContents), heroList.createFunc(), createPages, imgFunc, copy404Html),
   gulp.parallel(watcher.createFuncs())
 )
  
 export const build = gulp.series(
   // clean,
-  gulp.parallel(cssSass, heroContents.createAll.bind(heroContents), heroList.createFunc(), imgFunc, copy404Html)
+  gulp.parallel(cssSass, heroContents.createAll.bind(heroContents), heroList.createFunc(), createPages, imgFunc, copy404Html)
 );

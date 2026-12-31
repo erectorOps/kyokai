@@ -10,6 +10,8 @@ export const srcPath = {
     'herolist': [
         srcBase + '/_inc/_order_by_range.ejs', 
         srcBase + '/_inc/_list.ejs', 
+        srcBase + '/_inc/_order_by_tier.ejs', 
+        srcBase + '/review/*.html',
         srcBase + '/_inc/_head.ejs', 
         srcBase + '/index.ejs'
     ],
@@ -19,6 +21,7 @@ export const srcPath = {
         srcBase + '/review/*.html',
         srcBase + '/_inc/_head.ejs'
     ],
+    'page': srcBase + '/page/*.ejs',
     '_ejs': '!' + srcBase + '/_inc/**/*.ejs',
 };
 
