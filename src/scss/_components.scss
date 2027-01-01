@@ -813,6 +813,19 @@ summary {
     }
 }
 
+/* 武器とアクセのアイコン */
+.review-gear {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    margin: 4px 0;
+
+    img {
+        width: 32px;
+        height: 32px;
+    }
+}
+
 .review-note {
     font-size: 1.1rem;
     line-height: 1.7rem;
