@@ -53,12 +53,13 @@ export const foldReview = (review) => sections(review).map(part => {
     return `<details class="review"><summary><span class="review-title">${title}</span><span class="review-ranks">${ranks}</span>${lead}</summary>${body}</details>`;
 }).join('');
 
-/** 大見出しに印を付け、そこへ飛ぶ索引を最初の見出しの下に入れる */
+/** 大見出しに印を付け、そこへ飛ぶ索引を最初の見出しの下に入れる。data-indexは索引に出す名前で、空なら索引に載せない(前の見出しにまとめる) */
 export const addIndex = (html) => {
     const links = [];
-    const marked = html.replace(/<h3 class="s-header--3">([\s\S]*?)<\/h3>/g, (_, title) => {
+    const marked = html.replace(/<h3 class="s-header--3"(?: data-index="(.*?)")?>([\s\S]*?)<\/h3>/g, (_, name, title) => {
+        if (name === '') return `<h3 class="s-header--3">${title}</h3>`;
         const id = `sec${links.length + 1}`;
-        links.push(`<a href="#${id}">${title.replace(/<rt>.*?<\/rt>|<[^>]+>/g, '').replace(/^.*の(?=強み・弱み$)/, '').trim()}</a>`);
+        links.push(`<a href="#${id}">${(name ?? title).replace(/<rt>.*?<\/rt>|<[^>]+>/g, '').replace(/^.*の(?=強み・弱み$)/, '').trim()}</a>`);
         return `<h3 class="s-header--3" id="${id}">${title}</h3>`;
     });
     return marked.replace(/<\/h2>/, `</h2><nav class="page-index" aria-label="目次">${links.join('')}</nav>`);

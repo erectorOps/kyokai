@@ -6,6 +6,7 @@ const hitCountText = (skill) => "【ヒット数】" + skill.hit_counts.join(" /
 <div id="wrapper" class="style-wrapper">
   <h2 class="s-header--2"><%- page['name'] %>の性能</h2>
   <a class="simulator-button" href="https://kyokai-sim.erectorops.workers.dev/?hero=<%= page.id %>">シミュレーターで試す</a>
+  <h3 class="s-header--3">ステータス</h3>
   <table class="s-table">
         <tbody>
             <tr>
@@ -37,6 +38,150 @@ const hitCountText = (skill) => "【ヒット数】" + skill.hit_counts.join(" /
             </tbody>
         </tbody>
     </table>
+
+    <h3 class="s-header--3" data-index="奥義・スキル">奥義</h3>
+    <% if (page.awaking) { %>
+      <table class="s-table">
+        <tbody>
+          <tr><th width="100%" colspan="2"><div class="s-name"><img class="s-icon" alt="<%= plain(page.awake_ubskills[0].name) %>" src="../img/<%= page.awake_ubskills[page.awake_ubskills.length-1].icon %>.png"><%- page.awake_ubskills[0].name %></div></th></tr>
+          <% if (page.awake_ubskills[page.awake_ubskills.length-1].hit_counts.length) { %>
+          <tr><td class="center" colspan="2"><%- hitCountText(page.awake_ubskills[page.awake_ubskills.length-1]) %></td></tr>
+          <% } %>
+          <% for (let i = page.awake_ubskills.length - 1; i >= 0; i--) { %>
+          <tr><th width="20%">Lv.<%= i+1 %></th><td class="center"><%- page.awake_ubskills[i].text %></td></tr>
+          <% } %>
+        </tbody>
+      </table>  
+      <details>
+        <summary>覚醒前の奥義はこちら</summary>
+        <h4 class="s-header--4">覚醒前</h4>
+    <% } %>
+    <table class="s-table">
+      <tbody>
+        <tr><th width="100%" colspan="2"><div class="s-name"><img class="s-icon" alt="<%= plain(page.ubskills[0].name) %>" src="../img/<%= page.ubskills[page.ubskills.length-1].icon %>.png"><%- page.ubskills[0].name %></div></th></tr>
+        <% if (page.ubskills[page.ubskills.length-1].hit_counts.length) { %>
+        <tr><td class="center" colspan="2"><%- hitCountText(page.ubskills[page.ubskills.length-1]) %></td></tr>
+        <% } %>
+        <% for (let i = page.ubskills.length - 1; i >= 0; i--) { %>
+        <tr><th width="20%">Lv.<%= i+1 %></th><td class="center"><%- page.ubskills[i].text %></td></tr>
+        <% } %>
+      </tbody>
+    </table>
+    <% if (page.awaking) { %>
+    </details>
+    <% } %>
+
+    <h3 class="s-header--3" data-index="">スキル</h3>
+    <% if (page.awaking) { %>
+      <table class="s-table">
+        <tbody>
+          <tr><th width="100%"><div class="s-name"><img class="s-icon" alt="<%= plain(page.atkskill.name) %>" src="../img/<%= page.atkskill.icon %>.png"><%= page.atkskill.name %></div></th></tr>
+          <tr><td class="center">【硬直時間】<%= page.atkskill.time2 %>s<br>【硬直時間(クリティカル)】<%= page.atkskill.crit_time2 %>s<% if (page.atkskill.no_damage) { %><div>※この通常攻撃ではダメージが発生しません</div><% } %></td></tr>
+          <tr><th><div class="s-name"><img class="s-icon" alt="<%= plain(page.awake_skill1.name) %>" src="../img/<%= page.awake_skill1.icon %>.png"><%- page.awake_skill1.name %></div></th></tr>
+          <tr><td class="center"><div class="s-name">【硬直時間】<%=page.awake_skill1.time2 %>s</div><% if (page.awake_skill1.hit_counts.length) { %><div><%- hitCountText(page.awake_skill1) %></div><% } %><%- page.awake_skill1.text %></td></tr>
+          <tr><th><div class="s-name"><img class="s-icon" alt="<%= plain(page.skill2.name) %>" src="../img/<%= page.awake_skill2.icon %>.png"><%- page.skill2.name %></div></th></tr>
+          <tr><td class="center"><div>【硬直時間】<%=page.awake_skill2.time2 %>s</div><% if (page.awake_skill2.hit_counts.length) { %><div><%- hitCountText(page.awake_skill2) %></div><% } %><%- page.awake_skill2.text %></td></tr>
+        </tbody>
+      </table>
+      <details>
+        <summary>覚醒前のスキルはこちら</summary>
+        <h4 class="s-header--4">覚醒前</h4>
+    <% } %>
+      <table class="s-table">
+        <tbody>
+          <tr><th width="100%"><div class="s-name"><img class="s-icon" alt="<%= plain(page.atkskill.name) %>" src="../img/<%= page.atkskill.icon %>.png"><%= page.atkskill.name %></div></th></tr>
+          <tr><td class="center">【硬直時間】<%= page.atkskill.time2 %>s
+            <% if (page.atkskill.time_error_msg) { %>
+              <span class="time_error_msg">※<%= page.atkskill.time_error_msg %></span>
+            <% } %>
+            <br>【硬直時間(クリティカル)】<%= page.atkskill.crit_time2 %>s
+            <% if (page.atkskill.crit_error_msg) { %>
+              <span class="time_error_msg">※<%= page.atkskill.crit_error_msg %></span>
+            <% } %>
+            <% if (page.atkskill.no_damage) { %><div>※この通常攻撃ではダメージが発生しません</div><% } %>
+          </td></tr>
+          <tr><th><div class="s-name"><img class="s-icon" alt="<%= plain(page.skill1.name) %>" src="../img/<%= page.skill1.icon %>.png"><%- page.skill1.name %></div></th></tr>
+          <tr><td class="center"><div>【硬直時間】<%=page.skill1.time2 %>s
+          <% if (page.skill1.time_error_msg) { %>
+            <span class="time_error_msg">※<%= page.skill1.time_error_msg %></span>
+          <% } %>
+          </div><% if (page.skill1.hit_counts.length) { %><div><%- hitCountText(page.skill1) %></div><% } %><%- page.skill1.text %></td></tr>
+          <tr><th><div class="s-name"><img class="s-icon" alt="<%= plain(page.skill2.name) %>" src="../img/<%= page.skill2.icon %>.png"><%- page.skill2.name %></div></th></tr>
+          <tr><td class="center"><div>【硬直時間】<%=page.skill2.time2 %>s
+          <% if (page.skill2.time_error_msg) { %>
+            <span class="time_error_msg">※<%= page.skill2.time_error_msg %></span>
+          <% } %>
+          </div><% if (page.skill2.hit_counts.length) { %><div><%- hitCountText(page.skill2) %></div><% } %><%- page.skill2.text %></td></tr>
+        </tbody>
+      </table>
+    <% if (page.awaking) { %>
+    </details>
+    <% } %>
+    <h4 class="s-header--4">補足</h4>
+    <p class="s-paragraph">パッシブ等の行動速度UPを考慮していない行動速度0%のときの硬直時間です。</p>
+
+    <h3 class="s-header--3" data-index="">パッシブ</h3>
+    <% if (!page.awaking && page.passive3) { %>
+    <table class="s-table">
+      <tbody>
+          <tr><th width="100%"><div class="s-name"><img class="s-icon" alt="<%= plain(page.passive3.name) %>" src="../img/<%= page.passive3.icon %>.png"><%- page.passive3.name %></div></th></tr>
+          <tr><td class="center"><%- page.passive3.text %></td></tr>
+      </tbody>
+    </table>    
+    <% } %>
+    <h4 class="s-header--4">奥義レベル3で開放</h4>
+    <table class="s-table">
+      <tbody>
+        <tr><th width="100%"><div class="s-name"><img class="s-icon" alt="<%= plain(page.passive1.name) %>" src="../img/<%= page.passive1.icon %>.png"><%- page.passive1.name %></div></th></tr>
+        <tr><td class="center"><%- page.passive1.text %></td></tr>
+      </tbody>
+    </table>
+    <h4 class="s-header--4">奥義レベル5で開放</h4>
+    <table class="s-table">
+      <tbody>
+        <tr><th width="100%"><div class="s-name"><img class="s-icon" alt="<%= plain(page.passive2.name) %>" src="../img/<%= page.passive2.icon %>.png"><%- page.passive2.name %></div></th></tr>
+        <tr><td class="center"><%- page.passive2.text %></td></tr>
+      </tbody>
+    </table>
+    <% if (page.awaking) { %>
+    <h4 class="s-header--4">覚醒で開放</h4>
+    <table class="s-table">
+      <tbody>
+          <tr><th width="100%"><div class="s-name"><img class="s-icon" alt="<%= plain(page.passive3.name) %>" src="../img/<%= page.passive3.icon %>.png"><%- page.passive3.name %></div></th></tr>
+          <tr><td class="center"><%- page.passive3.text %></td></tr>
+      </tbody>
+    </table>    
+    <% } %>
+
+
+    <% if (page.weapon) { %>
+
+    <h3 class="s-header--3" data-index="">専用武器</h3>
+    <table class="s-table">
+    <% const statistics_len = page.weapon.statistics.length; %>
+      <tbody>
+        <tr><th width="100%" colspan="<%= statistics_len %>"><div class="s-name"><img class="s-icon" alt="<%= plain(page.weapon.name) %>" src="../img/<%= page.weapon.icon %>.png"><%- page.weapon.name %> (Lv.<%= page.weapon.level %>)</div></th></tr>
+        <tr><td class="center" colspan="<%= statistics_len %>"><%- page.weapon.description %></td></tr>
+        <tr>
+        <% 
+          const statistics_split_width = (100 / statistics_len).toFixed(2) + "%";
+          for (let i = 0; i < statistics_len; i++) {
+        %>
+          <th width="<%= statistics_split_width %>"><%= page.weapon.statistics[i] %></th>
+        <% } %>
+        </tr>
+        <tr>
+        <% 
+          for (let i = 0; i < statistics_len; i++) { %>
+          <td class="center"><%= page.weapon.statistics_values[i] %></td>
+        <% } %>
+        </tr>
+        <tr><th width="100%" colspan="<%= statistics_len %>"><div class="s-name">武器スキル：<%- page.weapon.skill.name %></div></th></tr>
+        <tr><td class="center" colspan="<%= statistics_len %>"><%- page.weapon.skill.text %></td></tr>
+      </tbody>
+    </table>
+    
+    <% } %>
 
     <% if (page.review) { %>
     <h3 class="s-header--3">寸評</h3>
@@ -168,149 +313,6 @@ const hitCountText = (skill) => "【ヒット数】" + skill.hit_counts.join(" /
       手動操作で奥義ボタンを押すと硬直をキャンセルして即座に発動できます。<br>
       ※キャラクターの行動速度が遅い場合、硬直解除まで2秒程度かかることもあります。
     </p>
-    <h3 class="s-header--3">奥義</h3>
-    <% if (page.awaking) { %>
-      <table class="s-table">
-        <tbody>
-          <tr><th width="100%" colspan="2"><div class="s-name"><img class="s-icon" alt="<%= plain(page.awake_ubskills[0].name) %>" src="../img/<%= page.awake_ubskills[page.awake_ubskills.length-1].icon %>.png"><%- page.awake_ubskills[0].name %></div></th></tr>
-          <% if (page.awake_ubskills[page.awake_ubskills.length-1].hit_counts.length) { %>
-          <tr><td class="center" colspan="2"><%- hitCountText(page.awake_ubskills[page.awake_ubskills.length-1]) %></td></tr>
-          <% } %>
-          <% for (let i = page.awake_ubskills.length - 1; i >= 0; i--) { %>
-          <tr><th width="20%">Lv.<%= i+1 %></th><td class="center"><%- page.awake_ubskills[i].text %></td></tr>
-          <% } %>
-        </tbody>
-      </table>  
-      <details>
-        <summary>覚醒前の奥義はこちら</summary>
-        <h4 class="s-header--4">覚醒前</h4>
-    <% } %>
-    <table class="s-table">
-      <tbody>
-        <tr><th width="100%" colspan="2"><div class="s-name"><img class="s-icon" alt="<%= plain(page.ubskills[0].name) %>" src="../img/<%= page.ubskills[page.ubskills.length-1].icon %>.png"><%- page.ubskills[0].name %></div></th></tr>
-        <% if (page.ubskills[page.ubskills.length-1].hit_counts.length) { %>
-        <tr><td class="center" colspan="2"><%- hitCountText(page.ubskills[page.ubskills.length-1]) %></td></tr>
-        <% } %>
-        <% for (let i = page.ubskills.length - 1; i >= 0; i--) { %>
-        <tr><th width="20%">Lv.<%= i+1 %></th><td class="center"><%- page.ubskills[i].text %></td></tr>
-        <% } %>
-      </tbody>
-    </table>
-    <% if (page.awaking) { %>
-    </details>
-    <% } %>
-
-    <h3 class="s-header--3">スキル</h3>
-    <% if (page.awaking) { %>
-      <table class="s-table">
-        <tbody>
-          <tr><th width="100%"><div class="s-name"><img class="s-icon" alt="<%= plain(page.atkskill.name) %>" src="../img/<%= page.atkskill.icon %>.png"><%= page.atkskill.name %></div></th></tr>
-          <tr><td class="center">【硬直時間】<%= page.atkskill.time2 %>s<br>【硬直時間(クリティカル)】<%= page.atkskill.crit_time2 %>s<% if (page.atkskill.no_damage) { %><div>※この通常攻撃ではダメージが発生しません</div><% } %></td></tr>
-          <tr><th><div class="s-name"><img class="s-icon" alt="<%= plain(page.awake_skill1.name) %>" src="../img/<%= page.awake_skill1.icon %>.png"><%- page.awake_skill1.name %></div></th></tr>
-          <tr><td class="center"><div class="s-name">【硬直時間】<%=page.awake_skill1.time2 %>s</div><% if (page.awake_skill1.hit_counts.length) { %><div><%- hitCountText(page.awake_skill1) %></div><% } %><%- page.awake_skill1.text %></td></tr>
-          <tr><th><div class="s-name"><img class="s-icon" alt="<%= plain(page.skill2.name) %>" src="../img/<%= page.awake_skill2.icon %>.png"><%- page.skill2.name %></div></th></tr>
-          <tr><td class="center"><div>【硬直時間】<%=page.awake_skill2.time2 %>s</div><% if (page.awake_skill2.hit_counts.length) { %><div><%- hitCountText(page.awake_skill2) %></div><% } %><%- page.awake_skill2.text %></td></tr>
-        </tbody>
-      </table>
-      <details>
-        <summary>覚醒前のスキルはこちら</summary>
-        <h4 class="s-header--4">覚醒前</h4>
-    <% } %>
-      <table class="s-table">
-        <tbody>
-          <tr><th width="100%"><div class="s-name"><img class="s-icon" alt="<%= plain(page.atkskill.name) %>" src="../img/<%= page.atkskill.icon %>.png"><%= page.atkskill.name %></div></th></tr>
-          <tr><td class="center">【硬直時間】<%= page.atkskill.time2 %>s
-            <% if (page.atkskill.time_error_msg) { %>
-              <span class="time_error_msg">※<%= page.atkskill.time_error_msg %></span>
-            <% } %>
-            <br>【硬直時間(クリティカル)】<%= page.atkskill.crit_time2 %>s
-            <% if (page.atkskill.crit_error_msg) { %>
-              <span class="time_error_msg">※<%= page.atkskill.crit_error_msg %></span>
-            <% } %>
-            <% if (page.atkskill.no_damage) { %><div>※この通常攻撃ではダメージが発生しません</div><% } %>
-          </td></tr>
-          <tr><th><div class="s-name"><img class="s-icon" alt="<%= plain(page.skill1.name) %>" src="../img/<%= page.skill1.icon %>.png"><%- page.skill1.name %></div></th></tr>
-          <tr><td class="center"><div>【硬直時間】<%=page.skill1.time2 %>s
-          <% if (page.skill1.time_error_msg) { %>
-            <span class="time_error_msg">※<%= page.skill1.time_error_msg %></span>
-          <% } %>
-          </div><% if (page.skill1.hit_counts.length) { %><div><%- hitCountText(page.skill1) %></div><% } %><%- page.skill1.text %></td></tr>
-          <tr><th><div class="s-name"><img class="s-icon" alt="<%= plain(page.skill2.name) %>" src="../img/<%= page.skill2.icon %>.png"><%- page.skill2.name %></div></th></tr>
-          <tr><td class="center"><div>【硬直時間】<%=page.skill2.time2 %>s
-          <% if (page.skill2.time_error_msg) { %>
-            <span class="time_error_msg">※<%= page.skill2.time_error_msg %></span>
-          <% } %>
-          </div><% if (page.skill2.hit_counts.length) { %><div><%- hitCountText(page.skill2) %></div><% } %><%- page.skill2.text %></td></tr>
-        </tbody>
-      </table>
-    <% if (page.awaking) { %>
-    </details>
-    <% } %>
-    <h4 class="s-header--4">補足</h4>
-    <p class="s-paragraph">パッシブ等の行動速度UPを考慮していない行動速度0%のときの硬直時間です。</p>
-
-    <h3 class="s-header--3">パッシブ</h3>
-    <% if (!page.awaking && page.passive3) { %>
-    <table class="s-table">
-      <tbody>
-          <tr><th width="100%"><div class="s-name"><img class="s-icon" alt="<%= plain(page.passive3.name) %>" src="../img/<%= page.passive3.icon %>.png"><%- page.passive3.name %></div></th></tr>
-          <tr><td class="center"><%- page.passive3.text %></td></tr>
-      </tbody>
-    </table>    
-    <% } %>
-    <h4 class="s-header--4">奥義レベル3で開放</h4>
-    <table class="s-table">
-      <tbody>
-        <tr><th width="100%"><div class="s-name"><img class="s-icon" alt="<%= plain(page.passive1.name) %>" src="../img/<%= page.passive1.icon %>.png"><%- page.passive1.name %></div></th></tr>
-        <tr><td class="center"><%- page.passive1.text %></td></tr>
-      </tbody>
-    </table>
-    <h4 class="s-header--4">奥義レベル5で開放</h4>
-    <table class="s-table">
-      <tbody>
-        <tr><th width="100%"><div class="s-name"><img class="s-icon" alt="<%= plain(page.passive2.name) %>" src="../img/<%= page.passive2.icon %>.png"><%- page.passive2.name %></div></th></tr>
-        <tr><td class="center"><%- page.passive2.text %></td></tr>
-      </tbody>
-    </table>
-    <% if (page.awaking) { %>
-    <h4 class="s-header--4">覚醒で開放</h4>
-    <table class="s-table">
-      <tbody>
-          <tr><th width="100%"><div class="s-name"><img class="s-icon" alt="<%= plain(page.passive3.name) %>" src="../img/<%= page.passive3.icon %>.png"><%- page.passive3.name %></div></th></tr>
-          <tr><td class="center"><%- page.passive3.text %></td></tr>
-      </tbody>
-    </table>    
-    <% } %>
-
-
-    <% if (page.weapon) { %>
-
-    <h3 class="s-header--3">専用武器</h3>
-    <table class="s-table">
-    <% const statistics_len = page.weapon.statistics.length; %>
-      <tbody>
-        <tr><th width="100%" colspan="<%= statistics_len %>"><div class="s-name"><img class="s-icon" alt="<%= plain(page.weapon.name) %>" src="../img/<%= page.weapon.icon %>.png"><%- page.weapon.name %> (Lv.<%= page.weapon.level %>)</div></th></tr>
-        <tr><td class="center" colspan="<%= statistics_len %>"><%- page.weapon.description %></td></tr>
-        <tr>
-        <% 
-          const statistics_split_width = (100 / statistics_len).toFixed(2) + "%";
-          for (let i = 0; i < statistics_len; i++) {
-        %>
-          <th width="<%= statistics_split_width %>"><%= page.weapon.statistics[i] %></th>
-        <% } %>
-        </tr>
-        <tr>
-        <% 
-          for (let i = 0; i < statistics_len; i++) { %>
-          <td class="center"><%= page.weapon.statistics_values[i] %></td>
-        <% } %>
-        </tr>
-        <tr><th width="100%" colspan="<%= statistics_len %>"><div class="s-name">武器スキル：<%- page.weapon.skill.name %></div></th></tr>
-        <tr><td class="center" colspan="<%= statistics_len %>"><%- page.weapon.skill.text %></td></tr>
-      </tbody>
-    </table>
-    
-    <% } %>
 
     <h3 class="s-header--3">絆ボーナス</h3>
     <table class="s-table">
