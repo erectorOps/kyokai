@@ -9,6 +9,7 @@ import { imgFunc } from './image.mjs';
 import { cssSass } from './sass.mjs';
 import { createPages } from './pages.mjs';
 
+import { simulatorLinks, startSimulator } from './simulator.mjs';
 import { srcBase, srcPath, distBase } from './_config.mjs';
 
 /* リロード */
@@ -18,7 +19,8 @@ const browserSyncReload = (done) => {
 }
 
 const browserSyncOption = {
-    server: distBase
+    server: distBase,
+    rewriteRules: [simulatorLinks]
   }
   
 const browserSyncFunc = (startPath) => {
@@ -26,7 +28,7 @@ const browserSyncFunc = (startPath) => {
         ...browserSyncOption,
         startPath: startPath || "/"
     };
-    browserSync.init(options);
+    browserSync.init(options, (_, sync) => startSimulator(sync.options.get('port')));
 }
 
 /* ローカルサーバー立ち上げ */
