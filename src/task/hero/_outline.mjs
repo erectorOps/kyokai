@@ -38,6 +38,15 @@ export const reviewRanks = (review) => sections(review).flatMap(part => {
 export const bestRanks = (review) => reviewRanks(review).filter(r => !r.sub && ORDER.indexOf(r.rank) < ORDER.indexOf('C'))
     .sort((x, y) => ORDER.indexOf(x.rank) - ORDER.indexOf(y.rank)).slice(0, 3).map(r => `${r.label ?? r.name}${r.rank}`).join('・');
 
+const REVIEW_KINDS = new Map([
+    ['同盟戦', 'guild'],
+    ['闘技場', 'arena'],
+    ['競撃戦・異策戦', 'limit'],
+    ['救援戦', 'raid'],
+    ['討伐戦', 'hunt'],
+    ['深淵の地下神殿EX', 'dungeon'],
+]);
+
 /** 寸評(src/review/<id>.html)を、項目ごとに折りたたむ。閉じていても、ランクと一言は見える */
 export const foldReview = (review) => sections(review).map(part => {
     const title = titleOf(part);
@@ -50,7 +59,8 @@ export const foldReview = (review) => sections(review).map(part => {
         lead = `<span class="review-point">${text}</span>`;
         return '';
     });
-    return `<details class="review"><summary><span class="review-title">${title}</span><span class="review-ranks">${ranks}</span>${lead}</summary>${body}</details>`;
+    const kind = REVIEW_KINDS.get(title);
+    return `<details class="review${kind ? ` review--${kind}` : ''}"><summary><span class="review-title">${title}</span><span class="review-ranks">${ranks}</span>${lead}</summary><div class="review-body">${body}</div></details>`;
 }).join('');
 
 /** 大見出しに印を付け、そこへ飛ぶ索引を最初の見出しの下に入れる。data-indexは索引に出す名前で、空なら索引に載せない(前の見出しにまとめる) */

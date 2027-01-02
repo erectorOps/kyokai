@@ -32,7 +32,7 @@ $attrs: (0: #d8589f, 1: #2f9e55, 2: #2f7fd6, 3: #dd4b3e, 4: #c08a12, 5: #8a5bd0)
     background-color: var(--attr-tint);
 }
 
-/* 主砲の攻撃が物理か魔法か。物理は黒地、魔法は白地 */
+/* メインアタッカーの攻撃が物理か魔法か。物理は黒地、魔法は白地 */
 .atk-type {
     display: inline-block;
     margin: 0 8px;
@@ -741,10 +741,17 @@ summary {
     }
 }
 
-/* 札は同じ長さで見分けにくいので、コンテンツの系統で色を分ける */
+/* 一覧の札と寸評で、コンテンツの系統と色をそろえる */
 @each $kind, $color in (guild: #7a5a2e, arena: #3f6489, limit: #a04444, raid: #3d7350, hunt: #75528f, dungeon: #5a5a5a) {
     .tag-#{$kind} {
         background-color: $color;
+    }
+
+    .review.review--#{$kind} {
+        --review-accent: #{$color};
+        --review-tint: #{color.mix($color, #fff, 10%)};
+        --review-band: #{color.mix($color, #fff, 22%)};
+        --review-ground: #{color.mix($color, #fff, 4%)};
     }
 }
 
@@ -801,31 +808,59 @@ summary {
 
 /* Review */
 .review {
+    --review-accent: #5a5a5a;
+    --review-tint: #f7f2f0;
+    --review-band: #e1decc;
+    --review-ground: #fff;
+
     min-height: 0;
     max-height: none;
     margin-bottom: 8px;
+    border-inline-start: 3px solid var(--review-accent);
     overflow: visible;
     word-break: normal;
     box-shadow: none;
     cursor: auto;
     scroll-margin-top: 45px;
 
+    &[open] {
+        margin-bottom: 16px;
+    }
+
     > summary {
         display: flex;
         flex-wrap: wrap;
         align-items: center;
         gap: 4px 12px;
+        margin-block: 0;
         padding-right: 40px !important;
         text-align: left;
         color: #313131;
-        background-color: #f7f2f0;
+        background-color: var(--review-tint);
         cursor: pointer;
     }
 }
 
 .review-title {
+    padding: 2px 8px;
+    border-radius: 3px;
     font-size: 1.4rem;
     font-weight: bold;
+    color: #fff;
+    background-color: var(--review-accent);
+}
+
+.review-body {
+    padding: 10px 8px 1px;
+    background-color: var(--review-ground);
+
+    .s-table th {
+        background-color: var(--review-band);
+    }
+
+    .s-table td {
+        background-color: #fff;
+    }
 }
 
 .review-ranks {
@@ -861,7 +896,8 @@ summary {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 10px 4px;
-    // 長い衣装名でも、スマホの幅で表をはみ出させない
+    // 名前の途中では折り返さない。長い衣装名だけは、スマホの幅をはみ出させない
+    word-break: auto-phrase;
     overflow-wrap: anywhere;
 
     @include s.media(sp) {
@@ -893,6 +929,68 @@ summary {
     }
 }
 
+/* 編成例。見出しの行と、キャラの並び */
+.review-party {
+    margin-bottom: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #d1d8e2;
+
+    > p {
+        position: relative;
+        margin-bottom: 10px;
+        font-size: 1.2rem;
+        line-height: 2.2rem;
+        color: #313131;
+    }
+
+    > p > b {
+        font-size: 1.4rem;
+    }
+
+    .sim-link {
+        margin-left: 2px;
+    }
+}
+
+/* 救援戦の、メイン・サブ・支援役の小見出しと評価 */
+.review-role {
+    margin-bottom: 10px;
+    padding: 6px 10px 5px;
+    border-left: 4px solid var(--review-accent);
+    font-size: 1.4rem;
+    line-height: 2rem;
+    font-weight: bold;
+    color: #313131;
+    background-color: var(--review-band);
+}
+
+.review-facts {
+    margin-bottom: 10px;
+    line-height: 2.2rem;
+
+    > div {
+        display: flex;
+        position: relative;
+        margin-bottom: 6px;
+    }
+
+    dt {
+        flex-shrink: 0;
+        margin-right: 8px;
+        color: #313131;
+    }
+
+    dd {
+        margin-right: 20px;
+        font-weight: bold;
+        word-break: auto-phrase;
+    }
+
+    a {
+        font-weight: normal;
+    }
+}
+
 /* 武器とアクセのアイコン。2つ並べて、キャラのアイコン(45px)とほぼ同じ幅にする */
 .review-gear {
     display: flex;
@@ -912,13 +1010,13 @@ summary {
     margin-bottom: 20px;
 }
 
-/* 押すかマウスを載せると説明が出る言葉。説明は画面の端で切れないように、言葉ではなく見出しのセルの中央に出す */
+/* 押すかマウスを載せると説明が出る言葉。説明は画面の端で切れないように、言葉ではなく見出しのセルの中央(表の外では、行の左端)に出す */
 .review th {
     position: relative;
 }
 
 .noted {
-    text-decoration: underline dashed;
+    text-decoration: underline dashed #7c8898 1px;
     text-underline-offset: 3px;
     cursor: help;
 
@@ -938,6 +1036,11 @@ summary {
         background-color: #313131;
         border-radius: 3px;
         transform: translateX(-50%);
+    }
+
+    :is(.review-party, .review-facts) &::after {
+        left: 0;
+        transform: none;
     }
 }
 
