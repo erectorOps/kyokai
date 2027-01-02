@@ -5,7 +5,7 @@ const sections = (review) => review.split(/(?=<h4 class="s-header--4">)/).filter
 const titleOf = (part) => part.match(/^<h4 class="s-header--4">(.*?)<\/h4>/)?.[1];
 const RANK_TABLE = /<table class="s-table rank-table">([\s\S]*?)<\/table>/;
 
-/** ランクの表の中身。役割は、アタッカーとサポートのどちらとしての評価か。名前は、1つだけなら見出しと、救援戦なら役割と重なるので空にする */
+/** ランクの表の中身。役割は、アタッカー、サブ(救援戦のサブアタッカー)、サポートのどれとしての評価か。名前は、1つだけなら見出しと、救援戦なら役割と重なるので空にする */
 const ranksOf = (table) => {
     const names = [...table.matchAll(/<th[^>]*>(.*?)<\/th>/g)].map(m => m[1].replace('の評価', ''));
     const cells = [...table.matchAll(/<td class="(rank-[a-z])" data-role="(.*?)"><span class="rank">(.*?)<\/span>/g)];
@@ -27,9 +27,9 @@ export const CONTENTS = [
 ];
 const ORDER = ['S+', 'S', 'A', 'B', 'C', 'D', 'E'];
 
-/** コンテンツごとのランク。救援戦はアタッカーとサポートの2つがあるので、低い方にsubを付ける */
+/** コンテンツごとのランク。救援戦は、アタッカーとサポートの2つがあるキャラもいるので、低い方にsubを付ける。一覧では、サブアタッカーもアタッカーとして扱う */
 export const reviewRanks = (review) => sections(review).flatMap(part => {
-    const ranks = ranksOf(part.match(RANK_TABLE)?.[1] ?? '').map(({ name, ...rest }) => ({ ...CONTENTS.find(c => c.name === (name || titleOf(part))), ...rest }));
+    const ranks = ranksOf(part.match(RANK_TABLE)?.[1] ?? '').map(({ name, role, ...rest }) => ({ ...CONTENTS.find(c => c.name === (name || titleOf(part))), ...rest, role: role === 'サブ' ? 'アタッカー' : role }));
     const best = (r) => ranks.filter(x => x.tag === r.tag).sort((x, y) => ORDER.indexOf(x.rank) - ORDER.indexOf(y.rank))[0];
     return ranks.map(r => ({ ...r, sub: best(r) !== r }));
 });

@@ -1,5 +1,54 @@
 // _components.scss
 @use "settings" as s;
+@use "sass:color";
+
+/* 属性の色。番号と色は模擬戦シミュレーターと同じ(想、風、水、火、聖、魔) */
+$attrs: (0: #d8589f, 1: #2f9e55, 2: #2f7fd6, 3: #dd4b3e, 4: #c08a12, 5: #8a5bd0);
+
+@each $i, $c in $attrs {
+    .attr-#{$i} {
+        --attr: #{$c};
+        --attr-tint: #{color.mix($c, #fff, 22%)};
+    }
+}
+
+/* ボスの属性で色分けした見出し。文字が読めるように、濃い色は左の帯だけにする */
+.s-header--3[class*="attr-"] {
+    padding-left: 10px;
+    border-image: none;
+    border-left: 8px solid var(--attr);
+    border-bottom: 2px solid var(--attr);
+    background-color: var(--attr-tint);
+}
+
+.s-table th[class*="attr-"] {
+    border-left: 6px solid var(--attr);
+    background-color: var(--attr-tint);
+}
+
+.page-index a[class*="attr-"] {
+    padding: 0 6px;
+    border-left: 4px solid var(--attr);
+    background-color: var(--attr-tint);
+}
+
+/* 主砲の攻撃が物理か魔法か。物理は黒地、魔法は白地 */
+.atk-type {
+    display: inline-block;
+    margin: 0 8px;
+    padding: 0 8px;
+    border: 1px solid #313131;
+    border-radius: 9px;
+    font-size: 1.1rem;
+    line-height: 1.7rem;
+    color: #fff;
+    background-color: #313131;
+
+    &.atk-magic {
+        color: #313131;
+        background-color: #fff;
+    }
+}
 
 /* Tables */
 .freeze-table tr:nth-child(even) {
@@ -562,6 +611,31 @@ summary {
     }
 }
 
+/* 編成の見出しの末尾に置く、シミュレーターで開くボタン。絵はシミュレーターのアイコン */
+.sim-link {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin: -4px 0 -4px 8px;
+    vertical-align: middle;
+    border-radius: 5px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%233381e8'/%3E%3Cpath d='M7 23V14m6 9V9m6 14v-6m6 6V7' stroke='%23fff' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+
+    // 指で押しやすいように、見た目より広く受ける
+    &::after {
+        content: "";
+        position: absolute;
+        width: 40px;
+        height: 40px;
+        // 右へ広げると、表の右端で横にはみ出す
+        margin: -8px 0 -8px -16px;
+    }
+
+    &:hover {
+        opacity: 0.8;
+    }
+}
+
 #top-nav-row {
     display: flex;
     justify-content: space-between;
@@ -805,6 +879,12 @@ summary {
         margin-bottom: 4px;
     }
 
+    [class*="attr-"] .s-img {
+        padding: 0;
+        border: 3px solid var(--attr);
+        border-radius: 6px;
+    }
+
     small {
         display: block;
         font-size: 1.1rem;
@@ -813,16 +893,16 @@ summary {
     }
 }
 
-/* 武器とアクセのアイコン */
+/* 武器とアクセのアイコン。2つ並べて、キャラのアイコン(45px)とほぼ同じ幅にする */
 .review-gear {
     display: flex;
     justify-content: center;
-    gap: 4px;
-    margin: 4px 0;
+    gap: 2px;
+    margin: 2px 0;
 
     img {
-        width: 32px;
-        height: 32px;
+        width: 22px;
+        height: 22px;
     }
 }
 
