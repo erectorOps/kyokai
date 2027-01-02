@@ -3540,6 +3540,36 @@
     <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
     <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
   </HeroSetting>
+  <HeroSetting id="2357" group="2357" attr="聖" atk_attr="物理" rare="SSR" equip_type="打" name="【未年の魔女】ニーナ" atk_skill="235761" skill1="235762" skill2="235763" ub_skill="235764" passive_skill1="235781" passive_skill2="235782" passive_skill3="0" first_skill_order="1/2/0" loop_skill_order="0/0/1/0/0/2/0" show_skill_order="false" hp_base="1546" atk_base="206" matk_base="343" def_base="90" mdef_base="226" hit_base="30" block_base="50" atk_crit_base="32" matk_crit_base="53" end_hp_recovery_base="77" end_mp_recovery_base="59" dmg_suck_hp_base="0" healing_power_base="100" mp_recovery_base="63" mp_cost_down_base="0" grow_id="2357" talent_id="2357" ubup_item_id="2357" key_item_type="吐息" battle_power_base="0" universal_item_id="2357" universal_item_num="50" convert_item_id="0" convert_item_num="0" monster_stage_id="0" arrive_boss_id="0" grow_sp_end_time="2027/01/14 11:00" grow_sp_exp_item_add_scale="0.3" grow_sp_lv_limit_discount_scale="0.3" grow_sp_skill_rein_discount_scale="0.3" role_set="アタック" skill_set="妨害、強化" show_slot_buff_id="0" show_slot_buff_count="0" show_slot="false" have_effect="false" show_effect="false" ub_show_effect="false">
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+  </HeroSetting>
+  <HeroSetting id="2358" group="2358" attr="火" atk_attr="物理" rare="SR" equip_type="投" name="【鏡餅の巫女】アンジェ" atk_skill="235861" skill1="235862" skill2="235863" ub_skill="235864" passive_skill1="235881" passive_skill2="235882" passive_skill3="0" first_skill_order="2/1/0" loop_skill_order="0/0/0/1/0/0/0/0/2/0" show_skill_order="false" hp_base="1526" atk_base="138" matk_base="231" def_base="130" mdef_base="326" hit_base="30" block_base="50" atk_crit_base="114" matk_crit_base="191" end_hp_recovery_base="76" end_mp_recovery_base="59" dmg_suck_hp_base="0" healing_power_base="100" mp_recovery_base="63" mp_cost_down_base="0" grow_id="2358" talent_id="2358" ubup_item_id="2358" key_item_type="秘薬" battle_power_base="0" universal_item_id="2358" universal_item_num="10" convert_item_id="0" convert_item_num="0" monster_stage_id="0" arrive_boss_id="0" grow_sp_end_time="2027/01/14 11:00" grow_sp_exp_item_add_scale="0.3" grow_sp_lv_limit_discount_scale="0.3" grow_sp_skill_rein_discount_scale="0.3" role_set="サポート" skill_set="回復、強化、弱体化" show_slot_buff_id="0" show_slot_buff_count="0" show_slot="false" have_effect="false" show_effect="false" ub_show_effect="false">
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+  </HeroSetting>
+  <HeroSetting id="2359" group="2359" attr="聖" atk_attr="物理" rare="SSR" equip_type="投" name="【羽子板天使】ラフィーネ" atk_skill="235961" skill1="235962" skill2="235963" ub_skill="235964" passive_skill1="235981" passive_skill2="235982" passive_skill3="0" first_skill_order="2/1/0" loop_skill_order="0/0/1/0/0/0/2" show_skill_order="false" hp_base="1273" atk_base="321" matk_base="192" def_base="343" mdef_base="137" hit_base="30" block_base="50" atk_crit_base="125" matk_crit_base="75" end_hp_recovery_base="63" end_mp_recovery_base="59" dmg_suck_hp_base="0" healing_power_base="100" mp_recovery_base="63" mp_cost_down_base="0" grow_id="2359" talent_id="2359" ubup_item_id="2359" key_item_type="羽" battle_power_base="0" universal_item_id="2359" universal_item_num="50" convert_item_id="0" convert_item_num="0" monster_stage_id="0" arrive_boss_id="0" grow_sp_end_time="2027/01/14 11:00" grow_sp_exp_item_add_scale="0.3" grow_sp_lv_limit_discount_scale="0.3" grow_sp_skill_rein_discount_scale="0.3" role_set="アタック" skill_set="強化、MP回復、必クリティカル" show_slot_buff_id="0" show_slot_buff_count="0" show_slot="false" have_effect="false" show_effect="false" ub_show_effect="false">
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+  </HeroSetting>
   <HeroSetting id="1000002" group="2064" attr="火" atk_attr="物理" rare="R" equip_type="斬" name="沙包(火999)" atk_skill="20640165" skill1="0" skill2="0" ub_skill="0" passive_skill1="0" passive_skill2="0" passive_skill3="0" first_skill_order="0/0/0/0/0/0" loop_skill_order="0/0/0/0/0/0" show_skill_order="false" hp_base="9999999" atk_base="1" matk_base="1" def_base="3000" mdef_base="3000" hit_base="300" block_base="300" atk_crit_base="0" matk_crit_base="0" end_hp_recovery_base="0" end_mp_recovery_base="0" dmg_suck_hp_base="0" healing_power_base="9" mp_recovery_base="30" mp_cost_down_base="12" grow_id="100003" talent_id="0" ubup_item_id="0" key_item_type="None" battle_power_base="0" universal_item_id="0" universal_item_num="0" convert_item_id="0" convert_item_num="0" monster_stage_id="0" arrive_boss_id="0" grow_sp_exp_item_add_scale="0" grow_sp_lv_limit_discount_scale="0" grow_sp_skill_rein_discount_scale="0" show_slot_buff_id="0" show_slot_buff_count="0" show_slot="false" have_effect="false" show_effect="false" ub_show_effect="false">
     <exclusive_equip>0</exclusive_equip>
     <exclusive_equip>0</exclusive_equip>
@@ -34070,6 +34100,16 @@
     <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
     <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
   </HeroSetting>
+  <HeroSetting id="52711" group="5032" attr="魔" atk_attr="物理" rare="SSR" equip_type="斬" name="野盗（首領）" atk_skill="5021161" skill1="5021162" skill2="5021163" ub_skill="5021164" passive_skill1="4008082" passive_skill2="5021182" passive_skill3="0" first_skill_order="1/0/2/0/0/0" loop_skill_order="0/1/0/2/0/0/0" show_skill_order="true" hp_base="2000000" atk_base="500" matk_base="500" def_base="200" mdef_base="200" hit_base="80" block_base="130" atk_crit_base="600" matk_crit_base="600" end_hp_recovery_base="0" end_mp_recovery_base="30" dmg_suck_hp_base="0" healing_power_base="14" mp_recovery_base="48" mp_cost_down_base="25" grow_id="50591" talent_id="0" ubup_item_id="0" key_item_type="None" battle_power_base="0" universal_item_id="0" universal_item_num="0" convert_item_id="0" convert_item_num="0" monster_stage_id="0" arrive_boss_id="52711" grow_sp_exp_item_add_scale="0" grow_sp_lv_limit_discount_scale="0" grow_sp_skill_rein_discount_scale="0" show_slot_buff_id="0" show_slot_buff_count="0" show_slot="false" have_effect="false" show_effect="false" ub_show_effect="false">
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+  </HeroSetting>
   <HeroSetting id="50012" group="5031" attr="火" atk_attr="物理" rare="SSR" equip_type="斬" name="野盜（首領）（青）" atk_skill="5001261" skill1="5001262" skill2="5001263" ub_skill="5001264" passive_skill1="5001281" passive_skill2="5001282" passive_skill3="0" first_skill_order="2/1/0/0/0/0/0" loop_skill_order="0/2/1/0/0/0/0/0" show_skill_order="false" hp_base="36840" atk_base="59" matk_base="38" def_base="20" mdef_base="16" hit_base="15" block_base="95" atk_crit_base="102" matk_crit_base="66" end_hp_recovery_base="0" end_mp_recovery_base="19" dmg_suck_hp_base="0" healing_power_base="9" mp_recovery_base="40" mp_cost_down_base="24" grow_id="50011" talent_id="0" ubup_item_id="0" key_item_type="None" battle_power_base="0" universal_item_id="0" universal_item_num="0" convert_item_id="0" convert_item_num="0" monster_stage_id="0" arrive_boss_id="50012" grow_sp_exp_item_add_scale="0" grow_sp_lv_limit_discount_scale="0" grow_sp_skill_rein_discount_scale="0" show_slot_buff_id="0" show_slot_buff_count="0" show_slot="false" have_effect="false" show_effect="false" ub_show_effect="false">
     <exclusive_equip>0</exclusive_equip>
     <exclusive_equip>0</exclusive_equip>
@@ -34850,6 +34890,16 @@
     <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
     <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
   </HeroSetting>
+  <HeroSetting id="52712" group="5032" attr="魔" atk_attr="物理" rare="SSR" equip_type="斬" name="野盗（首領）" atk_skill="5021261" skill1="5021262" skill2="5021263" ub_skill="5021264" passive_skill1="4008082" passive_skill2="5021282" passive_skill3="0" first_skill_order="1/0/2/0/0/0" loop_skill_order="0/1/0/2/0/0/0" show_skill_order="true" hp_base="9000000" atk_base="1100" matk_base="1100" def_base="750" mdef_base="750" hit_base="230" block_base="250" atk_crit_base="600" matk_crit_base="600" end_hp_recovery_base="0" end_mp_recovery_base="45" dmg_suck_hp_base="0" healing_power_base="22" mp_recovery_base="60" mp_cost_down_base="30" grow_id="50592" talent_id="0" ubup_item_id="0" key_item_type="None" battle_power_base="0" universal_item_id="0" universal_item_num="0" convert_item_id="0" convert_item_num="0" monster_stage_id="0" arrive_boss_id="52712" grow_sp_exp_item_add_scale="0" grow_sp_lv_limit_discount_scale="0" grow_sp_skill_rein_discount_scale="0" show_slot_buff_id="0" show_slot_buff_count="0" show_slot="false" have_effect="false" show_effect="false" ub_show_effect="false">
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+  </HeroSetting>
   <HeroSetting id="50013" group="5031" attr="火" atk_attr="物理" rare="SSR" equip_type="斬" name="野盜（首領）（青）" atk_skill="5001361" skill1="5001362" skill2="5001363" ub_skill="5001364" passive_skill1="5001381" passive_skill2="5001382" passive_skill3="0" first_skill_order="2/1/0/0/0/0/0" loop_skill_order="0/2/1/0/0/0/0/0" show_skill_order="false" hp_base="36840" atk_base="59" matk_base="38" def_base="20" mdef_base="16" hit_base="15" block_base="95" atk_crit_base="102" matk_crit_base="66" end_hp_recovery_base="0" end_mp_recovery_base="19" dmg_suck_hp_base="0" healing_power_base="9" mp_recovery_base="40" mp_cost_down_base="24" grow_id="50011" talent_id="0" ubup_item_id="0" key_item_type="None" battle_power_base="0" universal_item_id="0" universal_item_num="0" convert_item_id="0" convert_item_num="0" monster_stage_id="0" arrive_boss_id="50013" grow_sp_exp_item_add_scale="0" grow_sp_lv_limit_discount_scale="0" grow_sp_skill_rein_discount_scale="0" show_slot_buff_id="0" show_slot_buff_count="0" show_slot="false" have_effect="false" show_effect="false" ub_show_effect="false">
     <exclusive_equip>0</exclusive_equip>
     <exclusive_equip>0</exclusive_equip>
@@ -35621,6 +35671,16 @@
     <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
   </HeroSetting>
   <HeroSetting id="52683" group="5010" attr="魔" atk_attr="物理" rare="SSR" equip_type="斬" name="犬型魔獣（中型）" atk_skill="10002361" skill1="10002362" skill2="10002363" ub_skill="10002364" passive_skill1="10002381" passive_skill2="10002382" passive_skill3="0" first_skill_order="2/0/1/0/0/0" loop_skill_order="1/0/0/0/2/1/0/0/0" show_skill_order="true" hp_base="4000000" atk_base="2500" matk_base="2500" def_base="2000" mdef_base="2000" hit_base="280" block_base="280" atk_crit_base="100" matk_crit_base="100" end_hp_recovery_base="0" end_mp_recovery_base="20" dmg_suck_hp_base="0" healing_power_base="9" mp_recovery_base="80" mp_cost_down_base="40" grow_id="50513" talent_id="0" ubup_item_id="0" key_item_type="None" battle_power_base="0" universal_item_id="0" universal_item_num="0" convert_item_id="0" convert_item_num="0" monster_stage_id="0" arrive_boss_id="52683" grow_sp_exp_item_add_scale="0" grow_sp_lv_limit_discount_scale="0" grow_sp_skill_rein_discount_scale="0" show_slot_buff_id="0" show_slot_buff_count="0" show_slot="false" have_effect="false" show_effect="false" ub_show_effect="false">
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <exclusive_equip>0</exclusive_equip>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+    <select_grow_sp_activity_id>0</select_grow_sp_activity_id>
+  </HeroSetting>
+  <HeroSetting id="52713" group="5032" attr="魔" atk_attr="物理" rare="SSR" equip_type="斬" name="野盗（首領）" atk_skill="5021361" skill1="5021362" skill2="5021363" ub_skill="5021364" passive_skill1="4008082" passive_skill2="5021382" passive_skill3="0" first_skill_order="1/0/2/0/0/0" loop_skill_order="0/1/0/2/0/0/0" show_skill_order="true" hp_base="40000000" atk_base="2000" matk_base="2000" def_base="2500" mdef_base="2500" hit_base="270" block_base="300" atk_crit_base="600" matk_crit_base="600" end_hp_recovery_base="0" end_mp_recovery_base="65" dmg_suck_hp_base="0" healing_power_base="33" mp_recovery_base="72" mp_cost_down_base="40" grow_id="50593" talent_id="0" ubup_item_id="0" key_item_type="None" battle_power_base="0" universal_item_id="0" universal_item_num="0" convert_item_id="0" convert_item_num="0" monster_stage_id="0" arrive_boss_id="52713" grow_sp_exp_item_add_scale="0" grow_sp_lv_limit_discount_scale="0" grow_sp_skill_rein_discount_scale="0" show_slot_buff_id="0" show_slot_buff_count="0" show_slot="false" have_effect="false" show_effect="false" ub_show_effect="false">
     <exclusive_equip>0</exclusive_equip>
     <exclusive_equip>0</exclusive_equip>
     <exclusive_equip>0</exclusive_equip>

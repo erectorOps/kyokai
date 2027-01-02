@@ -70546,6 +70546,48 @@
     <hero_lv>0</hero_lv>
     <hero_lv>0</hero_lv>
   </MonsterSetting>
+  <MonsterSetting id="52711" name="野盗・EASY" limit_sec="90" boss_id="52711" boss_lv="15" boss_ani_scale="0" boss_buff_group_id="52711">
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="52712" name="野盗・NORMAL" limit_sec="90" boss_id="52712" boss_lv="40" boss_ani_scale="0" boss_buff_group_id="52711">
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="52713" name="野盗・HARD" limit_sec="90" boss_id="52713" boss_lv="70" boss_ani_scale="0" boss_buff_group_id="52711">
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
   <MonsterSetting id="100101301" name="1F" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
     <hero_id>2045019</hero_id>
     <hero_id>1045018</hero_id>
@@ -164743,6 +164785,426 @@
     <hero_id>1055004</hero_id>
     <hero_id>1055037</hero_id>
     <hero_id>1055037</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527101011" name="【新春！　開運の羽根を突けッ!!】 1Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015030</hero_id>
+    <hero_id>1015030</hero_id>
+    <hero_id>1015031</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527101012" name="【新春！　開運の羽根を突けッ!!】 1Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015030</hero_id>
+    <hero_id>1015030</hero_id>
+    <hero_id>1015032</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527101013" name="【新春！　開運の羽根を突けッ!!】 1Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015030</hero_id>
+    <hero_id>1015030</hero_id>
+    <hero_id>1015033</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527102011" name="【新春！　開運の羽根を突けッ!!】 2Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527102012" name="【新春！　開運の羽根を突けッ!!】 2Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015015</hero_id>
+    <hero_id>1015018</hero_id>
+    <hero_id>1015018</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527102013" name="【新春！　開運の羽根を突けッ!!】 2Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015015</hero_id>
+    <hero_id>1015018</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527103011" name="【新春！　開運の羽根を突けッ!!】 3Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015031</hero_id>
+    <hero_id>1015031</hero_id>
+    <hero_id>1015030</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527103012" name="【新春！　開運の羽根を突けッ!!】 3Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015032</hero_id>
+    <hero_id>1015032</hero_id>
+    <hero_id>1015030</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527103013" name="【新春！　開運の羽根を突けッ!!】 3Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015033</hero_id>
+    <hero_id>1015033</hero_id>
+    <hero_id>1015030</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527104011" name="【新春！　開運の羽根を突けッ!!】 5-1Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015031</hero_id>
+    <hero_id>1015032</hero_id>
+    <hero_id>1015032</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527104012" name="【新春！　開運の羽根を突けッ!!】 5-1Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015031</hero_id>
+    <hero_id>1015031</hero_id>
+    <hero_id>1015031</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527104013" name="【新春！　開運の羽根を突けッ!!】 5-1Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015031</hero_id>
+    <hero_id>1015032</hero_id>
+    <hero_id>1015033</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527104021" name="【新春！　開運の羽根を突けッ!!】 5-2Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015030</hero_id>
+    <hero_id>1015032</hero_id>
+    <hero_id>1015033</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527104022" name="【新春！　開運の羽根を突けッ!!】 5-2Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015032</hero_id>
+    <hero_id>1015032</hero_id>
+    <hero_id>1015032</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527104023" name="【新春！　開運の羽根を突けッ!!】 5-2Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015032</hero_id>
+    <hero_id>1015033</hero_id>
+    <hero_id>1015032</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527105011" name="【新春！　開運の羽根を突けッ!!】 7-1Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527105012" name="【新春！　開運の羽根を突けッ!!】 7-1Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527105013" name="【新春！　開運の羽根を突けッ!!】 7-1Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527105021" name="【新春！　開運の羽根を突けッ!!】 7-2Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527105022" name="【新春！　開運の羽根を突けッ!!】 7-2Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015012</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527105023" name="【新春！　開運の羽根を突けッ!!】 7-2Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527106011" name="【新春！　開運の羽根を突けッ!!】 9-1Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527106012" name="【新春！　開運の羽根を突けッ!!】 9-1Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015012</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527106013" name="【新春！　開運の羽根を突けッ!!】 9-1Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015012</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527106021" name="【新春！　開運の羽根を突けッ!!】 9-2Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>1015012</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527106022" name="【新春！　開運の羽根を突けッ!!】 9-2Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>1015015</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527106023" name="【新春！　開運の羽根を突けッ!!】 9-2Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>1015009</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>10</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527107011" name="【新春！　開運の羽根を突けッ!!】周回Wave1" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015030</hero_id>
+    <hero_id>1015031</hero_id>
+    <hero_id>1015032</hero_id>
+    <hero_id>1015033</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527107012" name="【新春！　開運の羽根を突けッ!!】周回Wave2" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015030</hero_id>
+    <hero_id>1015031</hero_id>
+    <hero_id>1015032</hero_id>
+    <hero_id>1015033</hero_id>
+    <hero_id>0</hero_id>
+    <hero_id>0</hero_id>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>20</hero_lv>
+    <hero_lv>0</hero_lv>
+    <hero_lv>0</hero_lv>
+  </MonsterSetting>
+  <MonsterSetting id="527107013" name="【新春！　開運の羽根を突けッ!!】周回Wave3" limit_sec="90" boss_id="0" boss_lv="0" boss_ani_scale="0" boss_buff_group_id="0">
+    <hero_id>1015030</hero_id>
+    <hero_id>1015031</hero_id>
+    <hero_id>1015032</hero_id>
+    <hero_id>1015033</hero_id>
     <hero_id>0</hero_id>
     <hero_id>0</hero_id>
     <hero_lv>20</hero_lv>

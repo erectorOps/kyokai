@@ -73,4 +73,30 @@
     <bg>bingo-1/Bingo_Image_3Y-2</bg>
     <bg>bingo-1/Bingo_Image_3Y-3</bg>
   </ActivityBingoSetting>
+  <ActivityBingoSetting id="900215">
+    <name>一枚目</name>
+    <name>二枚目</name>
+    <quest_id>10</quest_id>
+    <quest_id>11</quest_id>
+    <quest_id>0</quest_id>
+    <quest_id>0</quest_id>
+    <quest_id>0</quest_id>
+    <open_time>2027-01-01 00:00:00</open_time>
+    <open_time>2027-01-07 00:00:00</open_time>
+    <open_time>0001-01-01 00:00:00</open_time>
+    <open_time>0001-01-01 00:00:00</open_time>
+    <open_time>0001-01-01 00:00:00</open_time>
+    <link_reward_id>17</link_reward_id>
+    <link_reward_id>19</link_reward_id>
+    <link_reward_id>0</link_reward_id>
+    <link_reward_id>0</link_reward_id>
+    <link_reward_id>0</link_reward_id>
+    <link_count_reward_id>18</link_count_reward_id>
+    <link_count_reward_id>20</link_count_reward_id>
+    <link_count_reward_id>0</link_count_reward_id>
+    <link_count_reward_id>0</link_count_reward_id>
+    <link_count_reward_id>0</link_count_reward_id>
+    <bg>bingo-1/Bingo_Image_2027newyear1</bg>
+    <bg>bingo-1/Bingo_Image_2027newyear2</bg>
+  </ActivityBingoSetting>
 </root>

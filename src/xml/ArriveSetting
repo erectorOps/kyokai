@@ -1260,6 +1260,16 @@
     <button_show>0</button_show>
     <button_show>0</button_show>
   </ArriveSetting>
+  <ArriveSetting id="2271" sort="5" name="新春！　開運の羽根を突けッ!!" icon="arrive-2170/event_211" type="活動RAID" activity_mode_id="900214" hero_group_id="2357" hero_face="未指定" stage_hero_group_id="2359" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5271" stage_world_id_b="0" activity_lottery_id="0" shop_id="5271" activity_draw_id="412" contribution_reward="227101" ranking_reward="227101" activity_treasure_id="0" contribution_buff_special_id="227101" ap_bonus_hero_special_id="0" normal_boss_id="52711" hard_boss_id="52712" very_hard_boss_id="52713" boss_cost_item_id="30060" mini_game_id="0" start_time="2027/01/01 00:00:00" end_time="2027/01/14 11:00:00" close_time="2027/01/21 11:00:00" show="true">
+    <button_show>1</button_show>
+    <button_show>3</button_show>
+    <button_show>2</button_show>
+  </ArriveSetting>
+  <ArriveSetting id="2371" sort="5" name="【お正月】特別クエスト" icon="arrive-2170/event_212" type="活動" activity_mode_id="900215" hero_group_id="2358" hero_face="未指定" stage_hero_group_id="2358" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="5371" stage_world_id_b="0" activity_lottery_id="0" shop_id="2060" activity_draw_id="0" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="33" start_time="2027/01/01 00:00:00" end_time="2027/01/14 11:00:00" close_time="2027/01/14 11:00:00" show="true">
+    <button_show>1</button_show>
+    <button_show>0</button_show>
+    <button_show>0</button_show>
+  </ArriveSetting>
   <ArriveSetting id="910001" sort="3" name="極みの塔" icon="arrive-2000/tower" type="屬性塔" activity_mode_id="910001" hero_group_id="0" hero_face="未指定" stage_hero_group_id="0" stage_hero_face="未指定" stage_hero_group_id_b="0" stage_hero_face_b="未指定" stage_world_id="0" stage_world_id_b="0" activity_lottery_id="0" shop_id="0" activity_draw_id="0" contribution_reward="0" ranking_reward="0" activity_treasure_id="0" contribution_buff_special_id="0" ap_bonus_hero_special_id="0" normal_boss_id="0" hard_boss_id="0" very_hard_boss_id="0" boss_cost_item_id="0" mini_game_id="0" show="true">
     <button_show>0</button_show>
     <button_show>0</button_show>

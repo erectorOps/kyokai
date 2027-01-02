@@ -1775,6 +1775,26 @@
     <feature_id>308</feature_id>
     <feature_id>0</feature_id>
   </HeroGroupSetting>
+  <HeroGroupSetting id="2356" pic_id="2356" normal_pic_id="0" ex_pic_id="0" normal_ex_pic_id="0" awake_ex_pic_id="0" awake_ex_pic_scale="0" normal_awake_ex_pic_id="0" normal_awake_ex_pic_scale="0" illustration_sequence_num="0" illustration_hero_id="0" chara_group_id="0" vote_activity_id="0" vote_activity_group="0" attr="想" atk_attr="物理" role_set="無" ignore_grade_skill_limit="false" ignore_ub_skill_limit="false" body_x="0" body_y="55" summary_body_x="0" summary_body_y="0" summary_scale="0" record_body_x="0" record_body_y="0" record_scale="0" face_x="-10" face_y="434" ani_scale="0.2" shadow_scale="0.2" cut_in_x="0" cut_in_y="0" cut_in_scale="0" dialog_x="0" dialog_y="0" dialog_scale="0" dialog_chest_scale="0" click_chest_x="37" click_chest_y="182" click_chest_x_range="436" click_chest_y_range="234" awake_ex_pic_x="0" awake_ex_pic_y="0" group_hero="false">
+    <feature_id>0</feature_id>
+    <feature_id>0</feature_id>
+    <feature_id>0</feature_id>
+  </HeroGroupSetting>
+  <HeroGroupSetting id="2357" pic_id="2357" normal_pic_id="0" ex_pic_id="22357" normal_ex_pic_id="0" awake_ex_pic_id="0" awake_ex_pic_scale="0" normal_awake_ex_pic_id="0" normal_awake_ex_pic_scale="0" illustration_sequence_num="355" illustration_hero_id="2357" chara_group_id="0" vote_activity_id="0" vote_activity_group="0" name="【未年の魔女】ニーナ" introduction="後列、魔法、アタック" attr="聖" atk_attr="魔法" drawer="七瀬瑞穂" voicer="麦芽ぷりん" height="158cm" measurements="B100(H)/W63/H93" role_set="火力" ignore_grade_skill_limit="false" ignore_ub_skill_limit="false" body_x="0" body_y="85" summary_body_x="0" summary_body_y="0" summary_scale="0" record_body_x="0" record_body_y="0" record_scale="0" face_x="-5" face_y="414" ani_scale="0.2" shadow_scale="0.2" cut_in_x="30" cut_in_y="70" cut_in_scale="-0.25" dialog_x="0" dialog_y="0" dialog_scale="0" dialog_chest_scale="0" click_chest_x="-41" click_chest_y="124" click_chest_x_range="316" click_chest_y_range="244" awake_ex_pic_x="0" awake_ex_pic_y="0" start_time="2027/01/01 00:00:00" group_hero="false">
+    <feature_id>304</feature_id>
+    <feature_id>309</feature_id>
+    <feature_id>0</feature_id>
+  </HeroGroupSetting>
+  <HeroGroupSetting id="2358" pic_id="2358" normal_pic_id="0" ex_pic_id="0" normal_ex_pic_id="0" awake_ex_pic_id="0" awake_ex_pic_scale="0" normal_awake_ex_pic_id="0" normal_awake_ex_pic_scale="0" illustration_sequence_num="356" illustration_hero_id="2358" chara_group_id="0" vote_activity_id="0" vote_activity_group="0" name="【鏡餅の巫女】アンジェ" introduction="後列、魔法、サポート" attr="火" atk_attr="魔法" drawer="翠野タヌキ" voicer="伊ヶ崎綾香" height="170cm" measurements="B112(L)/W63/H98" role_set="支援" ignore_grade_skill_limit="false" ignore_ub_skill_limit="false" body_x="0" body_y="30" summary_body_x="0" summary_body_y="0" summary_scale="0" record_body_x="0" record_body_y="0" record_scale="0" face_x="-19" face_y="473" ani_scale="0.2" shadow_scale="0.2" cut_in_x="0" cut_in_y="0" cut_in_scale="0" dialog_x="0" dialog_y="0" dialog_scale="0" dialog_chest_scale="0" click_chest_x="107" click_chest_y="176" click_chest_x_range="356" click_chest_y_range="225" awake_ex_pic_x="0" awake_ex_pic_y="0" start_time="2027/01/01 00:00:00" group_hero="false">
+    <feature_id>303</feature_id>
+    <feature_id>311</feature_id>
+    <feature_id>0</feature_id>
+  </HeroGroupSetting>
+  <HeroGroupSetting id="2359" pic_id="2359" normal_pic_id="0" ex_pic_id="22359" normal_ex_pic_id="32359" awake_ex_pic_id="0" awake_ex_pic_scale="0" normal_awake_ex_pic_id="0" normal_awake_ex_pic_scale="0" illustration_sequence_num="357" illustration_hero_id="2359" chara_group_id="0" vote_activity_id="0" vote_activity_group="0" name="【羽子板天使】ラフィーネ" introduction="中列、物理、アタック" attr="聖" atk_attr="物理" drawer="ねぶそく" voicer="潮谷篭愛" height="147cm" measurements="B90(I)/W55/H76" role_set="火力" ignore_grade_skill_limit="false" ignore_ub_skill_limit="false" body_x="0" body_y="50" summary_body_x="0" summary_body_y="0" summary_scale="0" record_body_x="0" record_body_y="0" record_scale="0" face_x="0" face_y="407" ani_scale="0.2" shadow_scale="0.2" cut_in_x="30" cut_in_y="90" cut_in_scale="-0.1" dialog_x="0" dialog_y="0" dialog_scale="0" dialog_chest_scale="0" click_chest_x="143" click_chest_y="162" click_chest_x_range="206" click_chest_y_range="214" awake_ex_pic_x="0" awake_ex_pic_y="0" start_time="2027/01/01 00:00:00" group_hero="false">
+    <feature_id>304</feature_id>
+    <feature_id>311</feature_id>
+    <feature_id>0</feature_id>
+  </HeroGroupSetting>
   <HeroGroupSetting id="5001" pic_id="5001" normal_pic_id="0" ex_pic_id="0" normal_ex_pic_id="0" awake_ex_pic_id="0" awake_ex_pic_scale="0" normal_awake_ex_pic_id="0" normal_awake_ex_pic_scale="0" illustration_sequence_num="0" illustration_hero_id="0" chara_group_id="0" vote_activity_id="0" vote_activity_group="0" name="暗殺者A" attr="想" atk_attr="物理" role_set="無" ignore_grade_skill_limit="true" ignore_ub_skill_limit="true" body_x="0" body_y="20" summary_body_x="0" summary_body_y="0" summary_scale="0" record_body_x="0" record_body_y="0" record_scale="0" face_x="0" face_y="0" ani_scale="0.2" shadow_scale="0.2" cut_in_x="0" cut_in_y="0" cut_in_scale="0" dialog_x="0" dialog_y="0" dialog_scale="0" dialog_chest_scale="0" click_chest_x="0" click_chest_y="0" click_chest_x_range="0" click_chest_y_range="0" awake_ex_pic_x="0" awake_ex_pic_y="0" group_hero="false">
     <feature_id>0</feature_id>
     <feature_id>0</feature_id>
@@ -4266,6 +4286,11 @@
     <feature_id>0</feature_id>
   </HeroGroupSetting>
   <HeroGroupSetting id="1014801" pic_id="1014801" normal_pic_id="0" ex_pic_id="0" normal_ex_pic_id="0" awake_ex_pic_id="0" awake_ex_pic_scale="0" normal_awake_ex_pic_id="0" normal_awake_ex_pic_scale="0" illustration_sequence_num="0" illustration_hero_id="0" chara_group_id="0" vote_activity_id="0" vote_activity_group="0" attr="想" atk_attr="物理" role_set="無" ignore_grade_skill_limit="false" ignore_ub_skill_limit="false" body_x="0" body_y="-150" summary_body_x="0" summary_body_y="0" summary_scale="0" record_body_x="0" record_body_y="0" record_scale="0" face_x="-5" face_y="634" ani_scale="0" shadow_scale="0" cut_in_x="0" cut_in_y="0" cut_in_scale="0" dialog_x="0" dialog_y="0" dialog_scale="0" dialog_chest_scale="0" click_chest_x="0" click_chest_y="0" click_chest_x_range="0" click_chest_y_range="0" awake_ex_pic_x="0" awake_ex_pic_y="0" group_hero="false">
+    <feature_id>0</feature_id>
+    <feature_id>0</feature_id>
+    <feature_id>0</feature_id>
+  </HeroGroupSetting>
+  <HeroGroupSetting id="1014901" pic_id="1014901" normal_pic_id="0" ex_pic_id="0" normal_ex_pic_id="0" awake_ex_pic_id="0" awake_ex_pic_scale="0" normal_awake_ex_pic_id="0" normal_awake_ex_pic_scale="0" illustration_sequence_num="0" illustration_hero_id="0" chara_group_id="0" vote_activity_id="0" vote_activity_group="0" attr="想" atk_attr="物理" role_set="無" ignore_grade_skill_limit="false" ignore_ub_skill_limit="false" body_x="0" body_y="-75" summary_body_x="0" summary_body_y="0" summary_scale="0" record_body_x="0" record_body_y="0" record_scale="0" face_x="0" face_y="581" ani_scale="0" shadow_scale="0" cut_in_x="0" cut_in_y="0" cut_in_scale="0" dialog_x="0" dialog_y="0" dialog_scale="0" dialog_chest_scale="0" click_chest_x="0" click_chest_y="0" click_chest_x_range="0" click_chest_y_range="0" awake_ex_pic_x="0" awake_ex_pic_y="0" group_hero="false">
     <feature_id>0</feature_id>
     <feature_id>0</feature_id>
     <feature_id>0</feature_id>

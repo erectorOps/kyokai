@@ -12576,7 +12576,7 @@
     <ani_name>null</ani_name>
     <ani_name>null</ani_name>
   </MainPageHcgSetting>
-  <MainPageHcgSetting id="700101" name="H1" hero_group="0" pre_gp_lv="0" pre_story_record_id="7001" icon="mainset-hcg001/7001_1" ani_path="7001_01a/7001_01a">
+  <MainPageHcgSetting id="235701" name="【未年の魔女】ニーナシーン1" hero_group="2357" pre_gp_lv="2" pre_story_record_id="0" icon="mainset-hcg001/2357_1" ani_path="2357_01a/2357_01a">
     <ani_title>モーション1</ani_title>
     <ani_title>モーション2</ani_title>
     <ani_title>モーション3</ani_title>
@@ -12597,6 +12597,102 @@
     <ani_name>act4</ani_name>
     <ani_name>act5_1</ani_name>
     <ani_name>act5_2</ani_name>
+    <ani_name>null</ani_name>
+    <ani_name>null</ani_name>
+  </MainPageHcgSetting>
+  <MainPageHcgSetting id="235702" name="【未年の魔女】ニーナシーン2" hero_group="2357" pre_gp_lv="4" pre_story_record_id="0" icon="mainset-hcg001/2357_2" ani_path="2357_02a/2357_02a">
+    <ani_title>モーション1</ani_title>
+    <ani_title>モーション2</ani_title>
+    <ani_title>モーション3</ani_title>
+    <ani_title>モーション4</ani_title>
+    <ani_title>モーション5</ani_title>
+    <ani_title>モーション6</ani_title>
+    <ani_title>モーション7</ani_title>
+    <ani_title>モーション8</ani_title>
+    <ani_title>モーション9</ani_title>
+    <ani_title>null</ani_title>
+    <ani_title>null</ani_title>
+    <ani_name>act0</ani_name>
+    <ani_name>act1_1</ani_name>
+    <ani_name>act1_2</ani_name>
+    <ani_name>act2</ani_name>
+    <ani_name>act3_1</ani_name>
+    <ani_name>act3_2</ani_name>
+    <ani_name>act4</ani_name>
+    <ani_name>act5_1</ani_name>
+    <ani_name>act5_2</ani_name>
+    <ani_name>null</ani_name>
+    <ani_name>null</ani_name>
+  </MainPageHcgSetting>
+  <MainPageHcgSetting id="235901" name="【羽子板天使】ラフィーネシーン1" hero_group="2359" pre_gp_lv="2" pre_story_record_id="0" icon="mainset-hcg001/2359_1" ani_path="2359_01a/2359_01a">
+    <ani_title>モーション1</ani_title>
+    <ani_title>モーション2</ani_title>
+    <ani_title>モーション3</ani_title>
+    <ani_title>モーション4</ani_title>
+    <ani_title>モーション5</ani_title>
+    <ani_title>モーション6</ani_title>
+    <ani_title>モーション7</ani_title>
+    <ani_title>モーション8</ani_title>
+    <ani_title>モーション9</ani_title>
+    <ani_title>null</ani_title>
+    <ani_title>null</ani_title>
+    <ani_name>act0</ani_name>
+    <ani_name>act1_1</ani_name>
+    <ani_name>act1_2</ani_name>
+    <ani_name>act2</ani_name>
+    <ani_name>act3_1</ani_name>
+    <ani_name>act3_2</ani_name>
+    <ani_name>act4</ani_name>
+    <ani_name>act5_1</ani_name>
+    <ani_name>act5_2</ani_name>
+    <ani_name>null</ani_name>
+    <ani_name>null</ani_name>
+  </MainPageHcgSetting>
+  <MainPageHcgSetting id="235902" name="【羽子板天使】ラフィーネシーン2" hero_group="2359" pre_gp_lv="4" pre_story_record_id="0" icon="mainset-hcg001/2359_2" ani_path="2359_02a/2359_02a">
+    <ani_title>モーション1</ani_title>
+    <ani_title>モーション2</ani_title>
+    <ani_title>モーション3</ani_title>
+    <ani_title>モーション4</ani_title>
+    <ani_title>モーション5</ani_title>
+    <ani_title>モーション6</ani_title>
+    <ani_title>モーション7</ani_title>
+    <ani_title>モーション8</ani_title>
+    <ani_title>null</ani_title>
+    <ani_title>null</ani_title>
+    <ani_title>null</ani_title>
+    <ani_name>act0_1</ani_name>
+    <ani_name>act0_2</ani_name>
+    <ani_name>act1</ani_name>
+    <ani_name>act2_1</ani_name>
+    <ani_name>act2_2</ani_name>
+    <ani_name>act3</ani_name>
+    <ani_name>act4_1</ani_name>
+    <ani_name>act4_2</ani_name>
+    <ani_name>null</ani_name>
+    <ani_name>null</ani_name>
+    <ani_name>null</ani_name>
+  </MainPageHcgSetting>
+  <MainPageHcgSetting id="700101" name="H1" hero_group="0" pre_gp_lv="0" pre_story_record_id="7001" icon="mainset-hcg001/7001_1" ani_path="7001_01a/7001_01a">
+    <ani_title>モーション1</ani_title>
+    <ani_title>モーション2</ani_title>
+    <ani_title>モーション3</ani_title>
+    <ani_title>モーション4</ani_title>
+    <ani_title>モーション5</ani_title>
+    <ani_title>モーション6</ani_title>
+    <ani_title>モーション7</ani_title>
+    <ani_title>モーション8</ani_title>
+    <ani_title>null</ani_title>
+    <ani_title>null</ani_title>
+    <ani_title>null</ani_title>
+    <ani_name>act0_1</ani_name>
+    <ani_name>act0_2</ani_name>
+    <ani_name>act1</ani_name>
+    <ani_name>act2_1</ani_name>
+    <ani_name>act2_2</ani_name>
+    <ani_name>act3</ani_name>
+    <ani_name>act4_1</ani_name>
+    <ani_name>act4_2</ani_name>
+    <ani_name>null</ani_name>
     <ani_name>null</ani_name>
     <ani_name>null</ani_name>
   </MainPageHcgSetting>
